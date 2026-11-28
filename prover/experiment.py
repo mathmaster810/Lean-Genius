@@ -29,6 +29,9 @@ BENCH=[
 def rank(model,s,policy):
     original=[ACTIONS[i] for i in order(model,s)]
     names=list(dict.fromkeys(["assumption"]+original+list(EXTRA)))
+    if "fusion" in model:
+        # Do not bury either expert's top tactics with legacy single-model statistics.
+        return names
     # Small learned ordering adjustment for previously successful search actions.
     # Smoothed success estimate; unseen actions retain the original prior.
     stats=policy.get("actions",{})
