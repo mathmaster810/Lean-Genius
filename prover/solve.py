@@ -12,7 +12,7 @@ from pathlib import Path
 
 import experiment as exp
 from problem_pool import FORBIDDEN
-from verified_cycle import classify
+from verified_cycle import classify, fuse_models, order, ACTIONS
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -109,17 +109,25 @@ def solve(project, out, s, seconds, cap):
         engine = (ROOT/"prover/Search.lean").read_text(encoding="utf-8")
         if "search ranked 5 96" not in engine:
             raise RuntimeError("Search engine interface changed")
-        # Different learned priors, bounded widening/deepening, no external services.
-        plans = [("joint",5,96), ("verified",5,96), ("joint",7,256),
-                 ("verified",9,512)]
+        # Rebuild the unified model from the latest two expert checkpoints.
+        expert_models = {}
+        expert_hashes = {}
+        for name in ("verified","joint"):
+            raw = (ROOT/"state"/name/"checkpoint.json").read_bytes()
+            expert_models[name] = json.loads(raw)["model"]
+            expert_hashes[name] = hashlib.sha256(raw).hexdigest()
+        model = fuse_models(expert_models["verified"], expert_models["joint"])
+        report["fusion"] = {"hidden_units":len(model["w"]), "experts":expert_hashes,
+                            "balanced_order":[ACTIONS[i] for i in order(model,s)]}
+        plans = [("balanced",5,96), ("consensus",5,96), ("balanced",7,256),
+                 ("consensus",9,512)]
         policy = {}
         policyfile = ROOT/"state/search/policy.json"
         if policyfile.is_file():
             policy = json.loads(policyfile.read_text(encoding="utf-8"))
-        for i,(model_name,depth,nodes) in enumerate(plans):
-            ck = ROOT/"state"/model_name/"checkpoint.json"
-            model = json.loads(ck.read_text(encoding="utf-8"))["model"]
-            tag = f"search_{i}_{model_name}"
+        for i,(mode,depth,nodes) in enumerate(plans):
+            model["fusion"]["mode"] = mode
+            tag = f"search_{i}_fusion_{mode}"
             e = exp.enhanced(s, model, policy,
                  engine.replace("search ranked 5 96", f"search ranked {depth} {nodes}"),
                  project, out, tag)
@@ -129,7 +137,7 @@ def solve(project, out, s, seconds, cap):
                 if check("final_replay", src):
                     (out/"proof.lean").write_text(src, encoding="utf-8")
                     report.update(status="verified", proof_file="proof.lean",
-                                  model=model_name, trace=e.get("trace", []))
+                                  model="fusion", fusion_mode=mode, trace=e.get("trace", []))
                     break
             if attempts[-1]["status"] in ("budget_exhausted", "infrastructure_error"):
                 report["status"] = attempts[-1]["status"]
