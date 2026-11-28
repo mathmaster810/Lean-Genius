@@ -7,7 +7,7 @@ structure Node where
   snapshot : Tactic.SavedState
   trace : List String
   score : Nat
-  key : String
+ 
 
 -- Include all unsolved goals and local contexts. This is an approximate
 -- transposition key, NOT a logical equivalence certificate.
@@ -23,8 +23,12 @@ def priority (depth goals size rank : Nat) : Nat :=
 
 def best (nodes : Array Node) : Nat := Id.run do
   let mut idx := 0
+  let mut lowest := 1000000000
   for i in [:nodes.size] do
-    if nodes[i]!.score < nodes[idx]!.score then idx := i
+    if let some n := nodes[i]? then
+      if n.score < lowest then
+        idx := i
+        lowest := n.score
   return idx
 
 def actionsFor (ranked : List Action) (g : MVarId) : TacticM (List Action) := do
@@ -41,7 +45,7 @@ def solve (ranked : List Action) : TacticM Unit := do
   let goals ← getUnsolvedGoals
   if goals.isEmpty then return
   let rootKey ← fingerprint goals
-  let mut frontier : Array Node := #[{ snapshot := root, trace := [], score := 0, key := rootKey }]
+  let mut frontier : Array Node := #[{ snapshot := root, trace := [], score := 0 }]
   let mut seen : Std.HashSet String := {}
   seen := seen.insert rootKey
   let mut used : Nat := 0
@@ -51,8 +55,8 @@ def solve (ranked : List Action) : TacticM Unit := do
   for _ in [:32] do
     if frontier.isEmpty || used >= 128 then break
     let idx := best frontier
-    let node := frontier[idx]!
-    frontier := (frontier.toList.eraseIdx idx).toArray
+    let some node := frontier[idx]? | throwError "Invalid frontier index"
+    frontier := frontier.extract 0 idx ++ frontier.extract (idx+1) frontier.size
     node.snapshot.restore true
     let gs ← getUnsolvedGoals
     if gs.isEmpty then
@@ -84,7 +88,7 @@ def solve (ranked : List Action) : TacticM Unit := do
           let snap ← Tactic.saveState
           if frontier.size < 48 then
             frontier := frontier.push { snapshot := snap, trace := path,
-              score := priority path.length next.length key.length rank, key := key }
+              score := priority path.length next.length key.length rank }
       catch _ => pure ()
   root.restore true
   throwError "Genius frontier exhausted; attempts={used} expanded={expanded} duplicates={duplicates}"
