@@ -1,0 +1,640 @@
+{
+  "round": 1,
+  "training": [
+    {
+      "id": "train_linear_map",
+      "result": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.644
+          },
+          {
+            "strategy": 16,
+            "tactic": "constructor <;> aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.603
+          },
+          {
+            "strategy": 18,
+            "tactic": "field_simp at * <;> nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.582
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.602
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "mathd_algebra_11",
+      "result": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.717
+          },
+          {
+            "strategy": 16,
+            "tactic": "constructor <;> aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.667
+          },
+          {
+            "strategy": 23,
+            "tactic": "push_neg at * <;> omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.581
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.651
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "train_complex_square",
+      "result": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.616
+          },
+          {
+            "strategy": 16,
+            "tactic": "constructor <;> aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.602
+          },
+          {
+            "strategy": 23,
+            "tactic": "push_neg at * <;> omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.579
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.648
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "train_cont_mul",
+      "result": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.661
+          },
+          {
+            "strategy": 16,
+            "tactic": "constructor <;> aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.784
+          },
+          {
+            "strategy": 18,
+            "tactic": "field_simp at * <;> nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.706
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.708
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "train_group_identity",
+      "result": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.634
+          },
+          {
+            "strategy": 16,
+            "tactic": "constructor <;> aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.607
+          },
+          {
+            "strategy": 27,
+            "tactic": "constructor <;> first | assumption | omega | nlinarith | aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.602
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.556
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "train_int_odd",
+      "result": {
+        "solved": true,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.587
+          },
+          {
+            "strategy": 16,
+            "tactic": "constructor <;> aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.555
+          },
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.678,
+            "replay": true
+          }
+        ],
+        "proof_file": "train_train_int_odd_replay.lean"
+      }
+    }
+  ],
+  "observed_rewards": 23,
+  "positive_rewards": 1,
+  "rejected_statements": [],
+  "tests": [
+    {
+      "id": "real_fraction",
+      "old": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.74
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.73
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.718
+          }
+        ],
+        "budget_exhausted": false
+      },
+      "new": {
+        "solved": true,
+        "attempts": [
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.78,
+            "replay": true
+          }
+        ],
+        "proof_file": "test_real_fraction_new_replay.lean"
+      }
+    },
+    {
+      "id": "complex_product",
+      "old": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.714
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.701
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.675
+          }
+        ],
+        "budget_exhausted": false
+      },
+      "new": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.651
+          },
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.757
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.678
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "integer_bounds",
+      "old": {
+        "solved": true,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.602
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.573
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.579,
+            "replay": true
+          }
+        ],
+        "proof_file": "test_integer_bounds_old_replay.lean"
+      },
+      "new": {
+        "solved": true,
+        "attempts": [
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.64,
+            "replay": true
+          }
+        ],
+        "proof_file": "test_integer_bounds_new_replay.lean"
+      }
+    },
+    {
+      "id": "square_bound",
+      "old": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.804
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.708
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.674
+          }
+        ],
+        "budget_exhausted": false
+      },
+      "new": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.656
+          },
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.689
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.812
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "group_cancel",
+      "old": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.623
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.686
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.596
+          }
+        ],
+        "budget_exhausted": false
+      },
+      "new": {
+        "solved": true,
+        "attempts": [
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.628,
+            "replay": true
+          }
+        ],
+        "proof_file": "test_group_cancel_new_replay.lean"
+      }
+    },
+    {
+      "id": "set_image",
+      "old": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.591
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.589
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.591
+          }
+        ],
+        "budget_exhausted": false
+      },
+      "new": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.586
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.57
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.581
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "function_cont",
+      "old": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.687
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.652
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.674
+          }
+        ],
+        "budget_exhausted": false
+      },
+      "new": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.706
+          },
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.728
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.706
+          }
+        ],
+        "budget_exhausted": false
+      }
+    },
+    {
+      "id": "logic_nested",
+      "old": {
+        "solved": false,
+        "attempts": [
+          {
+            "strategy": 6,
+            "tactic": "nlinarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.637
+          },
+          {
+            "strategy": 5,
+            "tactic": "linarith",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.638
+          },
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.604
+          }
+        ],
+        "budget_exhausted": false
+      },
+      "new": {
+        "solved": true,
+        "attempts": [
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.602,
+            "replay": true
+          }
+        ],
+        "proof_file": "test_logic_nested_new_replay.lean"
+      }
+    }
+  ],
+  "old_solved": 1,
+  "new_solved": 4,
+  "completed_pairs": 8,
+  "planned_pairs": 8,
+  "promoted": true,
+  "weights_changed": true,
+  "portfolio_parameters": 1820,
+  "strategies": 28,
+  "limitations": "Small fixed regression gate; not a blind benchmark or ChatGPT comparison. Matched three attempts, variable actual CPU cost. No claim of solving open problems."
+}
