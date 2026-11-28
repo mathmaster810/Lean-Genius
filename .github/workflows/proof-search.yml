@@ -1,0 +1,73 @@
+name: Lean Genius - Multi-step proof search
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '53 11 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'prover/**'
+      - 'problems/curated.json'
+      - '.github/workflows/proof-search.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lean-genius-verified-cycle
+  cancel-in-progress: false
+jobs:
+  search:
+    if: github.repository == 'mathmaster810/Lean-Genius' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check Python syntax and local queue reader
+        run: |
+          python3 -m py_compile prover/experiment.py training/verified_cycle.py training/problem_pool.py
+          python3 training/problem_pool.py
+      - name: Prepare pinned Lean 4 and Mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lean-project
+          echo 'leanprover/lean4:v4.19.0' > lean-project/lean-toolchain
+          cat > lean-project/lakefile.toml <<'EOF'
+          name = "GeniusWorkspace"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "v4.19.0"
+          EOF
+          curl --fail --location --show-error --silent --connect-timeout 15 --max-time 120 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd lean-project
+          elan toolchain install "$(cat lean-toolchain)"
+          lake update
+          lake exe cache get
+      - name: Compare old and new proof engines and learn from curated queue
+        run: |
+          python3 prover/experiment.py --project lean-project --checkpoint state/verified/checkpoint.json --queue problems/curated.json --state state/search --output search-output
+      - name: Persist replay-verified training results
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/search
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record multi-step proof search and replay results'
+          git push origin HEAD:main
+      - name: Preserve benchmark and proof diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: multi-step-search-evidence
+          path: search-output/
+          retention-days: 7
+          if-no-files-found: warn
