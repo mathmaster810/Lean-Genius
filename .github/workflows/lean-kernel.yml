@@ -1,0 +1,97 @@
+name: Lean Genius - Kernel verification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/lean-kernel.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Install Lean and Mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lean-project
+          echo 'leanprover/lean4:v4.19.0' > lean-project/lean-toolchain
+          cat > lean-project/lakefile.toml <<'EOF'
+          name = "GeniusWorkspace"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "v4.19.0"
+          EOF
+          curl --fail --location --show-error --silent --connect-timeout 15 --max-time 120 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd lean-project
+          elan toolchain install "$(cat lean-toolchain)"
+          lake env lean --version
+          lake update
+          lake exe cache get
+      - name: Run six real Lean checks
+        shell: bash
+        working-directory: lean-project
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, re, subprocess
+          from pathlib import Path
+          def run(src):
+              Path("Health.lean").write_text(src, encoding="utf-8")
+              p = subprocess.run(["lake", "env", "lean", "Health.lean"], capture_output=True, text=True, timeout=180)
+              return p.returncode, p.stdout + p.stderr
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          def audit(out):
+              if "sorryAx" in out or "declaration uses 'sorry'" in out:
+                  return False
+              if re.search(r"GeniusTarget['`]? does not depend on any axioms", out):
+                  return True
+              m = re.search(r"GeniusTarget['`]? depends on axioms:\s*\[([^\]]*)\]", out)
+              return bool(m) and {x.strip().strip("'") for x in m[1].split(",") if x.strip()} <= allowed
+          def theorem(target, proof):
+              return "import Mathlib\nset_option maxHeartbeats 1000000\ntheorem GeniusTarget : " + target + " := by\n  " + proof.replace("\n", "\n  ") + "\n#print axioms GeniusTarget\n"
+          rc, out = run("import Mathlib\n#check Nat\n")
+          if rc:
+              raise RuntimeError("Mathlib import failed: " + out)
+          cases = [
+              ("natural", theorem("∀ n : ℕ, n + 0 = n", "intro n\nsimp"), True),
+              ("ring", theorem("∀ x y : ℤ, (x+y)^2 = x^2 + 2*x*y + y^2", "intros\nring"), True),
+              ("pi", theorem("(3.14 : ℝ) < Real.pi", "exact Real.pi_gt_d2"), True),
+              ("false", theorem("False", "exact True.intro"), False),
+              ("sorry", theorem("False", "sorry"), False),
+              ("custom_axiom", "import Mathlib\naxiom forbidden : False\ntheorem GeniusTarget : False := forbidden\n#print axioms GeniusTarget\n", False),
+          ]
+          rows = []
+          for name, src, expected in cases:
+              rc, out = run(src)
+              accepted = rc == 0 and audit(out)
+              if name == "false":
+                  passed = rc != 0 and "type mismatch" in out.lower()
+              elif name == "sorry":
+                  passed = rc == 0 and "sorryAx" in out and not accepted
+              elif name == "custom_axiom":
+                  passed = rc == 0 and "forbidden" in out and not accepted
+              else:
+                  passed = accepted == expected
+              rows.append(dict(name=name, expected=expected, accepted=accepted, passed=passed, returncode=rc, diagnostics=out))
+              print(name, "PASS" if passed else "FAIL", out)
+          count = sum(r["passed"] for r in rows)
+          report = dict(status="ready" if count == len(rows) else "failed", passed=count, total=len(rows), cases=rows)
+          Path("../lean-health.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+          print(json.dumps(report, ensure_ascii=False, indent=2))
+          raise SystemExit(0 if count == len(rows) else 1)
+          PY
+      - name: Save verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lean-kernel-results
+          path: lean-health.json
+          if-no-files-found: warn
+          retention-days: 7
