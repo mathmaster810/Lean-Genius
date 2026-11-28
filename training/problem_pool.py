@@ -1,12 +1,11 @@
-"""Conservative, provenance-aware import of a pinned, licensed Lean problem corpus."""
+"""Read a local queue of Lean propositions supplied by ChatGPT; no networking."""
 import hashlib
 import json
 import re
-import subprocess
 from pathlib import Path
 
-SOURCE = "https://github.com/yangky11/miniF2F-lean4"
-REV = "5746b7d6c47855ce1294bed87329618ff7f1bc31"
+SOURCE = "ChatGPT-curated local Lean proposition queue"
+REV = "curated-queue-v1"
 FORBIDDEN = re.compile(r'\b(?:by|sorry|admit|axiom|unsafe|import|set_option|theorem|lemma|def|macro|elab|run_tac|answer|let)\b|[#\x60";]|/-|--')
 HEAD = re.compile(r"(?m)^theorem\s+([A-Za-z_][A-Za-z0-9_]*)\s*([\s\S]*?)\s*:=\s*by\b")
 
@@ -43,33 +42,28 @@ def digest(s):
     return hashlib.sha256(s.encode()).hexdigest()
 
 def load_pool(root):
+    # Only read the local, ChatGPT-curated JSON file; no remote discovery or fetching.
     root=Path(root)
-    if not (root/".git").exists():
-        raise ValueError("Pinned problem source is unavailable")
-    actual=subprocess.check_output(["git","-C",str(root),"rev-parse","HEAD"],text=True).strip()
-    if actual!=REV:
-        raise ValueError("Unexpected problem corpus revision")
-    rows=[]; seen=set(); scanned=0
-    # Deliberately never read MiniF2F/Test or any reference proof.
-    for p in sorted((root/"MiniF2F"/"Valid").glob("*.lean")):
-        if p.is_symlink() or p.stat().st_size>150000:
+    if not root.is_file():
+        raise ValueError("Curated Lean queue is unavailable")
+    payload=json.loads(root.read_text(encoding="utf-8"))
+    rows=[]; seen=set()
+    for item in payload["problems"]:
+        name=item["id"]; stmt=item["statement"]
+        if not isinstance(stmt,str) or not stmt.strip() or len(stmt)>1200 or FORBIDDEN.search(stmt):
             continue
-        scanned+=1
-        row=extract(p.read_text(encoding="utf-8"))
-        if not row:
+        if not re.fullmatch(r"[A-Za-z0-9_]+",name):
             continue
-        name,stmt=row
+        difficulty=item["difficulty"]
+        if type(difficulty) is not int or not 0<=difficulty<=4:
+            continue
         h=digest(stmt)
         if h in seen:
             continue
         seen.add(h)
-        family=name.split("_")[0]
-        # A heuristic only, not a measured contest difficulty.
-        base=0 if name.startswith("mathd_") else 1 if name.startswith(("amc","aime")) else 2
-        difficulty=min(4,base+int(len(stmt)>150)+int(len(stmt)>300))
         rows.append({"id":name,"statement":stmt,"sha256":h,"difficulty":difficulty,
-                     "family":family,"path":p.relative_to(root).as_posix()})
-    return rows,scanned
+                     "family":name.split("_")[0],"path":item["source"]})
+    return rows,len(payload["problems"])
 
 def select(rows, history, target, round_id, cap=12):
     # Prefer unseen items near the target; revisit failures after a cooldown.
@@ -85,10 +79,10 @@ def run_external(root,state,output,round_id,model,candidate,rng,run_batch,collec
     historyfile=state/"pool.json"
     saved=json.loads(historyfile.read_text()) if historyfile.exists() else {"target":0,"items":{}}
     hist=saved["items"]
-    report={"source":SOURCE,"revision":REV,"split":"Valid only; official Test untouched",
+    report={"source":SOURCE,"revision":REV,"split":"Training only; official benchmark Test excluded",
             "status":"unavailable","target_difficulty":saved["target"],"scanned_files":0,
             "eligible":0,"typechecked":0,"selected":0,"attempts":0,"verified_successes":0,"solved":0}
-    if root is None or not Path(root).is_dir():
+    if root is None or not Path(root).is_file():
         return report
     rows,scanned=load_pool(root)
     report.update(status="no_eligible_problem",scanned_files=scanned,eligible=len(rows))
@@ -130,7 +124,7 @@ def run_external(root,state,output,round_id,model,candidate,rng,run_batch,collec
     historyfile.write_text(json.dumps(saved,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     report["next_target_difficulty"]=saved["target"]
     report["cumulative_solved"]=sum(bool(h.get("solved")) for h in hist.values())
-    report["limitations"]="Heuristic parsing, version compatibility checked per selected statement; no natural-language formalization or official benchmark score."
+    report["limitations"]="Local propositions supplied by ChatGPT; Lean typechecks each selected statement; no network access or official benchmark score."
     return report
 
 def selftest():
