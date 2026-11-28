@@ -3,7 +3,7 @@ import argparse, hashlib, json, math, random, sys, time
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"prover"))
 from experiment import run, source
-from verified_cycle import ACTIONS, forward, init, sigmoid
+from verified_cycle import ACTIONS, forward, init, sigmoid, run_batch
 from problem_pool import load_pool, digest
 
 STRATEGIES=list(ACTIONS)+[
@@ -91,6 +91,12 @@ def main():
     train=[]; experience=[]
     rows=load_pool(a.queue)[0]+load_pool(a.extra)[0]
     holdout={digest(s) for _,s in BENCH}
+    # Check well-formedness without accepting a sorry proof.
+    check=run_batch(project,[(s,"sorry") for _,s in BENCH],out,"external_portfolio_benchcheck",preflight=True)
+    if not all(check): raise RuntimeError("Benchmark elaboration failed")
+    check=run_batch(project,[(r["statement"],"sorry") for r in rows],out,"external_portfolio_traincheck",preflight=True)
+    rejected=[r["id"] for r,ok in zip(rows,check) if not ok]
+    rows=[r for r,ok in zip(rows,check) if ok]
     seen=set()
     for row in sorted(rows,key=lambda r:(r["sha256"] in prev["solved"],-r["difficulty"],r["id"])):
         h=row["sha256"]; s=row["statement"]
@@ -127,7 +133,7 @@ def main():
     promoted=len(tests)==len(BENCH) and n>=b and bool(experience)
     selected=candidate if promoted else w
     report={"round":prev["round"]+1,"training":train,"observed_rewards":len(experience),
-            "positive_rewards":sum(x[2] for x in experience),"tests":tests,
+            "positive_rewards":sum(x[2] for x in experience),"rejected_statements":rejected,"tests":tests,
             "old_solved":b,"new_solved":n,"completed_pairs":len(tests),"planned_pairs":len(BENCH),
             "promoted":promoted,"weights_changed":selected!=w,
             "portfolio_parameters":len(STRATEGIES)*DIM,"strategies":len(STRATEGIES),
