@@ -79,7 +79,7 @@ def audit(args):
     if journal.exists():
         for line in journal.read_text().splitlines():
             x=json.loads(line)
-            if x["revision"]==rev and x["verdict"]=="accepted":
+            if x["revision"]==rev and x["verdict"] in ("accepted","rejected"):
                 old[x["path"]]=x
     deadline=time.monotonic()+args.budget
     env={**os.environ,"OMA_FC":str(fc)}
@@ -103,6 +103,8 @@ def audit(args):
                 if rc!=0 and row["verdict"]=="accepted": row["verdict"]="fault"
                 if row["verdict"]=="accepted":
                     row["labels"]=labels(raw.decode("utf-8"))
+                    code=strip_comments(raw.decode("utf-8"))
+                    row["lemma_tokens"] = sorted(set(re.findall(r"\b[A-Za-z_]\w*(?:\.\w+)+",code)))[:256]
                     # Retrieve actual elaborated proposition from the original declaration;
                     # type_of% identifiers alone are not training features.
                     decl=v.get("decl")
@@ -184,7 +186,7 @@ def train(args):
     baseval=metric(before,parts["validation"]);newval=metric(after,parts["validation"])
     # Faults and unchecked files are pending, not negative rewards.
     complete=(len(assigned)==total and len(by_path)==total and
-              all(r["verdict"]=="accepted" for r in by_path.values()))
+              all(r["verdict"] in ("accepted","rejected") for r in by_path.values()))
     promoted=(complete and len(parts["train"])>0 and baseval["n"]>=20
               and (newval["top3"],newval["mrr"])>(baseval["top3"],baseval["mrr"]))
     report={"revision":rev,"source_files":total,"assigned":len(assigned),
