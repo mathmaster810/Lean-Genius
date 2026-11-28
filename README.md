@@ -8,7 +8,7 @@ Lean 4 / Mathlib に特化した証明探索AIの研究プロジェクト。
 
 ## 実数不等式の補題探索
 
-信頼できる Lean 命題を1つ書いたファイルを入力する。
+通常の証明探索（prover/experiment.py の enhanced）でも、対象の命題にこの探索を適用する。証明が見つからなければ既存の戦略に進む。単独実行するときは、信頼できる Lean 命題を1つ書いたファイルを入力する。
 
 ```sh
 python3 prover/product_certificate.py statement.txt --project lean-project --output proof-output

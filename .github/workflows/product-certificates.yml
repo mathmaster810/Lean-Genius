@@ -2,6 +2,7 @@ name: Product certificate replay
 on:
   pull_request:
     paths:
+      - 'prover/experiment.py'
       - 'prover/product_certificate.py'
       - 'prover/test_product_certificate.py'
       - 'prover/check_products.py'
