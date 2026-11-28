@@ -6,6 +6,8 @@ on:
       - 'prover/product_certificate.py'
       - 'prover/test_product_certificate.py'
       - 'prover/check_products.py'
+      - 'prover/test_square_certificate.py'
+      - 'prover/compare_squares.py'
       - '.github/workflows/product-certificates.yml'
   workflow_dispatch:
 permissions:
@@ -16,7 +18,9 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest discover -s prover -p test_product_certificate.py
+        with:
+          fetch-depth: 0
+      - run: python3 -m unittest discover -s prover -p 'test_*certificate.py'
       - name: Install Lean and Mathlib
         shell: bash
         run: |
@@ -41,6 +45,10 @@ jobs:
           lake update
           lake exe cache get
       - run: python3 prover/check_products.py --project lean-project --output product-results
+      - name: Compare with the pinned previous search
+        run: |
+          git show b2ac5962f90c6b90918dd4dc595cc3e653f6d71d:prover/product_certificate.py > "$RUNNER_TEMP/previous_products.py"
+          python3 prover/compare_squares.py --previous "$RUNNER_TEMP/previous_products.py" --project lean-project --output product-results/paired
       - uses: actions/upload-artifact@v4
         if: always()
         with:
