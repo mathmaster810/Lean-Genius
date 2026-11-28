@@ -1,0 +1,77 @@
+{
+  "description": "Original Lean proposition-only training queue; known elementary claims, not open problems. Separate from regression statements.",
+  "problems": [
+    {
+      "id": "train_real_rational",
+      "statement": "∀ (a b : ℝ), a ≠ 0 → b ≠ 0 → (a+b)/(a*b) = 1/a + 1/b",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_complex_square",
+      "statement": "∀ (z : ℂ), z = 3 + 4 * Complex.I → z^2 = -7 + 24 * Complex.I",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_real_ineq",
+      "statement": "∀ (a b : ℝ), 0 ≤ a → 0 ≤ b → 2*a*b ≤ a^2+b^2 ∧ 0 ≤ a+b",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_set_preimage",
+      "statement": "∀ (α β : Type) (f : α → β) (s t : Set β), f ⁻¹' (s ∩ t) = f ⁻¹' s ∩ f ⁻¹' t",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_group_identity",
+      "statement": "∀ (G : Type) [Group G] (a b : G), (a*b)*b⁻¹*a⁻¹ = 1",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_logic_or",
+      "statement": "∀ (P Q R : Prop), (P → R) → (Q → R) → (P ∨ Q) → R",
+      "difficulty": 1,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_cont_mul",
+      "statement": "∀ (f g : ℝ → ℝ), Continuous f → Continuous g → Continuous (fun x => f x * g x)",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_int_odd",
+      "statement": "∀ (n : ℤ), n % 2 = 1 → (n+1) % 2 = 0",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_nat_dvd",
+      "statement": "∀ (a b : ℕ), a ∣ b → a ∣ b + b",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_linear_map",
+      "statement": "∀ (f : ℝ → ℝ), (∀ x : ℝ, f x = 2*x) → Function.Injective f",
+      "difficulty": 3,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_real_square",
+      "statement": "∀ (a b : ℝ), a+b = 4 → a*b = 3 → a^2+b^2 = 10",
+      "difficulty": 2,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    },
+    {
+      "id": "train_list_map",
+      "statement": "∀ (α : Type) (xs : List α), List.map id xs = xs",
+      "difficulty": 1,
+      "source": "Original ChatGPT-authored exercise; no reference proof supplied"
+    }
+  ]
+}
