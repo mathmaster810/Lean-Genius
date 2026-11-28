@@ -6,6 +6,7 @@ import random
 import re
 import subprocess
 from pathlib import Path
+from problem_pool import run_external
 
 ACTIONS = ("rfl", "simp", "omega", "ring", "norm_num", "linarith",
            "nlinarith", "tauto", "aesop", "positivity")
@@ -76,8 +77,10 @@ def classify(stdout,name):
     if m: return {v.strip().strip("'") for v in m[1].split(",") if v.strip()} <= ALLOW
     return None
 
-def run_batch(project, items, output, tag, health=False):
+def run_batch(project, items, output, tag, health=False, preflight=False):
     lines=["import Mathlib","set_option maxHeartbeats 50000","set_option maxRecDepth 1000"]
+    if tag.startswith('external_'):
+        lines.append('open BigOperators Real Nat Topology Rat')
     spans=[]
     if health: lines.append("axiom GeniusForbidden : False")
     for i,(s,t) in enumerate(items):
@@ -106,7 +109,7 @@ def run_batch(project, items, output, tag, health=False):
     for name,_,_ in spans:
         audited=classify(log,name)
         if audited is None and name not in bad: raise RuntimeError("Missing axiom audit: "+name)
-        results.append(bool(audited and name not in bad))
+        results.append(bool((audited is False if preflight else audited is True) and name not in bad))
     return results
 
 def collect(project,statements,choices,output,tag):
@@ -128,6 +131,7 @@ def main():
     ap.add_argument("--project",type=Path,required=True)
     ap.add_argument("--state",type=Path,required=True)
     ap.add_argument("--output",type=Path,required=True)
+    ap.add_argument("--external-source",type=Path)
     args=ap.parse_args()
     project=args.project.resolve(); state=args.state.resolve(); output=args.output.resolve()
     output.mkdir(parents=True,exist_ok=True); state.mkdir(parents=True,exist_ok=True)
@@ -153,6 +157,9 @@ def main():
     for _ in range(15):
         pairs=list(tr); rng.shuffle(pairs)
         for i,a in pairs: update(candidate,train[i],a,tr[i,a])
+    external=run_external(args.external_source,state,output,round_id,previous,candidate,rng,
+        lambda items,tag,preflight:run_batch(project,items,output,tag,preflight=preflight),
+        lambda ss,choices:collect(project,ss,choices,output,'external_train'),order,update,ACTIONS)
     all_choices=lambda ss:[list(range(len(ACTIONS))) for _ in ss]
     va=collect(project,val,all_choices(val),output,"validation")
     te=collect(project,test,all_choices(test),output,"test")
@@ -163,7 +170,7 @@ def main():
     accepted=old["accepted_updates"]+int(promoted and changed)
     # Evaluation is a fresh numeric-instance holdout, not an independent problem-family benchmark.
     report={"version":VERSION,"round":round_id,"level":level,"resumed":ck.exists(),
-        "health_checks_passed":4,"train_problems":len(train),"train_attempts":len(tr),
+        "health_checks_passed":4,"external_curriculum":external,"train_problems":len(train),"train_attempts":len(tr),
         "verified_train_successes":sum(tr.values()),"train_problems_solved":len({i for (i,a),v in tr.items() if v}),
         "validation_before":before,"validation_candidate":after,"promoted":promoted,"weights_changed":changed,
         "test_previous":scores(previous,test,te),"test_selected":scores(selected,test,te),
@@ -176,7 +183,7 @@ def main():
     with (state/"experience.jsonl").open("a",encoding="utf-8") as f:
         for e in experiences: f.write(json.dumps(e,ensure_ascii=False)+"\n")
     new={"version":VERSION,"round":round_id,"level":min(4,level+int(promoted and after["top3"]>=7)),
-         "model":selected,"verified_rewards":old["verified_rewards"]+len(tr),
+         "model":selected,"verified_rewards":old["verified_rewards"]+len(tr)+external["attempts"],
          "accepted_updates":accepted}
     ck.write_text(json.dumps(new,indent=2,allow_nan=False)+"\n",encoding="utf-8")
     (state/"latest-report.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
