@@ -1,0 +1,72 @@
+{"round": 1, "statement": "∀ x : ℕ, x = 120 ∧ x ≤ 229 → x = 120", "tactic": "simp", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x = 120 ∧ x ≤ 229 → x = 120", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x = 120 ∧ x ≤ 229 → x = 120", "tactic": "nlinarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x = 120 ∧ x ≤ 229 → x = 120", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x = 103 → x + 125 = 228", "tactic": "omega", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x = 103 → x + 125 = 228", "tactic": "ring", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x = 103 → x + 125 = 228", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x = 103 → x + 125 = 228", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x + 115 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x + 115 ≥ x", "tactic": "ring", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x + 115 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x + 115 ≥ x", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, (x + 117) * (x + 103) = x*x + (117+103)*x + 117*103", "tactic": "omega", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, (x + 117) * (x + 103) = x*x + (117+103)*x + 117*103", "tactic": "ring", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, (x + 117) * (x + 103) = x*x + (117+103)*x + 117*103", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, (x + 117) * (x + 103) = x*x + (117+103)*x + 117*103", "tactic": "aesop", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 126 → x + 115 ≤ 241", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 126 → x + 115 ≤ 241", "tactic": "nlinarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 126 → x + 115 ≤ 241", "tactic": "aesop", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 126 → x + 115 ≤ 241", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, (x + 102)^2 ≥ 0", "tactic": "norm_num", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, (x + 102)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, (x + 102)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, (x + 102)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x * 108 + x * 124 = x * (108+124)", "tactic": "norm_num", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x * 108 + x * 124 = x * (108+124)", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x * 108 + x * 124 = x * (108+124)", "tactic": "aesop", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x * 108 + x * 124 = x * (108+124)", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x - 116 + 116 = x", "tactic": "simp", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x - 116 + 116 = x", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x - 116 + 116 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x - 116 + 116 = x", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "(123 : ℕ) ^ 2 > 0", "tactic": "rfl", "reward": 0}
+{"round": 1, "statement": "(123 : ℕ) ^ 2 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 1, "statement": "(123 : ℕ) ^ 2 > 0", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "(123 : ℕ) ^ 2 > 0", "tactic": "positivity", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x < 110 → x + 111 < 221", "tactic": "simp", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x < 110 → x + 111 < 221", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x < 110 → x + 111 < 221", "tactic": "aesop", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x < 110 → x + 111 < 221", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, x ≥ 112 → x + 118 > 229", "tactic": "simp", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, x ≥ 112 → x + 118 > 229", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℝ, x ≥ 112 → x + 118 > 229", "tactic": "tauto", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, x ≥ 112 → x + 118 > 229", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, (x + 112)^2 = x^2 + 2*112*x + 112^2", "tactic": "omega", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, (x + 112)^2 = x^2 + 2*112*x + 112^2", "tactic": "ring", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, (x + 112)^2 = x^2 + 2*112*x + 112^2", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, (x + 112)^2 = x^2 + 2*112*x + 112^2", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x = 104 ∧ x ≤ 225 → x = 104", "tactic": "norm_num", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x = 104 ∧ x ≤ 225 → x = 104", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x = 104 ∧ x ≤ 225 → x = 104", "tactic": "aesop", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x = 104 ∧ x ≤ 225 → x = 104", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x = 121 → x + 126 = 247", "tactic": "norm_num", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x = 121 → x + 126 = 247", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x = 121 → x + 126 = 247", "tactic": "tauto", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x = 121 → x + 126 = 247", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℕ, x + 118 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x + 118 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x + 118 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℕ, x + 118 ≥ x", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, (x + 109) * (x + 119) = x*x + (109+119)*x + 109*119", "tactic": "omega", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, (x + 109) * (x + 119) = x*x + (109+119)*x + 109*119", "tactic": "ring", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, (x + 109) * (x + 119) = x*x + (109+119)*x + 109*119", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, (x + 109) * (x + 119) = x*x + (109+119)*x + 109*119", "tactic": "aesop", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 107 → x + 107 ≤ 214", "tactic": "norm_num", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 107 → x + 107 ≤ 214", "tactic": "linarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 107 → x + 107 ≤ 214", "tactic": "tauto", "reward": 0}
+{"round": 1, "statement": "∀ x : ℤ, x ≤ 107 → x + 107 ≤ 214", "tactic": "positivity", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, (x + 125)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, (x + 125)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 1, "statement": "∀ x : ℝ, (x + 125)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 1, "statement": "∀ x : ℝ, (x + 125)^2 ≥ 0", "tactic": "positivity", "reward": 1}
