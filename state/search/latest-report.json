@@ -1,0 +1,245 @@
+{
+  "round": 1,
+  "baseline_solved": 7,
+  "search_replayed": 8,
+  "combined_solved": 8,
+  "total": 8,
+  "tests": [
+    {
+      "id": "logic",
+      "baseline": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 3.237
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.41,
+        "trace": [
+          "aesop"
+        ],
+        "replay": true,
+        "replay_seconds": 3.196,
+        "proof_file": "test_logic_search_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "sets",
+      "baseline": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 3.323
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.473,
+        "trace": [
+          "tauto"
+        ],
+        "replay": true,
+        "replay_seconds": 3.369,
+        "proof_file": "test_sets_search_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "group",
+      "baseline": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 3.366
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.5,
+        "trace": [
+          "norm_num"
+        ],
+        "replay": true,
+        "replay_seconds": 3.258,
+        "proof_file": "test_group_search_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "lists",
+      "baseline": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 3.212
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.348,
+        "trace": [
+          "norm_num"
+        ],
+        "replay": true,
+        "replay_seconds": 3.011,
+        "proof_file": "test_lists_search_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "numbertheory",
+      "baseline": {
+        "verified": false,
+        "status": "failed",
+        "seconds": 3.256
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 14.525,
+        "trace": [
+          "symm",
+          "symm",
+          "symm",
+          "symm",
+          "exact?"
+        ],
+        "replay": true,
+        "replay_seconds": 12.255,
+        "proof_file": "test_numbertheory_search_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "analysis",
+      "baseline": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 3.523
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.62,
+        "trace": [
+          "norm_num"
+        ],
+        "replay": true,
+        "replay_seconds": 3.282,
+        "proof_file": "test_analysis_search_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "algebra",
+      "baseline": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 3.358
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.54,
+        "trace": [
+          "aesop"
+        ],
+        "replay": true,
+        "replay_seconds": 3.23,
+        "proof_file": "test_algebra_search_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "witness",
+      "baseline": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 3.163
+      },
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.361,
+        "trace": [
+          "norm_num",
+          "tauto"
+        ],
+        "replay": true,
+        "replay_seconds": 3.049,
+        "proof_file": "test_witness_search_replay.lean",
+        "accepted": true
+      }
+    }
+  ],
+  "training": [
+    {
+      "id": "mathd_algebra_10",
+      "statement_hash": "945d1d0d9db696ebaf32392b84a4264a5a0f4221429b11a6f7694070c1ca1995",
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.673,
+        "trace": [
+          "norm_num"
+        ],
+        "replay": true,
+        "replay_seconds": 3.389,
+        "proof_file": "train_mathd_algebra_10_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "mathd_algebra_101",
+      "statement_hash": "3d92877d22bbdd38dad5756486e40da5e6e4b2392b30b2c1da4504ec2b92b438",
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.806,
+        "trace": [
+          "constructor",
+          "nlinarith",
+          "nlinarith"
+        ],
+        "replay": true,
+        "replay_seconds": 3.633,
+        "proof_file": "train_mathd_algebra_101_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "mathd_algebra_104",
+      "statement_hash": "db6c101ca44a0b317d76b6bf9a002aaf7e973849e453cce4d3650dc4e681d721",
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.889,
+        "trace": [
+          "nlinarith"
+        ],
+        "replay": true,
+        "replay_seconds": 3.699,
+        "proof_file": "train_mathd_algebra_104_replay.lean",
+        "accepted": true
+      }
+    },
+    {
+      "id": "mathd_algebra_109",
+      "statement_hash": "c7df461301538ed7339b5b2d0a96e3b0a1137e56824b73fe6998b370f659b80b",
+      "search": {
+        "verified": true,
+        "status": "verified",
+        "seconds": 4.749,
+        "trace": [
+          "nlinarith"
+        ],
+        "replay": true,
+        "replay_seconds": 3.487,
+        "proof_file": "train_mathd_algebra_109_replay.lean",
+        "accepted": true
+      }
+    }
+  ],
+  "cumulative_search_solved": 4,
+  "method": "bounded depth-first AND/OR search, goal structure, Lean premise search, replay, success-frequency ranking",
+  "limitations": "Small self-authored fixed regression suite; not an independent general-math benchmark. New search has additional compute; no MCTS or new neural gradient updates in this module."
+}
