@@ -1,9 +1,9 @@
 {
-  "round": 1,
+  "round": 2,
   "actions": {
     "norm_num": {
-      "wins": 1,
-      "tries": 1
+      "wins": 2,
+      "tries": 2
     },
     "constructor": {
       "wins": 1,
@@ -12,12 +12,21 @@
     "nlinarith": {
       "wins": 3,
       "tries": 3
+    },
+    "aesop": {
+      "wins": 1,
+      "tries": 1
+    },
+    "ring": {
+      "wins": 1,
+      "tries": 1
     }
   },
   "solved": {
     "945d1d0d9db696ebaf32392b84a4264a5a0f4221429b11a6f7694070c1ca1995": "mathd_algebra_10",
     "3d92877d22bbdd38dad5756486e40da5e6e4b2392b30b2c1da4504ec2b92b438": "mathd_algebra_101",
     "db6c101ca44a0b317d76b6bf9a002aaf7e973849e453cce4d3650dc4e681d721": "mathd_algebra_104",
-    "c7df461301538ed7339b5b2d0a96e3b0a1137e56824b73fe6998b370f659b80b": "mathd_algebra_109"
+    "c7df461301538ed7339b5b2d0a96e3b0a1137e56824b73fe6998b370f659b80b": "mathd_algebra_109",
+    "dba6b374faf4d498c83ec4cff3aafedd532539e447f4de15413250a46b4ca9b3": "mathd_algebra_110"
   }
 }
