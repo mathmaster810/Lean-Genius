@@ -49,9 +49,10 @@ def curriculum(seed,count,level,split):
     # Disjoint numeric ranges per split, changing every round.
     offset=1+100*(seed//10)+{"train":0,"validation":30,"test":60}[split]
     out=[]
+    aa=r.sample(range(1,26),count); bb=r.sample(range(1,26),count)
     for i in range(count):
-        a=offset+r.randrange(1,26); b=1+r.randrange(1,20)
-        n=2+(level%4)
+        a=offset+aa[i]; b=offset+bb[i]
+        n=2+min(level,4)
         family=(i+seed)%12
         if family==0: s=f"∀ x : ℕ, x + {a} ≥ x"
         elif family==1: s=f"∀ x : ℤ, (x + {a}) * (x + {b}) = x*x + ({a}+{b})*x + {a}*{b}"
@@ -87,7 +88,7 @@ def run_batch(project, items, output, tag, health=False):
     source=project/"GeniusRound.lean"
     source.write_text("\n".join(lines)+"\n",encoding="utf-8")
     p=subprocess.run(["lake","env","lean",source.name],cwd=project,
-                     capture_output=True,text=True,timeout=240)
+                     capture_output=True,text=True,timeout=420)
     log=p.stdout+"\n"+p.stderr
     (output/f"{tag}.lean").write_text(source.read_text(encoding="utf-8"),encoding="utf-8")
     (output/f"{tag}.log").write_text(log,encoding="utf-8")
@@ -174,7 +175,7 @@ def main():
                  for (i,a),r in sorted(tr.items())]
     with (state/"experience.jsonl").open("a",encoding="utf-8") as f:
         for e in experiences: f.write(json.dumps(e,ensure_ascii=False)+"\n")
-    new={"version":VERSION,"round":round_id,"level":level+int(promoted and after["top3"]>=7),
+    new={"version":VERSION,"round":round_id,"level":min(4,level+int(promoted and after["top3"]>=7)),
          "model":selected,"verified_rewards":old["verified_rewards"]+len(tr),
          "accepted_updates":accepted}
     ck.write_text(json.dumps(new,indent=2,allow_nan=False)+"\n",encoding="utf-8")
