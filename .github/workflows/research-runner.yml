@@ -51,8 +51,16 @@ jobs:
           python3 prover/solve.py /tmp/genius-statement.txt --project lean-project --output research-smoke --seconds 600
           cd lean-project
           lake env lean ../research-smoke/proof.lean
+      - name: Try a modular sublemma of Erdős 366
+        run: |
+          printf '%s\n' '∀ (n : ℕ), (8 ∣ n ∨ 8 ∣ (n + 1)) → n % 8 = 0 ∨ n % 8 = 7' > /tmp/erdos366-sublemma.txt
+          python3 prover/solve.py /tmp/erdos366-sublemma.txt --project lean-project --output erdos366-sublemma --seconds 600
+          cd lean-project
+          lake env lean ../erdos366-sublemma/proof.lean
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: research-smoke
-          path: research-smoke/
+          path: |
+            research-smoke/
+            erdos366-sublemma/
