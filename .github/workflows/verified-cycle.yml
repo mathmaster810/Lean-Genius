@@ -1,0 +1,71 @@
+name: Lean Genius - Verified learning cycle
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'training/verified_cycle.py'
+      - '.github/workflows/verified-cycle.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lean-genius-verified-cycle
+  cancel-in-progress: false
+jobs:
+  learn:
+    if: github.repository == 'mathmaster810/Lean-Genius' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Python source
+        run: python3 -m py_compile training/verified_cycle.py
+      - name: Install pinned Lean and Mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lean-project
+          echo 'leanprover/lean4:v4.19.0' > lean-project/lean-toolchain
+          cat > lean-project/lakefile.toml <<'EOF'
+          name = "GeniusWorkspace"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "v4.19.0"
+          EOF
+          curl --fail --location --show-error --silent --connect-timeout 15 --max-time 120 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd lean-project
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version
+          lake update
+          lake exe cache get
+      - name: Learn from verified attempts
+        run: |
+          python3 training/verified_cycle.py --project lean-project --state state/verified --output cycle-output
+      - name: Persist only validated state
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/verified/checkpoint.json state/verified/latest-report.json state/verified/experience.jsonl state/verified/history.jsonl
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record Lean-verified learning round'
+          git push origin HEAD:main
+      - name: Save diagnostic evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-cycle-evidence
+          path: |
+            cycle-output/
+            state/verified/latest-report.json
+          retention-days: 7
+          if-no-files-found: warn
