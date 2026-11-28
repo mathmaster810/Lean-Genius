@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'training/verified_cycle.py'
+      - 'training/problem_pool.py'
       - '.github/workflows/verified-cycle.yml'
 permissions:
   contents: read
@@ -24,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check Python source
         run: |
-          python3 -m py_compile training/verified_cycle.py
+          python3 -m py_compile training/verified_cycle.py training/problem_pool.py
       - name: Install pinned Lean and Mathlib
         shell: bash
         run: |
@@ -50,7 +51,7 @@ jobs:
           lake exe cache get
       - name: Learn from verified attempts
         run: |
-          python3 training/verified_cycle.py --project lean-project --state state/verified --output cycle-output
+          python3 training/verified_cycle.py --project lean-project --state state/verified --output cycle-output --external-source problems/curated.json
       - name: Persist only validated state
         run: |
           set -euo pipefail
