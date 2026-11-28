@@ -41,7 +41,7 @@ def make_runner(deadline, attempts, cap):
     def run(project, out, tag, src):
         start = time.monotonic()
         remaining = deadline - start
-        status, log = "budget_exhausted", ""
+        status, log, returncode, audit = "budget_exhausted", "", None, None
         if remaining > 0:
             # Each attempt gets a fresh Lean file; concurrent sessions do not collide.
             with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8",
@@ -52,7 +52,9 @@ def make_runner(deadline, attempts, cap):
                 p = subprocess.run(["lake", "env", "lean", path.name], cwd=project,
                     capture_output=True, text=True, timeout=min(cap, remaining))
                 log = p.stdout + "\n" + p.stderr
-                if p.returncode == 0 and classify(log, "GeniusTarget") is True and "sorry" not in log:
+                returncode = p.returncode
+                audit = classify(log, "GeniusTarget")
+                if returncode == 0 and audit is True and "sorry" not in log:
                     status = "verified"
                 else:
                     status = "rejected"
@@ -63,7 +65,7 @@ def make_runner(deadline, attempts, cap):
             finally:
                 path.unlink(missing_ok=True)
         result = {"verified":status=="verified", "status":status,
-                  "seconds":round(time.monotonic()-start,3)}
+                  "seconds":round(time.monotonic()-start,3), "returncode":returncode, "audit":audit}
         (out/(tag+".lean")).write_text(src, encoding="utf-8")
         (out/(tag+".log")).write_text(log, encoding="utf-8")
         attempts.append({"tag":tag, **result})
@@ -91,9 +93,19 @@ def solve(project, out, s, seconds, cap):
                 "theorem GeniusTarget", "axiom GeniusForbidden : False\ntheorem GeniusTarget"), False)]
         for name, src, expected in health:
             actual = check("health_"+name, src)
-            if actual != expected or attempts[-1]["status"] not in ("verified","rejected"):
+            row = attempts[-1]
+            if (actual != expected or row["status"] not in ("verified","rejected")
+                    or (name in ("sorry","axiom") and (row["returncode"] != 0 or row["audit"] is not False))
+                    or (name == "false" and row["returncode"] == 0)):
                 report["status"] = "health_check_failed"
                 return report
+        # A sorry probe is used solely to elaborate the exact target, never as a certificate.
+        check("statement_preflight", exp.source(s, ["sorry"]))
+        probe = attempts[-1]
+        if probe["returncode"] != 0 or probe["audit"] is not False:
+            report["status"] = ("statement_not_typechecked" if probe["status"] == "rejected"
+                                else probe["status"])
+            return report
         engine = (ROOT/"prover/Search.lean").read_text(encoding="utf-8")
         if "search ranked 5 96" not in engine:
             raise RuntimeError("Search engine interface changed")
