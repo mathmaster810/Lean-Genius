@@ -1,0 +1,41 @@
+name: Lean Genius - Mathlib corpus learning
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/mathlib-corpus.yml'
+permissions:
+  contents: read
+concurrency:
+  group: mathlib-corpus-experiment
+  cancel-in-progress: false
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve pinned Mathlib source
+        run: git clone --depth 1 --branch v4.19.0 https://github.com/leanprover-community/mathlib4.git mathlib-source
+      - name: Install CPU dependencies
+        run: python -m pip install 'scikit-learn==1.6.1' 'numpy==2.2.6' 'joblib==1.5.1'
+      - name: Train and assess tactic model
+        run: |
+          git -C mathlib-source rev-parse HEAD
+          python training/mathlib_corpus.py mathlib-source --cap 50000
+          git -C mathlib-source rev-parse HEAD > training-output/mathlib-commit.txt
+      - name: Preserve model and report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mathlib-corpus-experiment
+          path: training-output/
+          retention-days: 7
+          if-no-files-found: warn
