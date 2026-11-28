@@ -19,3 +19,16 @@ python3 prover/product_certificate.py statement.txt --project lean-project --out
 `python3 prover/check_products.py --project lean-project --output product-results` は同じ例題・Lean 制限で nlinarith 単独と補題つきの結果を記録する。これは開発用の回帰試験。ChatGPT と比較する場合は、両者から隠した新しい命題を先に固定し、同じ Mathlib・時間・試行数・補題利用条件で機械検証済み解答の件数を測る。
 
 同じ入口で、有理数係数の平方完成も探索する。目的の多項式を単項式の対称行列に表し、有理数で消去して重み付きの平方和を取り出す。係数を再展開して恒等式を確認し、Lean の sq_nonneg から独立に再生する。定数項を含む二次式と、一部の高次多項式（最大8次、基底16項）が対象。高次で選んだ行列の分解が失敗しても、元の不等式が偽とは判定しない。
+
+## リーマン予想・ナビエ–ストークスの混合学習
+
+[RHの形式化](https://github.com/leanprover-community/riemann-hypothesis/tree/38dc5337b9244e83d252781133df8c4871f7d0f4) と [NavierStokesAndEulerのNavierStokesディレクトリ](https://github.com/openai/NavierStokesAndEuler/tree/f9e8bc5b38b6e212696e8a30e3e91517af887bbd/NavierStokes) から、既存10分類に該当する証明の最初のタクティクを抽出。公開コードの構文からの教師あり学習で、引数付き simp なども同じ分類とする。ファイル分割、正規化後の同一命題を除外。宣言の構文抽出は近似で、類似命題や依存関係の重なりはありうる。
+
+既存の証明探索をこの重みで使うには prover/experiment.py の --checkpoint に state/joint/checkpoint.json を指定する。汎用モデルは従来通り state/verified/checkpoint.json。再訓練には NumPy と、上記コミットをチェックアウトした2つのディレクトリが必要。
+
+```sh
+python3 training/joint_sources.py --rh /path/to/rh --ns /path/to/ns --base state/verified/checkpoint.json --probes problems/joint-probes.json --out state/joint
+python3 training/check_joint_sources.py lean-project joint-results
+```
+
+後者は除外した出典ファイルから移植した6補題を Lean 4.19.0 / Mathlib で検査し、モデル順に最初に解けた候補を別プロセスで再検証する。上流全体のビルドや主定理の再証明は実施対象外。

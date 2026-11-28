@@ -1,0 +1,54 @@
+{
+  "method": "first source tactic imitation, not proof success",
+  "source_revisions": {
+    "rh": [
+      "38dc5337b9244e83d252781133df8c4871f7d0f4",
+      "src"
+    ],
+    "ns": [
+      "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+      "NavierStokes"
+    ]
+  },
+  "base_sha256": "87d2f1fbeafcc96794a9ddd110c7351c2abf43897a1557d9ffb01d9f9ce70f56",
+  "train_per_domain": 1128,
+  "frequency_top1": {
+    "rh": 232,
+    "ns": 259
+  },
+  "labels": {
+    "simp": 1385,
+    "rfl": 792,
+    "tauto": 3,
+    "aesop": 32,
+    "linarith": 23,
+    "positivity": 1,
+    "norm_num": 14,
+    "nlinarith": 4,
+    "ring": 2
+  },
+  "before": {
+    "rh": {
+      "total": 315,
+      "top1": 0,
+      "top3": 0
+    },
+    "ns": {
+      "total": 458,
+      "top1": 0,
+      "top3": 6
+    }
+  },
+  "after": {
+    "rh": {
+      "total": 315,
+      "top1": 218,
+      "top3": 312
+    },
+    "ns": {
+      "total": 458,
+      "top1": 288,
+      "top3": 448
+    }
+  }
+}
