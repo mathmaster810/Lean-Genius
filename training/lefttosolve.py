@@ -79,7 +79,7 @@ def audit(args):
     if journal.exists():
         for line in journal.read_text().splitlines():
             x=json.loads(line)
-            if x["revision"]==rev and x["verdict"] in ("accepted","rejected"):
+            if x["revision"]==rev and x["verdict"] in ("accepted","rejected") and (x["verdict"]!="accepted" or x.get("special_answer") or x.get("statement")):
                 old[x["path"]]=x
     deadline=time.monotonic()+args.budget
     env={**os.environ,"OMA_FC":str(fc)}
@@ -101,6 +101,7 @@ def audit(args):
                            kind=v.get("kind"),type=v.get("type"),polarity=v.get("polarity"),
                            target=v.get("target"),special_answer=bool(v.get("skipAxiomsOf")))
                 if rc!=0 and row["verdict"]=="accepted": row["verdict"]="fault"
+                if "timeout" in row["reason"].lower(): row["verdict"]="fault"
                 if row["verdict"]=="accepted":
                     row["labels"]=labels(raw.decode("utf-8"))
                     code=strip_comments(raw.decode("utf-8"))
@@ -109,16 +110,21 @@ def audit(args):
                     # type_of% identifiers alone are not training features.
                     decl=v.get("decl")
                     mod=v.get("imports")
-                    if (row["type"]=="proof" and not row["special_answer"] and decl and mod
-                        and re.fullmatch(r"[\w.]+",decl) and re.fullmatch(r"[\w.«»]+",mod)):
+                    theorem=v.get("theorem")
+                    direct=(row["type"]=="proof" and decl and mod
+                        and re.fullmatch(r"[\w.]+",decl) and re.fullmatch(r"[\w.«»]+",mod))
+                    if not row["special_answer"] and (direct or (theorem and re.fullmatch(r"[\w.]+",theorem))):
                         src=fc/f"GeniusType{os.getpid()}.lean"
-                        src.write_text(f"import {mod}\nset_option pp.width 100000 in\n#check @_root_.{decl}\n",encoding="utf-8")
+                        # Steps and reductions require their own already-audited context.
+                        text=(f"import {mod}\nset_option pp.width 100000 in\n#check @_root_.{decl}\n"
+                              if direct else raw.decode("utf-8")+f"\nset_option pp.width 100000 in\n#check @_root_.{theorem}\n")
+                        src.write_text(text,encoding="utf-8")
                         try:
                             remaining=max(1,int(deadline-time.monotonic()))
                             cr,typ=call(["lake","env","lean",src.name],fc,min(90,remaining),env)
                             if cr==0 and typ.strip():
                                 row["statement"]=" ".join(typ.split())
-                                if row["polarity"]=="disproof":
+                                if direct and row["polarity"]=="disproof":
                                     row["statement"]="¬ ("+row["statement"]+")"
                         finally:
                             src.unlink(missing_ok=True)
@@ -196,7 +202,7 @@ def train(args):
             "before_validation":baseval,"after_validation":newval,
             "before_test":metric(before,parts["test"]),"after_test":metric(after,parts["test"]),
             "complete":complete,"promoted":promoted,
-            "limitations":"Tactic-use imitation from full kernel-checked proofs; not a proof-success benchmark. Reductions, answer placeholders and unsupported goal/tactic formats are audited and indexed but not used for neural updates."}
+            "limitations":"Tactic-use imitation from full kernel-checked proofs; not a proof-success benchmark. Answer placeholders and unsupported goal/tactic formats are audited and indexed but not used for neural updates."}
     (out/"report.json").write_text(json.dumps(report,indent=2)+"\n")
     (out/"index.jsonl").write_text("".join(json.dumps(r,ensure_ascii=False)+"\n" for _,r in sorted(by_path.items())))
     if promoted:
