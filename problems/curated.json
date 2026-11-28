@@ -1,0 +1,42 @@
+{
+  "description": "ChatGPT-curated Lean proposition queue; no reference proofs. Original miniF2F (OpenAI, 2021), Apache-2.0; adapted from Lean 4 port. Validation split only.",
+  "license": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/LICENSE",
+  "problems": [
+    {
+      "id": "mathd_algebra_10",
+      "statement": "abs ((120 : ℝ) / 100 * 30 - 130 / 100 * 20) = 10",
+      "difficulty": 0,
+      "source": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_10.lean"
+    },
+    {
+      "id": "mathd_algebra_101",
+      "statement": "∀ (x : ℝ), x ^ 2 - 5 * x - 4 ≤ 10 → x ≥ -2 ∧ x ≤ 7",
+      "difficulty": 1,
+      "source": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_101.lean"
+    },
+    {
+      "id": "mathd_algebra_104",
+      "statement": "∀ (x : ℝ), 125 / 8 = x / 12 → x = 375 / 2",
+      "difficulty": 0,
+      "source": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_104.lean"
+    },
+    {
+      "id": "mathd_algebra_109",
+      "statement": "∀ (a b : ℝ), 3 * a + 2 * b = 12 → a = 4 → b = 0",
+      "difficulty": 0,
+      "source": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_109.lean"
+    },
+    {
+      "id": "mathd_algebra_11",
+      "statement": "∀ (a b : ℝ), a ≠ b → a ≠ 2 * b → (4 * a + 3 * b) / (a - 2 * b) = 5 → (a + 11 * b) / (a - b) = 2",
+      "difficulty": 2,
+      "source": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_11.lean"
+    },
+    {
+      "id": "mathd_algebra_110",
+      "statement": "∀ (q e : ℂ), q = 2 - 2 * Complex.I → e = 5 + 5 * Complex.I → q * e = 20",
+      "difficulty": 1,
+      "source": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_110.lean"
+    }
+  ]
+}
