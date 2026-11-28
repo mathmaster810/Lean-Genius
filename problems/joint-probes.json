@@ -1,0 +1,8 @@
+[
+ {"domain":"rh","file":"src/Lib/Adelic/TraceFormula/Convergence.lean","name":"add_le_of_thirteen_mul_cube_le","statement":"∀ (n B : ℕ), 0 < n → 13*n^3 ≤ B → 8*n^2 + 1 + 4*n^3 ≤ B"},
+ {"domain":"rh","file":"src/Lib/Adelic/TraceFormula/Convergence.lean","name":"eight_mul_sq_lt_of_thirteen_mul_cube_le","statement":"∀ (n B : ℕ), 0 < n → 13*n^3 ≤ B → 8*n^2 < B"},
+ {"domain":"rh","file":"src/New/Spanning/MainTerm/Frequencies.lean","name":"norm_lt_one_of_abs_lt","statement":"∀ (z : ℂ), |z.re| < 1/2 → |z.im| < 1/2 → ‖z‖ < 1"},
+ {"domain":"ns","file":"NavierStokes/StressAlgebra.lean","name":"stressFree_axial_lag_algebra","statement":"∀ (x L Ux Uxx : ℝ), x * (-2 * L * Uxx) + (-2 * L * Ux) = -2 * L * (x * Uxx + Ux)"},
+ {"domain":"ns","file":"NavierStokes/TerminalCompensation.lean","name":"square_change_add_of_disjoint","statement":"∀ (b p t : ℝ), p*t = 0 → (b+p+t)^2-b^2 = ((b+p)^2-b^2)+((b+t)^2-b^2)"},
+ {"domain":"ns","file":"NavierStokes/TangentProjection.lean","name":"complex_pressure_sign","statement":"∀ (A c : ℂ), c ≠ 0 → (Complex.I*c)*(Complex.I*A/c) = -A"}
+]
