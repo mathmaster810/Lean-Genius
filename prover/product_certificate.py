@@ -39,7 +39,7 @@ def polynomial(text, variables):
             a = parse(node.left)
             if isinstance(node.op, ast.Pow):
                 exponent = node.right
-                if isinstance(exponent, ast.Constant) and type(exponent.value) is int and 0 <= exponent.value <= 4:
+                if isinstance(exponent, ast.Constant) and type(exponent.value) is int and 0 <= exponent.value <= 8:
                     result = {(): 1}
                     for _ in range(exponent.value):
                         result = bounded_mul(result, a)
@@ -98,6 +98,53 @@ def certificate(target, facts):
     return None
 
 
+def square_certificate(target):
+    """Recover rational weighted squares by exact symmetric elimination."""
+    # A term can index a diagonal entry when every variable has even exponent.
+    # For quadratics this gives the affine basis of any PSD form. In higher
+    # degree several Gram matrices can represent one polynomial; try one.
+    basis = sorted({m[::2] for m in target if len(m) % 2 == 0 and m[::2] == m[1::2]})
+    if not basis or len(basis) > 16:
+        return None
+    size = len(basis)
+    matrix = [[Fraction(0) for _ in basis] for _ in basis]
+    remaining = target.copy()
+    for i, monomial in enumerate(basis):
+        matrix[i][i] = Fraction(remaining.pop(tuple(sorted(monomial * 2))))
+    for i, j in itertools.combinations(range(size), 2):
+        term = tuple(sorted(basis[i] + basis[j]))
+        matrix[i][j] = matrix[j][i] = Fraction(remaining.pop(term, 0), 2)
+    if remaining:
+        return None
+
+    terms = []
+    reconstructed = {}
+    for i in range(size):
+        pivot = matrix[i][i]
+        row = matrix[i][i:]
+        if pivot < 0 or (not pivot and any(row)):
+            return None
+        if not pivot:
+            continue
+        # pivot * (row / pivot)^2. Clear denominators inside the square so
+        # Lean only needs integer arithmetic and a final positive scaling.
+        normalized = [v / pivot for v in row]
+        scale = math.lcm(*(v.denominator for v in normalized))
+        linear = {m: int(scale*v) for m, v in zip(basis[i:], normalized) if v}
+        pieces = [f'({c} : ℝ)' + ''.join(' * ' + x for x in m) for m, c in linear.items()]
+        weight = pivot / (scale*scale)
+        square = multiply(linear, linear)
+        reconstructed = add(reconstructed, square, weight)
+        terms.append((weight, Fact(square, '(sq_nonneg (' + ' + '.join(pieces) + '))')))
+        for j in range(i+1, size):
+            for k in range(j, size):
+                value = matrix[j][k] - matrix[i][j]*matrix[i][k]/pivot
+                if value.numerator.bit_length() + value.denominator.bit_length() > 512:
+                    return None
+                matrix[j][k] = matrix[k][j] = value
+    return terms if reconstructed == target else None
+
+
 def synthesize(statement):
     """Return a Lean proof script, or None when unsupported or budget exhausted."""
     m = re.fullmatch(r'∀\s*\(([A-Za-z0-9_ ]+)\s*:\s*ℝ\)\s*,\s*(.+)', ' '.join(statement.split()))
@@ -149,7 +196,7 @@ def synthesize(statement):
     proof = ['intro ' + ' '.join(names + hyp)]
     if not target:
         return proof + ['ring_nf <;> exact le_rfl']
-    terms = certificate(target, facts)
+    terms = square_certificate(target) or certificate(target, facts)
     if not terms:
         return None
     # Positive integer weights suffice after clearing the rational denominators.
@@ -159,7 +206,9 @@ def synthesize(statement):
         n = int(denominator * weight)
         weighted.append(fact.proof if n == 1 else
                         f'(mul_nonneg (by norm_num : (0 : ℝ) ≤ {n}) {fact.proof})')
-    evidence = weighted[0] if len(weighted) == 1 else f'(add_nonneg {weighted[0]} {weighted[1]})'
+    evidence = weighted[0]
+    for proof_term in weighted[1:]:
+        evidence = f'(add_nonneg {evidence} {proof_term})'
     return proof + [f'nlinarith only [{evidence}]']
 
 
