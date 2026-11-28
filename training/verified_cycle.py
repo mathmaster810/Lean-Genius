@@ -32,11 +32,54 @@ def forward(model,s):
     p = [sigmoid(sum(a*b for a,b in zip(row,h+[1.]))) for row in model["v"]]
     return x,h,p
 
+def fuse_models(verified, joint):
+    """Pack both trained hidden layers into one model; preserve both expert heads."""
+    width = len(verified["w"])
+    other = len(joint["w"])
+    if min(width, other) < 1:
+        raise ValueError("Empty expert")
+    for m, h in ((verified, width), (joint, other)):
+        if len(m["v"]) != len(ACTIONS) or any(len(row) != h+1 for row in m["v"]):
+            raise ValueError("Incompatible tactic vocabulary or hidden width")
+        if any(len(row) != len(features("")) for row in m["w"]):
+            raise ValueError("Incompatible feature vocabulary")
+        if not all(math.isfinite(x) for row in m["w"]+m["v"] for x in row):
+            raise ValueError("Non-finite checkpoint")
+    # The packed network's logit is the exact arithmetic mean of expert logits.
+    w = [row.copy() for row in verified["w"]+joint["w"]]
+    v = [[0.5*x for x in a[:-1]+b[:-1]]+[(a[-1]+b[-1])*0.5]
+         for a,b in zip(verified["v"],joint["v"])]
+    return {"w":w, "v":v, "fusion":{"split":width,
+            "biases":[[row[-1] for row in m["v"]] for m in (verified,joint)]}}
+
+def expert_orders(model, s):
+    _,h,_ = forward(model,s)
+    split = model["fusion"]["split"]
+    biases = model["fusion"]["biases"]
+    logits = [[2*sum(a*b for a,b in zip(row[:split],h[:split]))+biases[0][j]
+               for j,row in enumerate(model["v"])],
+              [2*sum(a*b for a,b in zip(row[split:-1],h[split:]))+biases[1][j]
+               for j,row in enumerate(model["v"])]]
+    return [sorted(range(len(ACTIONS)),key=lambda j:(-values[j],j)) for values in logits]
+
 def order(model,s):
     p=forward(model,s)[2]
-    return sorted(range(len(ACTIONS)),key=lambda j:(-p[j],j))
+    if "fusion" not in model:
+        return sorted(range(len(ACTIONS)),key=lambda j:(-p[j],j))
+    experts = expert_orders(model,s)
+    positions = [{a:i for i,a in enumerate(r)} for r in experts]
+    # Rank-based combination avoids comparing differently calibrated confidence scores.
+    consensus = sorted(range(len(ACTIONS)),
+        key=lambda j:(-sum(1/(3+r[j]) for r in positions),-p[j],j))
+    if model["fusion"].get("mode") == "consensus":
+        return consensus
+    # Keep both specialists' top three tactics in the first six slots.
+    prefix = list(dict.fromkeys(a for pair in zip(*(r[:3] for r in experts)) for a in pair))
+    return prefix+[a for a in consensus if a not in prefix]
 
 def update(model,s,a,reward,lr=.04):
+    if "fusion" in model:
+        raise ValueError("Train the original expert checkpoints, then fuse again")
     x,h,p=forward(model,s)
     delta=p[a]-reward
     prev=model["v"][a][:-1].copy()
