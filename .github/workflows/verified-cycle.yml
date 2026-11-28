@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'training/verified_cycle.py'
+      - 'training/problem_pool.py'
       - '.github/workflows/verified-cycle.yml'
 permissions:
   contents: read
@@ -23,7 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check Python source
-        run: python3 -m py_compile training/verified_cycle.py
+        run: |
+          python3 -m py_compile training/verified_cycle.py training/problem_pool.py
+          python3 training/problem_pool.py
       - name: Install pinned Lean and Mathlib
         shell: bash
         run: |
@@ -47,15 +50,29 @@ jobs:
           lean --version
           lake update
           lake exe cache get
+      - name: Retrieve pinned miniF2F validation problems
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p problem-source
+          git -C problem-source init -q
+          git -C problem-source remote add origin https://github.com/yangky11/miniF2F-lean4.git
+          git -C problem-source fetch --depth=1 origin 5746b7d6c47855ce1294bed87329618ff7f1bc31
+          git -C problem-source checkout --detach FETCH_HEAD
+          test "$(git -C problem-source rev-parse HEAD)" = 5746b7d6c47855ce1294bed87329618ff7f1bc31
+          mkdir -p cycle-output
+          cp problem-source/LICENSE cycle-output/miniF2F-LICENSE
+          printf '%s\n' 'Source: https://github.com/yangky11/miniF2F-lean4' 'Revision: 5746b7d6c47855ce1294bed87329618ff7f1bc31' 'Adapted theorem statements only; original proof bodies excluded.' 'Original miniF2F: https://github.com/openai/miniF2F' > cycle-output/miniF2F-SOURCE.txt
       - name: Learn from verified attempts
         run: |
-          python3 training/verified_cycle.py --project lean-project --state state/verified --output cycle-output
+          python3 training/verified_cycle.py --project lean-project --state state/verified --output cycle-output --external-source problem-source
       - name: Persist only validated state
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add state/verified/checkpoint.json state/verified/latest-report.json state/verified/experience.jsonl state/verified/history.jsonl
+          if test -f state/verified/pool.json; then git add state/verified/pool.json; fi
           git diff --cached --quiet && exit 0
           git commit -m 'Record Lean-verified learning round'
           git push origin HEAD:main
