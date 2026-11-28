@@ -1,0 +1,58 @@
+name: Direct open problem search
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/open-problem-direct.yml'
+permissions:
+  contents: read
+jobs:
+  search:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [prove, disprove]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Lean
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lean-project
+          echo 'leanprover/lean4:v4.19.0' > lean-project/lean-toolchain
+          cat > lean-project/lakefile.toml <<'EOF'
+          name = "GeniusWorkspace"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "v4.19.0"
+          EOF
+          curl --fail --location --show-error --silent https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd lean-project
+          lake update
+          lake exe cache get
+      - name: Search full original proposition mse-2615963
+        shell: bash
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          cat > /tmp/statement.txt <<'EOF'
+          ∀ n : ℕ, 1 < n → (n.Prime ↔ Int.ModEq (n : ℤ) (∑ k ∈ Finset.range n, (Polynomial.Chebyshev.C ℤ ((n : ℤ) - 1)).eval (k : ℤ)) (-1))
+          EOF
+          if [ "$MODE" = disprove ]; then
+            python3 -c 'from pathlib import Path; p=Path("/tmp/statement.txt"); p.write_text("¬ ("+p.read_text().strip()+")")'
+          fi
+          python3 prover/solve.py /tmp/statement.txt --project lean-project --output open-result --seconds 1800 --attempt-seconds 300
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mse-2615963-${{ matrix.mode }}
+          path: open-result/
+          if-no-files-found: warn
