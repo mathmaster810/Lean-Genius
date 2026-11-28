@@ -1,0 +1,103 @@
+name: Learn from all merged Left to Solve proofs
+on:
+  workflow_dispatch:
+    inputs:
+      source_ref:
+        description: "Upstream snapshot (use the same commit to resume)"
+        default: "8258df88ca2331c1f7c87b72da7e6acaa459a555"
+        required: true
+  push:
+    paths:
+      - '.github/workflows/lefttosolve-learning.yml'
+permissions:
+  contents: read
+concurrency:
+  group: lefttosolve-learning
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.pin.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lefttosolve2/open-math-agents
+          ref: ${{ inputs.source_ref || '8258df88ca2331c1f7c87b72da7e6acaa459a555' }}
+          persist-credentials: false
+          sparse-checkout: |
+            tools
+      - id: pin
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  audit:
+    needs: snapshot
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: lefttosolve2/open-math-agents
+          ref: ${{ needs.snapshot.outputs.sha }}
+          path: oma
+          persist-credentials: false
+      - name: Restore audit progress for this exact snapshot
+        uses: actions/cache/restore@v4
+        with:
+          path: audit-results
+          key: lts-audit-v1-${{ needs.snapshot.outputs.sha }}-${{ matrix.shard }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lts-audit-v1-${{ needs.snapshot.outputs.sha }}-${{ matrix.shard }}-
+      - name: Prepare pinned checker environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 training/lefttosolve.py selftest
+          C=$(python3 -c 'import json;print(json.load(open("oma/data/catalog.json"))["meta"]["upstreamCommit"])')
+          git init -q fc
+          git -C fc remote add origin https://github.com/google-deepmind/formal-conjectures.git
+          git -C fc fetch --depth 1 origin "$C"
+          git -C fc checkout --detach FETCH_HEAD
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd fc
+          lake exe cache get
+      - name: Check assigned proof files and collect verified experience
+        run: python3 training/lefttosolve.py audit --repo oma --fc fc --out audit-results --shard ${{ matrix.shard }} --shards 16 --budget 2400
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: audit-results
+          key: lts-audit-v1-${{ needs.snapshot.outputs.sha }}-${{ matrix.shard }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lts-audit-${{ matrix.shard }}
+          path: audit-results/
+  learn:
+    needs: [snapshot, audit]
+    if: ${{ always() && needs.snapshot.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: lts-audit-*
+          path: audits
+      - name: Train and evaluate on separately grouped problem families
+        run: python3 training/lefttosolve.py train --audits audits --out lts-learning
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lts-learning
+          path: lts-learning/
