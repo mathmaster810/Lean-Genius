@@ -70,3 +70,75 @@
 {"round": 1, "statement": "∀ x : ℝ, (x + 125)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
 {"round": 1, "statement": "∀ x : ℝ, (x + 125)^2 ≥ 0", "tactic": "tauto", "reward": 0}
 {"round": 1, "statement": "∀ x : ℝ, (x + 125)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 225 → x + 208 > 432", "tactic": "ring", "reward": 0}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 225 → x + 208 > 432", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 225 → x + 208 > 432", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 225 → x + 208 > 432", "tactic": "tauto", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, (x + 226)^2 = x^2 + 2*226*x + 226^2", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, (x + 226)^2 = x^2 + 2*226*x + 226^2", "tactic": "omega", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, (x + 226)^2 = x^2 + 2*226*x + 226^2", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 226)^2 = x^2 + 2*226*x + 226^2", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x = 206 ∧ x ≤ 418 → x = 206", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x = 206 ∧ x ≤ 418 → x = 206", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x = 206 ∧ x ≤ 418 → x = 206", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x = 206 ∧ x ≤ 418 → x = 206", "tactic": "aesop", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x = 210 → x + 222 = 432", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, x = 210 → x + 222 = 432", "tactic": "norm_num", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, x = 210 → x + 222 = 432", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x = 210 → x + 222 = 432", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x + 222 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x + 222 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x + 222 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x + 222 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 205) * (x + 223) = x*x + (205+223)*x + 205*223", "tactic": "ring", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 205) * (x + 223) = x*x + (205+223)*x + 205*223", "tactic": "norm_num", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, (x + 205) * (x + 223) = x*x + (205+223)*x + 205*223", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 205) * (x + 223) = x*x + (205+223)*x + 205*223", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x ≤ 212 → x + 215 ≤ 427", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, x ≤ 212 → x + 215 ≤ 427", "tactic": "simp", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, x ≤ 212 → x + 215 ≤ 427", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x ≤ 212 → x + 215 ≤ 427", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, (x + 207)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 2, "statement": "∀ x : ℝ, (x + 207)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, (x + 207)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 2, "statement": "∀ x : ℝ, (x + 207)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x * 202 + x * 218 = x * (202+218)", "tactic": "norm_num", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x * 202 + x * 218 = x * (202+218)", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x * 202 + x * 218 = x * (202+218)", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x * 202 + x * 218 = x * (202+218)", "tactic": "aesop", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, x - 215 + 215 = x", "tactic": "norm_num", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x - 215 + 215 = x", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x - 215 + 215 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x - 215 + 215 = x", "tactic": "tauto", "reward": 0}
+{"round": 2, "statement": "(208 : ℕ) ^ 3 > 0", "tactic": "ring", "reward": 0}
+{"round": 2, "statement": "(208 : ℕ) ^ 3 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 2, "statement": "(208 : ℕ) ^ 3 > 0", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "(208 : ℕ) ^ 3 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x < 203 → x + 203 < 406", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x < 203 → x + 203 < 406", "tactic": "ring", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x < 203 → x + 203 < 406", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x < 203 → x + 203 < 406", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 217 → x + 205 > 421", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 217 → x + 205 > 421", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 217 → x + 205 > 421", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℝ, x ≥ 217 → x + 205 > 421", "tactic": "tauto", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, (x + 211)^2 = x^2 + 2*211*x + 211^2", "tactic": "simp", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, (x + 211)^2 = x^2 + 2*211*x + 211^2", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 211)^2 = x^2 + 2*211*x + 211^2", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 211)^2 = x^2 + 2*211*x + 211^2", "tactic": "positivity", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x = 219 ∧ x ≤ 433 → x = 219", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x = 219 ∧ x ≤ 433 → x = 219", "tactic": "norm_num", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x = 219 ∧ x ≤ 433 → x = 219", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x = 219 ∧ x ≤ 433 → x = 219", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x = 209 → x + 202 = 411", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, x = 209 → x + 202 = 411", "tactic": "omega", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x = 209 → x + 202 = 411", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, x = 209 → x + 202 = 411", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x + 211 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x + 211 ≥ x", "tactic": "ring", "reward": 0}
+{"round": 2, "statement": "∀ x : ℕ, x + 211 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℕ, x + 211 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 216) * (x + 220) = x*x + (216+220)*x + 216*220", "tactic": "rfl", "reward": 0}
+{"round": 2, "statement": "∀ x : ℤ, (x + 216) * (x + 220) = x*x + (216+220)*x + 216*220", "tactic": "linarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 216) * (x + 220) = x*x + (216+220)*x + 216*220", "tactic": "nlinarith", "reward": 1}
+{"round": 2, "statement": "∀ x : ℤ, (x + 216) * (x + 220) = x*x + (216+220)*x + 216*220", "tactic": "tauto", "reward": 0}

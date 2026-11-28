@@ -1,21 +1,38 @@
 {
   "version": 1,
-  "round": 1,
-  "level": 0,
-  "resumed": false,
+  "round": 2,
+  "level": 1,
+  "resumed": true,
   "health_checks_passed": 4,
+  "external_curriculum": {
+    "source": "ChatGPT-curated local Lean proposition queue",
+    "revision": "curated-queue-v1",
+    "split": "Training only; official benchmark Test excluded",
+    "status": "verified_attempts",
+    "target_difficulty": 0,
+    "scanned_files": 6,
+    "eligible": 6,
+    "typechecked": 6,
+    "selected": 4,
+    "attempts": 16,
+    "verified_successes": 4,
+    "solved": 2,
+    "next_target_difficulty": 0,
+    "cumulative_solved": 2,
+    "limitations": "Local propositions supplied by ChatGPT; Lean typechecks each selected statement; no network access or official benchmark score."
+  },
   "train_problems": 18,
   "train_attempts": 72,
-  "verified_train_successes": 33,
+  "verified_train_successes": 44,
   "train_problems_solved": 18,
   "validation_before": {
-    "top1": 3,
+    "top1": 7,
     "top3": 8,
     "oracle": 8,
     "total": 8
   },
   "validation_candidate": {
-    "top1": 7,
+    "top1": 8,
     "top3": 8,
     "oracle": 8,
     "total": 8
@@ -23,13 +40,13 @@
   "promoted": true,
   "weights_changed": true,
   "test_previous": {
-    "top1": 4,
+    "top1": 7,
     "top3": 8,
     "oracle": 8,
     "total": 8
   },
   "test_selected": {
-    "top1": 7,
+    "top1": 8,
     "top3": 8,
     "oracle": 8,
     "total": 8

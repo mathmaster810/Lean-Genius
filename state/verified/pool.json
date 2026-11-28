@@ -1,0 +1,63 @@
+{
+  "target": 0,
+  "items": {
+    "c7df461301538ed7339b5b2d0a96e3b0a1137e56824b73fe6998b370f659b80b": {
+      "id": "mathd_algebra_109",
+      "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_109.lean",
+      "difficulty": 0,
+      "last_round": 2,
+      "tries": 1,
+      "solved": true,
+      "tactic_rewards": {
+        "linarith": 1,
+        "nlinarith": 1,
+        "simp": 0,
+        "tauto": 0
+      }
+    },
+    "945d1d0d9db696ebaf32392b84a4264a5a0f4221429b11a6f7694070c1ca1995": {
+      "id": "mathd_algebra_10",
+      "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_10.lean",
+      "difficulty": 0,
+      "last_round": 2,
+      "tries": 1,
+      "solved": false,
+      "tactic_rewards": {
+        "linarith": 0,
+        "nlinarith": 0,
+        "positivity": 0,
+        "rfl": 0
+      }
+    },
+    "db6c101ca44a0b317d76b6bf9a002aaf7e973849e453cce4d3650dc4e681d721": {
+      "id": "mathd_algebra_104",
+      "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_104.lean",
+      "difficulty": 0,
+      "last_round": 2,
+      "tries": 1,
+      "solved": true,
+      "tactic_rewards": {
+        "linarith": 1,
+        "nlinarith": 1,
+        "simp": 0,
+        "rfl": 0
+      }
+    },
+    "dba6b374faf4d498c83ec4cff3aafedd532539e447f4de15413250a46b4ca9b3": {
+      "id": "mathd_algebra_110",
+      "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_110.lean",
+      "difficulty": 1,
+      "last_round": 2,
+      "tries": 1,
+      "solved": false,
+      "tactic_rewards": {
+        "linarith": 0,
+        "nlinarith": 0,
+        "ring": 0,
+        "positivity": 0
+      }
+    }
+  },
+  "source": "ChatGPT-curated local Lean proposition queue",
+  "revision": "curated-queue-v1"
+}
