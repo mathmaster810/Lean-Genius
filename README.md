@@ -32,3 +32,19 @@ python3 training/check_joint_sources.py lean-project joint-results
 ```
 
 後者は除外した出典ファイルから移植した6補題を Lean 4.19.0 / Mathlib で検査し、モデル順に最初に解けた候補を別プロセスで再検証する。上流全体のビルドや主定理の再証明は実施対象外。
+
+
+## 未解決問題への研究用入口（2026-11-28）
+
+ChatGPTが対象の命題をLean形式に変換し、信頼できる単一の命題だけをUTF-8ファイルに保存する（宣言、証明、独自公理は入れない）。Lean Geniusは証明探索のみを担当する。
+
+```sh
+python3 prover/solve.py --selftest
+python3 prover/solve.py statement.txt --project lean-project --output research-run-001 --seconds 600
+```
+
+実行には既存のLean 4.19.0 / Mathlib v4.19.0ワークスペースが必要。セットアップは [CI](.github/workflows/research-runner.yml) を参照。出力ディレクトリは実行ごとに新規のものを指定する。混合学習と従来のチェックポイントを交互に使い、探索の深さ・ノード予算を増やす（各試行と全体に時間制限）。既存の積・平方和証明探索も使う。
+
+`report.json` の status が `verified` の場合だけ `proof.lean` を採用する。証明は別プロセスで再検査し、許可された標準公理以外を拒否する。失敗時は各試行のLeanソースとログを残す。未発見・時間切れは偽命題の証明ではない。独自定義を要する命題や1200文字超の命題には現状対応していない。公開リポジトリや公開CIに未公開の研究内容・秘密情報を送らない。
+
+CIが成功するまで、この入口のLean実機動作は未確認とする。既存の学習重みは保持し、この入口は重みを書き換えない。
