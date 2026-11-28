@@ -116,6 +116,15 @@ def solve(project, out, s, seconds, cap):
             raw = (ROOT/"state"/name/"checkpoint.json").read_bytes()
             expert_models[name] = json.loads(raw)["model"]
             expert_hashes[name] = hashlib.sha256(raw).hexdigest()
+        learned = ROOT/"state/lefttosolve/checkpoint.json"
+        if learned.is_file():
+            ck=json.loads(learned.read_text(encoding="utf-8"))
+            if (ck.get("base_sha256")==expert_hashes["joint"] and
+                ck.get("report",{}).get("complete") and
+                ck.get("report",{}).get("promoted") and
+                ck.get("regression",{}).get("passed") is True):
+                expert_models["joint"]=ck["model"]
+                report["lefttosolve_revision"]=ck["source"]
         model = fuse_models(expert_models["verified"], expert_models["joint"])
         report["fusion"] = {"hidden_units":len(model["w"]), "experts":expert_hashes,
                             "balanced_order":[ACTIONS[i] for i in order(model,s)]}
