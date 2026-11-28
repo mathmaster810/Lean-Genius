@@ -86,6 +86,8 @@ jobs:
     needs: [snapshot, audit]
     if: ${{ always() && needs.snapshot.result == 'success' }}
     runs-on: ubuntu-latest
+    outputs:
+      approved: ${{ steps.gate.outputs.approved }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -96,8 +98,85 @@ jobs:
           path: audits
       - name: Train and evaluate on separately grouped problem families
         run: python3 training/lefttosolve.py train --audits audits --out lts-learning
+      - name: Check for corpus-qualified candidate
+        id: candidate
+        run: |
+          if test -f lts-learning/checkpoint.json; then echo "ready=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Set up independent Lean regression workspace
+        if: steps.candidate.outputs.ready == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lean-project
+          echo 'leanprover/lean4:v4.19.0' > lean-project/lean-toolchain
+          cat > lean-project/lakefile.toml <<'EOF'
+          name = "GeniusWorkspace"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "v4.19.0"
+          EOF
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd lean-project
+          lake update
+          lake exe cache get
+      - name: Independent Lean proof regression
+        id: gate
+        if: steps.candidate.outputs.ready == 'true'
+        run: |
+          python3 prover/check_lefttosolve_promotion.py --project lean-project --candidate lts-learning/checkpoint.json --output lts-learning/regression
+          echo "approved=true" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: lts-learning
           path: lts-learning/
+  activate:
+    needs: learn
+    if: ${{ needs.learn.outputs.approved == 'true' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: lts-learning
+          path: candidate
+      - name: Publish only validated numeric weights
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, hashlib, math
+          from pathlib import Path
+          p=Path("candidate/checkpoint.json")
+          ck=json.loads(p.read_text())
+          gate=json.loads(Path("candidate/regression/regression.json").read_text())
+          raw=Path("state/joint/checkpoint.json").read_bytes()
+          assert ck["base_sha256"]==hashlib.sha256(raw).hexdigest()
+          assert ck["report"]["complete"] and ck["report"]["promoted"] and gate["passed"] is True
+          m=ck["model"]
+          base=json.loads(raw)["model"]
+          for key in ("w","v"):
+              assert len(m[key])==len(base[key])
+              assert all(len(a)==len(b) and all(isinstance(x,(float,int)) and math.isfinite(x) for x in a) for a,b in zip(m[key],base[key]))
+          clean={"model":{"w":m["w"],"v":m["v"]},"source":ck["source"],
+                 "base_sha256":ck["base_sha256"],"report":{"complete":True,"promoted":True},
+                 "regression":{"passed":True,"old":gate["old"],"new":gate["new"],"total":gate["total"]}}
+          dst=Path("state/lefttosolve/checkpoint.json")
+          dst.parent.mkdir(parents=True,exist_ok=True)
+          dst.write_text(json.dumps(clean,allow_nan=False,indent=2)+"\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/lefttosolve/checkpoint.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Activate audited Left to Solve learning candidate"
+          git push origin HEAD:main
