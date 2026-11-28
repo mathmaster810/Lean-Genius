@@ -1,0 +1,69 @@
+name: Lean Genius - Compositional policy candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/portfolio-candidate.yml'
+      - 'training/portfolio.py'
+      - 'problems/portfolio-training.json'
+permissions:
+  contents: read
+concurrency:
+  group: lean-genius-verified-cycle
+  cancel-in-progress: false
+jobs:
+  candidate:
+    if: github.repository == 'mathmaster810/Lean-Genius' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check Python source
+        run: python3 -m py_compile training/portfolio.py prover/experiment.py
+      - name: Prepare pinned Lean and Mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p lean-project
+          echo 'leanprover/lean4:v4.19.0' > lean-project/lean-toolchain
+          cat > lean-project/lakefile.toml <<'EOF'
+          name = "GeniusWorkspace"
+          version = "0.1.0"
+          [[require]]
+          name = "mathlib"
+          git = "https://github.com/leanprover-community/mathlib4.git"
+          rev = "v4.19.0"
+          EOF
+          curl --fail --location --show-error --silent --connect-timeout 15 --max-time 120 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+          sh /tmp/elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          cd lean-project
+          elan toolchain install "$(cat lean-toolchain)"
+          lake update
+          lake exe cache get
+      - name: Paired benchmark and training
+        run: |
+          python3 training/portfolio.py --project lean-project --checkpoint state/verified/checkpoint.json --queue problems/curated.json --extra problems/portfolio-training.json --state state/portfolio --output portfolio-output
+      - name: Persist candidate separately
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/portfolio
+          git diff --cached --quiet && exit 0
+          git commit -m 'Record compositional policy candidate results'
+          git push origin HEAD:main
+      - name: Preserve candidate diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-candidate-evidence
+          path: portfolio-output/
+          retention-days: 7
+          if-no-files-found: warn
