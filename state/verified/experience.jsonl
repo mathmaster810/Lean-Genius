@@ -142,3 +142,75 @@
 {"round": 2, "statement": "∀ x : ℤ, (x + 216) * (x + 220) = x*x + (216+220)*x + 216*220", "tactic": "linarith", "reward": 1}
 {"round": 2, "statement": "∀ x : ℤ, (x + 216) * (x + 220) = x*x + (216+220)*x + 216*220", "tactic": "nlinarith", "reward": 1}
 {"round": 2, "statement": "∀ x : ℤ, (x + 216) * (x + 220) = x*x + (216+220)*x + 216*220", "tactic": "tauto", "reward": 0}
+{"round": 3, "statement": "(319 : ℕ) ^ 4 > 0", "tactic": "simp", "reward": 1}
+{"round": 3, "statement": "(319 : ℕ) ^ 4 > 0", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "(319 : ℕ) ^ 4 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "(319 : ℕ) ^ 4 > 0", "tactic": "positivity", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x < 311 → x + 307 < 618", "tactic": "rfl", "reward": 0}
+{"round": 3, "statement": "∀ x : ℕ, x < 311 → x + 307 < 618", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x < 311 → x + 307 < 618", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x < 311 → x + 307 < 618", "tactic": "aesop", "reward": 0}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 321 → x + 321 > 641", "tactic": "rfl", "reward": 0}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 321 → x + 321 > 641", "tactic": "ring", "reward": 0}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 321 → x + 321 > 641", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 321 → x + 321 > 641", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, (x + 318)^2 = x^2 + 2*318*x + 318^2", "tactic": "simp", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, (x + 318)^2 = x^2 + 2*318*x + 318^2", "tactic": "norm_num", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, (x + 318)^2 = x^2 + 2*318*x + 318^2", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, (x + 318)^2 = x^2 + 2*318*x + 318^2", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x = 324 ∧ x ≤ 638 → x = 324", "tactic": "omega", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x = 324 ∧ x ≤ 638 → x = 324", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x = 324 ∧ x ≤ 638 → x = 324", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x = 324 ∧ x ≤ 638 → x = 324", "tactic": "tauto", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x = 308 → x + 313 = 621", "tactic": "rfl", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, x = 308 → x + 313 = 621", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x = 308 → x + 313 = 621", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x = 308 → x + 313 = 621", "tactic": "aesop", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x + 310 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x + 310 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x + 310 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x + 310 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, (x + 303) * (x + 326) = x*x + (303+326)*x + 303*326", "tactic": "simp", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, (x + 303) * (x + 326) = x*x + (303+326)*x + 303*326", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, (x + 303) * (x + 326) = x*x + (303+326)*x + 303*326", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, (x + 303) * (x + 326) = x*x + (303+326)*x + 303*326", "tactic": "tauto", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, x ≤ 314 → x + 322 ≤ 636", "tactic": "rfl", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, x ≤ 314 → x + 322 ≤ 636", "tactic": "simp", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, x ≤ 314 → x + 322 ≤ 636", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x ≤ 314 → x + 322 ≤ 636", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℝ, (x + 318)^2 ≥ 0", "tactic": "norm_num", "reward": 0}
+{"round": 3, "statement": "∀ x : ℝ, (x + 318)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 3, "statement": "∀ x : ℝ, (x + 318)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℝ, (x + 318)^2 ≥ 0", "tactic": "aesop", "reward": 0}
+{"round": 3, "statement": "∀ x : ℕ, x * 312 + x * 305 = x * (312+305)", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x * 312 + x * 305 = x * (312+305)", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x * 312 + x * 305 = x * (312+305)", "tactic": "tauto", "reward": 0}
+{"round": 3, "statement": "∀ x : ℕ, x * 312 + x * 305 = x * (312+305)", "tactic": "aesop", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, x - 304 + 304 = x", "tactic": "ring", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x - 304 + 304 = x", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x - 304 + 304 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x - 304 + 304 = x", "tactic": "tauto", "reward": 0}
+{"round": 3, "statement": "(326 : ℕ) ^ 4 > 0", "tactic": "omega", "reward": 1}
+{"round": 3, "statement": "(326 : ℕ) ^ 4 > 0", "tactic": "ring", "reward": 0}
+{"round": 3, "statement": "(326 : ℕ) ^ 4 > 0", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "(326 : ℕ) ^ 4 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x < 309 → x + 312 < 621", "tactic": "rfl", "reward": 0}
+{"round": 3, "statement": "∀ x : ℕ, x < 309 → x + 312 < 621", "tactic": "norm_num", "reward": 0}
+{"round": 3, "statement": "∀ x : ℕ, x < 309 → x + 312 < 621", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x < 309 → x + 312 < 621", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 323 → x + 306 > 628", "tactic": "omega", "reward": 0}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 323 → x + 306 > 628", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 323 → x + 306 > 628", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℝ, x ≥ 323 → x + 306 > 628", "tactic": "aesop", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, (x + 308)^2 = x^2 + 2*308*x + 308^2", "tactic": "rfl", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, (x + 308)^2 = x^2 + 2*308*x + 308^2", "tactic": "omega", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, (x + 308)^2 = x^2 + 2*308*x + 308^2", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, (x + 308)^2 = x^2 + 2*308*x + 308^2", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x = 305 ∧ x ≤ 608 → x = 305", "tactic": "simp", "reward": 0}
+{"round": 3, "statement": "∀ x : ℕ, x = 305 ∧ x ≤ 608 → x = 305", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x = 305 ∧ x ≤ 608 → x = 305", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℕ, x = 305 ∧ x ≤ 608 → x = 305", "tactic": "positivity", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, x = 316 → x + 324 = 640", "tactic": "ring", "reward": 0}
+{"round": 3, "statement": "∀ x : ℤ, x = 316 → x + 324 = 640", "tactic": "linarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x = 316 → x + 324 = 640", "tactic": "nlinarith", "reward": 1}
+{"round": 3, "statement": "∀ x : ℤ, x = 316 → x + 324 = 640", "tactic": "tauto", "reward": 0}
