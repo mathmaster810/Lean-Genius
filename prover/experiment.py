@@ -11,6 +11,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"training"))
 from verified_cycle import ACTIONS, init, order, classify
 from problem_pool import load_pool, digest
 from product_certificate import synthesize
+from integer_witness import synthesize as integer_witness
 
 EXTRA=("assumption","constructor","intro","left","right","symm","simp_all","ring_nf",
        "push_neg","field_simp","solve_by_elim","exact?","apply?")
@@ -71,17 +72,19 @@ def baseline(s,model,project,out,tag):
     return run(project,out,tag,source(s,script))[0]
 
 def enhanced(s,model,policy,engine,project,out,tag):
-    certificate = synthesize(s)
-    if certificate:
+    for family, builder in (("integer_witness", integer_witness), ("product", synthesize)):
+        certificate = builder(s)
+        if not certificate:
+            continue
         script = source(s, certificate)
-        result, _ = run(project, out, tag+"_product", script)
+        result, _ = run(project, out, tag+"_"+family, script)
         if result["verified"]:
-            replay, _ = run(project, out, tag+"_product_replay", script)
+            replay, _ = run(project, out, tag+"_"+family+"_replay", script)
             if replay["verified"]:
                 # This symbolic action is independent of the tactic-ranking model.
                 return {**result, "accepted":True, "replay":True, "trace":[],
-                        "engine":"product_certificate", "replay_seconds":replay["seconds"],
-                        "proof_file":tag+"_product_replay.lean"}
+                        "engine":family+"_certificate", "replay_seconds":replay["seconds"],
+                        "proof_file":tag+"_"+family+"_replay.lean"}
     names=rank(model,s,policy)
     terms=", ".join('("'+t+'", (← '+chr(96)+'(tactic| '+t+')))' for t in names)
     # Construct a trusted, generic tactic using a fixed vocabulary, not input code.

@@ -6,12 +6,16 @@ on:
       - 'prover/solve.py'
       - 'prover/Search.lean'
       - 'prover/experiment.py'
+      - 'prover/integer_witness.py'
+      - 'prover/check_integer_witness.py'
       - '.github/workflows/research-runner.yml'
   pull_request:
     paths:
       - 'prover/solve.py'
       - 'prover/Search.lean'
       - 'prover/experiment.py'
+      - 'prover/integer_witness.py'
+      - 'prover/check_integer_witness.py'
       - '.github/workflows/research-runner.yml'
 permissions:
   contents: read
@@ -45,6 +49,8 @@ jobs:
           lake env lean --version
           lake update
           lake exe cache get
+      - name: Compare integer witness synthesis with the previous search
+        run: python3 prover/check_integer_witness.py lean-project integer-results
       - name: Independently verify a theorem
         run: |
           printf '%s\n' '∀ (n : ℕ), n + 1 > n' > /tmp/genius-statement.txt
@@ -62,5 +68,6 @@ jobs:
         with:
           name: research-smoke
           path: |
+            integer-results/
             research-smoke/
             erdos366-sublemma/
