@@ -89,6 +89,13 @@ def main():
     rnd=random.Random(prev["round"]+100)
     deadline=time.monotonic()+840
     train=[]; experience=[]
+    replayfile=state/"experience.jsonl"
+    replay_buffer={}
+    if replayfile.exists():
+        for line in replayfile.read_text().splitlines():
+            item=json.loads(line)
+            if item.get("split")=="train" and item.get("statement_hash")==digest(item["statement"]) and item.get("reward") in (0,1) and 0<=item["strategy"]<len(STRATEGIES) and item.get("tactic")==STRATEGIES[item["strategy"]] and (item["reward"]==0 or item.get("replay_verified") is True):
+                replay_buffer[(item["statement_hash"],item["strategy"])]=item
     rows=load_pool(a.queue)[0]+load_pool(a.extra)[0]
     holdout={digest(s) for _,s in BENCH}
     # Check well-formedness without accepting a sorry proof.
@@ -112,14 +119,27 @@ def main():
         for log in e["attempts"]:
             if log["status"]=="timeout": continue
             if log["verified"] and not log.get("replay"): continue
-            experience.append((s,log["strategy"],int(log["verified"] and log.get("replay",False))))
+            reward=int(log["verified"] and log.get("replay",False))
+            experience.append((s,log["strategy"],reward))
+            key=(h,log["strategy"])
+            item={"statement":s,"statement_hash":h,"strategy":log["strategy"],"tactic":log["tactic"],"reward":reward,"replay_verified":bool(log.get("replay",False)),"seconds":log["seconds"],"split":"train","round":prev["round"]+1,"problem_id":row["id"]}
+            if key not in replay_buffer or reward>=replay_buffer[key]["reward"]:
+                replay_buffer[key]=item
         if e["solved"]:
             prev["solved"][h]=row["id"]
             proofdir=state/"proofs"; proofdir.mkdir(exist_ok=True)
             (proofdir/(h+".lean")).write_text((out/e["proof_file"]).read_text())
+    # Deduplicate and retain successful experience across runs; never replay holdout.
+    eligible=[v for v in replay_buffer.values() if v["statement_hash"] not in holdout]
+    eligible.sort(key=lambda v:(-v["reward"],-v["round"],v["statement_hash"],v["strategy"]))
+    eligible=eligible[:2048]
+    positives=[v for v in eligible if v["reward"]==1]
+    negatives=[v for v in eligible if v["reward"]==0]
+    sample=positives[:256]+rnd.sample(negatives,min(len(negatives),max(32,4*len(positives))))
     for _ in range(12):
-        rnd.shuffle(experience)
-        for s,i,r in experience: update(candidate,s,i,r,old)
+        rnd.shuffle(sample)
+        for v in sample: update(candidate,v["statement"],v["strategy"],v["reward"],old)
+    replayfile.write_text("".join(json.dumps(v,ensure_ascii=False)+"\n" for v in eligible),encoding="utf-8")
     # Matched top-3, same Lean limits, same statements. No fitting on these.
     tests=[]
     for ident,s in BENCH:
@@ -133,7 +153,7 @@ def main():
     promoted=len(tests)==len(BENCH) and n>=b and bool(experience)
     selected=candidate if promoted else w
     report={"round":prev["round"]+1,"training":train,"observed_rewards":len(experience),
-            "positive_rewards":sum(x[2] for x in experience),"rejected_statements":rejected,"tests":tests,
+            "positive_rewards":sum(x[2] for x in experience),"replay_buffer_size":len(eligible),"replay_sample_size":len(sample),"replay_positive_count":len(positives),"rejected_statements":rejected,"tests":tests,
             "old_solved":b,"new_solved":n,"completed_pairs":len(tests),"planned_pairs":len(BENCH),
             "promoted":promoted,"weights_changed":selected!=w,
             "portfolio_parameters":len(STRATEGIES)*DIM,"strategies":len(STRATEGIES),
