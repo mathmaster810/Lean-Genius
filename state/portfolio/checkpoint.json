@@ -1,5 +1,5 @@
 {
-  "round": 1,
+  "round": 2,
   "weights": [
     [
       0.0,
@@ -1879,7 +1879,8 @@
     ]
   ],
   "solved": {
-    "cc6e800ee3859d833baa547d8b4f629f726412054822874cc0035e0fc88ace9b": "train_int_odd"
+    "cc6e800ee3859d833baa547d8b4f629f726412054822874cc0035e0fc88ace9b": "train_int_odd",
+    "f2f1906ae2966438d71c28953ea620531e4c01e9733e03a7ecdb09e8593ef72b": "train_group_identity"
   },
   "strategies": [
     "rfl",

@@ -1,5 +1,5 @@
 {
-  "round": 1,
+  "round": 2,
   "training": [
     {
       "id": "train_linear_map",
@@ -7,32 +7,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.644
+            "seconds": 2.711
           },
           {
-            "strategy": 16,
-            "tactic": "constructor <;> aesop",
+            "strategy": 23,
+            "tactic": "push_neg at * <;> omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.603
+            "seconds": 2.745
           },
           {
-            "strategy": 18,
-            "tactic": "field_simp at * <;> nlinarith",
+            "strategy": 2,
+            "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.582
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.602
+            "seconds": 2.687
           }
         ],
         "budget_exhausted": false
@@ -44,32 +37,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.717
+            "seconds": 2.711
           },
           {
-            "strategy": 16,
-            "tactic": "constructor <;> aesop",
+            "strategy": 20,
+            "tactic": "subst_vars <;> norm_num <;> ring",
             "verified": false,
             "status": "failed",
-            "seconds": 2.667
+            "seconds": 2.767
           },
           {
-            "strategy": 23,
-            "tactic": "push_neg at * <;> omega",
+            "strategy": 3,
+            "tactic": "ring",
             "verified": false,
             "status": "failed",
-            "seconds": 2.581
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.651
+            "seconds": 2.792
           }
         ],
         "budget_exhausted": false
@@ -81,32 +67,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.616
+            "seconds": 2.75
           },
           {
-            "strategy": 16,
-            "tactic": "constructor <;> aesop",
+            "strategy": 27,
+            "tactic": "constructor <;> first | assumption | omega | nlinarith | aesop",
             "verified": false,
             "status": "failed",
-            "seconds": 2.602
+            "seconds": 2.738
           },
           {
-            "strategy": 23,
-            "tactic": "push_neg at * <;> omega",
+            "strategy": 2,
+            "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.579
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.648
+            "seconds": 2.718
           }
         ],
         "budget_exhausted": false
@@ -118,32 +97,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
+            "strategy": 2,
+            "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.661
+            "seconds": 2.73
           },
           {
-            "strategy": 16,
-            "tactic": "constructor <;> aesop",
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.784
+            "seconds": 2.696
           },
           {
-            "strategy": 18,
-            "tactic": "field_simp at * <;> nlinarith",
+            "strategy": 24,
+            "tactic": "ext <;> simp",
             "verified": false,
             "status": "failed",
-            "seconds": 2.706
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.708
+            "seconds": 2.705
           }
         ],
         "budget_exhausted": false
@@ -152,114 +124,97 @@
     {
       "id": "train_group_identity",
       "result": {
-        "solved": false,
-        "attempts": [
-          {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.634
-          },
-          {
-            "strategy": 16,
-            "tactic": "constructor <;> aesop",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.607
-          },
-          {
-            "strategy": 27,
-            "tactic": "constructor <;> first | assumption | omega | nlinarith | aesop",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.602
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.556
-          }
-        ],
-        "budget_exhausted": false
-      }
-    },
-    {
-      "id": "train_int_odd",
-      "result": {
         "solved": true,
         "attempts": [
-          {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.587
-          },
-          {
-            "strategy": 16,
-            "tactic": "constructor <;> aesop",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.555
-          },
           {
             "strategy": 22,
             "tactic": "simp_all <;> omega",
             "verified": true,
             "status": "verified",
-            "seconds": 2.678,
+            "seconds": 2.667,
             "replay": true
           }
         ],
-        "proof_file": "train_train_int_odd_replay.lean"
+        "proof_file": "train_train_group_identity_replay.lean"
       }
-    }
-  ],
-  "observed_rewards": 23,
-  "positive_rewards": 1,
-  "rejected_statements": [],
-  "tests": [
+    },
     {
-      "id": "real_fraction",
-      "old": {
+      "id": "train_nat_dvd",
+      "result": {
         "solved": false,
         "attempts": [
-          {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.74
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.73
-          },
           {
             "strategy": 2,
             "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.718
+            "seconds": 2.587
+          },
+          {
+            "strategy": 22,
+            "tactic": "simp_all <;> omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.576
           }
         ],
         "budget_exhausted": false
+      }
+    }
+  ],
+  "observed_rewards": 15,
+  "positive_rewards": 1,
+  "replay_buffer_size": 15,
+  "replay_sample_size": 15,
+  "replay_positive_count": 1,
+  "rejected_statements": [],
+  "tests": [
+    {
+      "id": "real_fraction",
+      "old": {
+        "solved": true,
+        "attempts": [
+          {
+            "strategy": 2,
+            "tactic": "omega",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.665
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.72
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.754,
+            "replay": true
+          }
+        ],
+        "proof_file": "test_real_fraction_old_replay.lean"
       },
       "new": {
         "solved": true,
         "attempts": [
           {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.728
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
             "verified": true,
             "status": "verified",
-            "seconds": 2.78,
+            "seconds": 2.716,
             "replay": true
           }
         ],
@@ -272,25 +227,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.714
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.701
-          },
-          {
             "strategy": 2,
             "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.675
+            "seconds": 2.721
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.679
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.728
           }
         ],
         "budget_exhausted": false
@@ -299,25 +254,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 2,
-            "tactic": "omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.651
-          },
-          {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.757
-          },
-          {
             "strategy": 4,
             "tactic": "norm_num",
             "verified": false,
             "status": "failed",
-            "seconds": 2.678
+            "seconds": 2.72
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.741
+          },
+          {
+            "strategy": 10,
+            "tactic": "assumption",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.656
           }
         ],
         "budget_exhausted": false
@@ -329,43 +284,42 @@
         "solved": true,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.602
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.573
-          },
-          {
             "strategy": 2,
             "tactic": "omega",
             "verified": true,
             "status": "verified",
-            "seconds": 2.579,
+            "seconds": 2.613,
             "replay": true
           }
         ],
         "proof_file": "test_integer_bounds_old_replay.lean"
       },
       "new": {
-        "solved": true,
+        "solved": false,
         "attempts": [
           {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
-            "verified": true,
-            "status": "verified",
-            "seconds": 2.64,
-            "replay": true
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.656
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.655
+          },
+          {
+            "strategy": 10,
+            "tactic": "assumption",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.576
           }
         ],
-        "proof_file": "test_integer_bounds_new_replay.lean"
+        "budget_exhausted": false
       }
     },
     {
@@ -374,25 +328,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.804
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.708
-          },
-          {
             "strategy": 2,
             "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.674
+            "seconds": 2.647
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.816
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.724
           }
         ],
         "budget_exhausted": false
@@ -401,25 +355,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 2,
-            "tactic": "omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.656
-          },
-          {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.689
-          },
-          {
             "strategy": 4,
             "tactic": "norm_num",
             "verified": false,
             "status": "failed",
-            "seconds": 2.812
+            "seconds": 2.798
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.715
+          },
+          {
+            "strategy": 1,
+            "tactic": "simp",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.672
           }
         ],
         "budget_exhausted": false
@@ -428,41 +382,49 @@
     {
       "id": "group_cancel",
       "old": {
-        "solved": false,
+        "solved": true,
         "attempts": [
-          {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.623
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.686
-          },
           {
             "strategy": 2,
             "tactic": "omega",
             "verified": false,
             "status": "failed",
+            "seconds": 2.604
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
             "seconds": 2.596
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.633,
+            "replay": true
           }
         ],
-        "budget_exhausted": false
+        "proof_file": "test_group_cancel_old_replay.lean"
       },
       "new": {
         "solved": true,
         "attempts": [
           {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.619
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
             "verified": true,
             "status": "verified",
-            "seconds": 2.628,
+            "seconds": 2.651,
             "replay": true
           }
         ],
@@ -475,25 +437,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.591
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.589
-          },
-          {
             "strategy": 2,
             "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.591
+            "seconds": 2.569
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.602
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.638
           }
         ],
         "budget_exhausted": false
@@ -502,25 +464,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.586
-          },
-          {
-            "strategy": 2,
-            "tactic": "omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.57
-          },
-          {
             "strategy": 4,
             "tactic": "norm_num",
             "verified": false,
             "status": "failed",
-            "seconds": 2.581
+            "seconds": 2.616
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.648
+          },
+          {
+            "strategy": 1,
+            "tactic": "simp",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.615
           }
         ],
         "budget_exhausted": false
@@ -532,25 +494,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.687
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.652
-          },
-          {
             "strategy": 2,
             "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.674
+            "seconds": 2.748
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.746
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.77
           }
         ],
         "budget_exhausted": false
@@ -559,25 +521,25 @@
         "solved": false,
         "attempts": [
           {
-            "strategy": 2,
-            "tactic": "omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.706
-          },
-          {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.728
-          },
-          {
             "strategy": 4,
             "tactic": "norm_num",
             "verified": false,
             "status": "failed",
-            "seconds": 2.706
+            "seconds": 2.71
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.75
+          },
+          {
+            "strategy": 10,
+            "tactic": "assumption",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.739
           }
         ],
         "budget_exhausted": false
@@ -586,41 +548,49 @@
     {
       "id": "logic_nested",
       "old": {
-        "solved": false,
+        "solved": true,
         "attempts": [
-          {
-            "strategy": 6,
-            "tactic": "nlinarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.637
-          },
-          {
-            "strategy": 5,
-            "tactic": "linarith",
-            "verified": false,
-            "status": "failed",
-            "seconds": 2.638
-          },
           {
             "strategy": 2,
             "tactic": "omega",
             "verified": false,
             "status": "failed",
-            "seconds": 2.604
+            "seconds": 2.6
+          },
+          {
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.607
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
+            "verified": true,
+            "status": "verified",
+            "seconds": 2.615,
+            "replay": true
           }
         ],
-        "budget_exhausted": false
+        "proof_file": "test_logic_nested_old_replay.lean"
       },
       "new": {
         "solved": true,
         "attempts": [
           {
-            "strategy": 22,
-            "tactic": "simp_all <;> omega",
+            "strategy": 4,
+            "tactic": "norm_num",
+            "verified": false,
+            "status": "failed",
+            "seconds": 2.623
+          },
+          {
+            "strategy": 8,
+            "tactic": "aesop",
             "verified": true,
             "status": "verified",
-            "seconds": 2.602,
+            "seconds": 2.635,
             "replay": true
           }
         ],
@@ -628,12 +598,12 @@
       }
     }
   ],
-  "old_solved": 1,
-  "new_solved": 4,
+  "old_solved": 4,
+  "new_solved": 3,
   "completed_pairs": 8,
   "planned_pairs": 8,
-  "promoted": true,
-  "weights_changed": true,
+  "promoted": false,
+  "weights_changed": false,
   "portfolio_parameters": 1820,
   "strategies": 28,
   "limitations": "Small fixed regression gate; not a blind benchmark or ChatGPT comparison. Matched three attempts, variable actual CPU cost. No claim of solving open problems."
