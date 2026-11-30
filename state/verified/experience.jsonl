@@ -214,3 +214,75 @@
 {"round": 3, "statement": "∀ x : ℤ, x = 316 → x + 324 = 640", "tactic": "linarith", "reward": 1}
 {"round": 3, "statement": "∀ x : ℤ, x = 316 → x + 324 = 640", "tactic": "nlinarith", "reward": 1}
 {"round": 3, "statement": "∀ x : ℤ, x = 316 → x + 324 = 640", "tactic": "tauto", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x * 416 + x * 421 = x * (416+421)", "tactic": "simp", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x * 416 + x * 421 = x * (416+421)", "tactic": "omega", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x * 416 + x * 421 = x * (416+421)", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x * 416 + x * 421 = x * (416+421)", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x - 420 + 420 = x", "tactic": "ring", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x - 420 + 420 = x", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x - 420 + 420 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x - 420 + 420 = x", "tactic": "aesop", "reward": 1}
+{"round": 4, "statement": "(418 : ℕ) ^ 5 > 0", "tactic": "simp", "reward": 1}
+{"round": 4, "statement": "(418 : ℕ) ^ 5 > 0", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "(418 : ℕ) ^ 5 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "(418 : ℕ) ^ 5 > 0", "tactic": "tauto", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x < 403 → x + 403 < 806", "tactic": "omega", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x < 403 → x + 403 < 806", "tactic": "ring", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x < 403 → x + 403 < 806", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x < 403 → x + 403 < 806", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 409 → x + 407 > 815", "tactic": "ring", "reward": 0}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 409 → x + 407 > 815", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 409 → x + 407 > 815", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 409 → x + 407 > 815", "tactic": "positivity", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, (x + 426)^2 = x^2 + 2*426*x + 426^2", "tactic": "ring", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, (x + 426)^2 = x^2 + 2*426*x + 426^2", "tactic": "norm_num", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, (x + 426)^2 = x^2 + 2*426*x + 426^2", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, (x + 426)^2 = x^2 + 2*426*x + 426^2", "tactic": "tauto", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x = 408 ∧ x ≤ 820 → x = 408", "tactic": "norm_num", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x = 408 ∧ x ≤ 820 → x = 408", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x = 408 ∧ x ≤ 820 → x = 408", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x = 408 ∧ x ≤ 820 → x = 408", "tactic": "tauto", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x = 406 → x + 405 = 811", "tactic": "ring", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, x = 406 → x + 405 = 811", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x = 406 → x + 405 = 811", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x = 406 → x + 405 = 811", "tactic": "positivity", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x + 413 ≥ x", "tactic": "ring", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x + 413 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x + 413 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x + 413 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, (x + 410) * (x + 420) = x*x + (410+420)*x + 410*420", "tactic": "simp", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, (x + 410) * (x + 420) = x*x + (410+420)*x + 410*420", "tactic": "ring", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, (x + 410) * (x + 420) = x*x + (410+420)*x + 410*420", "tactic": "norm_num", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, (x + 410) * (x + 420) = x*x + (410+420)*x + 410*420", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x ≤ 426 → x + 404 ≤ 830", "tactic": "omega", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x ≤ 426 → x + 404 ≤ 830", "tactic": "ring", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, x ≤ 426 → x + 404 ≤ 830", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x ≤ 426 → x + 404 ≤ 830", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℝ, (x + 424)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 4, "statement": "∀ x : ℝ, (x + 424)^2 ≥ 0", "tactic": "ring", "reward": 0}
+{"round": 4, "statement": "∀ x : ℝ, (x + 424)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 4, "statement": "∀ x : ℝ, (x + 424)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x * 422 + x * 418 = x * (422+418)", "tactic": "norm_num", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x * 422 + x * 418 = x * (422+418)", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x * 422 + x * 418 = x * (422+418)", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x * 422 + x * 418 = x * (422+418)", "tactic": "tauto", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, x - 402 + 402 = x", "tactic": "ring", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x - 402 + 402 = x", "tactic": "norm_num", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x - 402 + 402 = x", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, x - 402 + 402 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "(417 : ℕ) ^ 5 > 0", "tactic": "rfl", "reward": 0}
+{"round": 4, "statement": "(417 : ℕ) ^ 5 > 0", "tactic": "ring", "reward": 0}
+{"round": 4, "statement": "(417 : ℕ) ^ 5 > 0", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "(417 : ℕ) ^ 5 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x < 404 → x + 423 < 827", "tactic": "norm_num", "reward": 0}
+{"round": 4, "statement": "∀ x : ℕ, x < 404 → x + 423 < 827", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x < 404 → x + 423 < 827", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℕ, x < 404 → x + 423 < 827", "tactic": "aesop", "reward": 0}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 415 → x + 408 > 822", "tactic": "linarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 415 → x + 408 > 822", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 415 → x + 408 > 822", "tactic": "aesop", "reward": 0}
+{"round": 4, "statement": "∀ x : ℝ, x ≥ 415 → x + 408 > 822", "tactic": "positivity", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, (x + 402)^2 = x^2 + 2*402*x + 402^2", "tactic": "rfl", "reward": 0}
+{"round": 4, "statement": "∀ x : ℤ, (x + 402)^2 = x^2 + 2*402*x + 402^2", "tactic": "ring", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, (x + 402)^2 = x^2 + 2*402*x + 402^2", "tactic": "nlinarith", "reward": 1}
+{"round": 4, "statement": "∀ x : ℤ, (x + 402)^2 = x^2 + 2*402*x + 402^2", "tactic": "aesop", "reward": 0}
