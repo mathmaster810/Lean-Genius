@@ -286,3 +286,75 @@
 {"round": 4, "statement": "∀ x : ℤ, (x + 402)^2 = x^2 + 2*402*x + 402^2", "tactic": "ring", "reward": 1}
 {"round": 4, "statement": "∀ x : ℤ, (x + 402)^2 = x^2 + 2*402*x + 402^2", "tactic": "nlinarith", "reward": 1}
 {"round": 4, "statement": "∀ x : ℤ, (x + 402)^2 = x^2 + 2*402*x + 402^2", "tactic": "aesop", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 517 → x + 509 ≤ 1026", "tactic": "norm_num", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 517 → x + 509 ≤ 1026", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 517 → x + 509 ≤ 1026", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 517 → x + 509 ≤ 1026", "tactic": "tauto", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, (x + 510)^2 ≥ 0", "tactic": "norm_num", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, (x + 510)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, (x + 510)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℝ, (x + 510)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x * 513 + x * 504 = x * (513+504)", "tactic": "simp", "reward": 0}
+{"round": 5, "statement": "∀ x : ℕ, x * 513 + x * 504 = x * (513+504)", "tactic": "ring", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x * 513 + x * 504 = x * (513+504)", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x * 513 + x * 504 = x * (513+504)", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x - 522 + 522 = x", "tactic": "rfl", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, x - 522 + 522 = x", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x - 522 + 522 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x - 522 + 522 = x", "tactic": "positivity", "reward": 0}
+{"round": 5, "statement": "(509 : ℕ) ^ 6 > 0", "tactic": "ring", "reward": 0}
+{"round": 5, "statement": "(509 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "(509 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "(509 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 5, "statement": "∀ x : ℕ, x < 526 → x + 522 < 1048", "tactic": "omega", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x < 526 → x + 522 < 1048", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x < 526 → x + 522 < 1048", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x < 526 → x + 522 < 1048", "tactic": "aesop", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, x ≥ 512 → x + 515 > 1026", "tactic": "ring", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, x ≥ 512 → x + 515 > 1026", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℝ, x ≥ 512 → x + 515 > 1026", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℝ, x ≥ 512 → x + 515 > 1026", "tactic": "aesop", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, (x + 524)^2 = x^2 + 2*524*x + 524^2", "tactic": "rfl", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, (x + 524)^2 = x^2 + 2*524*x + 524^2", "tactic": "simp", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, (x + 524)^2 = x^2 + 2*524*x + 524^2", "tactic": "ring", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, (x + 524)^2 = x^2 + 2*524*x + 524^2", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x = 520 ∧ x ≤ 1039 → x = 520", "tactic": "rfl", "reward": 0}
+{"round": 5, "statement": "∀ x : ℕ, x = 520 ∧ x ≤ 1039 → x = 520", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x = 520 ∧ x ≤ 1039 → x = 520", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x = 520 ∧ x ≤ 1039 → x = 520", "tactic": "tauto", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x = 523 → x + 523 = 1046", "tactic": "simp", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, x = 523 → x + 523 = 1046", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x = 523 → x + 523 = 1046", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x = 523 → x + 523 = 1046", "tactic": "aesop", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x + 518 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x + 518 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x + 518 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x + 518 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, (x + 525) * (x + 513) = x*x + (525+513)*x + 525*513", "tactic": "simp", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, (x + 525) * (x + 513) = x*x + (525+513)*x + 525*513", "tactic": "ring", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, (x + 525) * (x + 513) = x*x + (525+513)*x + 525*513", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, (x + 525) * (x + 513) = x*x + (525+513)*x + 525*513", "tactic": "aesop", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 503 → x + 517 ≤ 1020", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 503 → x + 517 ≤ 1020", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 503 → x + 517 ≤ 1020", "tactic": "tauto", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, x ≤ 503 → x + 517 ≤ 1020", "tactic": "aesop", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, (x + 519)^2 ≥ 0", "tactic": "ring", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, (x + 519)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 5, "statement": "∀ x : ℝ, (x + 519)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℝ, (x + 519)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x * 507 + x * 502 = x * (507+502)", "tactic": "rfl", "reward": 0}
+{"round": 5, "statement": "∀ x : ℕ, x * 507 + x * 502 = x * (507+502)", "tactic": "omega", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x * 507 + x * 502 = x * (507+502)", "tactic": "ring", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x * 507 + x * 502 = x * (507+502)", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x - 514 + 514 = x", "tactic": "rfl", "reward": 0}
+{"round": 5, "statement": "∀ x : ℤ, x - 514 + 514 = x", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x - 514 + 514 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℤ, x - 514 + 514 = x", "tactic": "aesop", "reward": 1}
+{"round": 5, "statement": "(516 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 5, "statement": "(516 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 5, "statement": "(516 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "(516 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x < 515 → x + 506 < 1021", "tactic": "omega", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x < 515 → x + 506 < 1021", "tactic": "linarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x < 515 → x + 506 < 1021", "tactic": "nlinarith", "reward": 1}
+{"round": 5, "statement": "∀ x : ℕ, x < 515 → x + 506 < 1021", "tactic": "aesop", "reward": 0}
