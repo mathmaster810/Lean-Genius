@@ -358,3 +358,75 @@
 {"round": 5, "statement": "∀ x : ℕ, x < 515 → x + 506 < 1021", "tactic": "linarith", "reward": 1}
 {"round": 5, "statement": "∀ x : ℕ, x < 515 → x + 506 < 1021", "tactic": "nlinarith", "reward": 1}
 {"round": 5, "statement": "∀ x : ℕ, x < 515 → x + 506 < 1021", "tactic": "aesop", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x + 611 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x + 611 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x + 611 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x + 611 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, (x + 626) * (x + 622) = x*x + (626+622)*x + 626*622", "tactic": "ring", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, (x + 626) * (x + 622) = x*x + (626+622)*x + 626*622", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, (x + 626) * (x + 622) = x*x + (626+622)*x + 626*622", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, (x + 626) * (x + 622) = x*x + (626+622)*x + 626*622", "tactic": "tauto", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 620 → x + 602 ≤ 1222", "tactic": "omega", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 620 → x + 602 ≤ 1222", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 620 → x + 602 ≤ 1222", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 620 → x + 602 ≤ 1222", "tactic": "aesop", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, (x + 606)^2 ≥ 0", "tactic": "rfl", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, (x + 606)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, (x + 606)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℝ, (x + 606)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x * 610 + x * 607 = x * (610+607)", "tactic": "ring", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x * 610 + x * 607 = x * (610+607)", "tactic": "norm_num", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x * 610 + x * 607 = x * (610+607)", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x * 610 + x * 607 = x * (610+607)", "tactic": "aesop", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, x - 609 + 609 = x", "tactic": "omega", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x - 609 + 609 = x", "tactic": "ring", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x - 609 + 609 = x", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x - 609 + 609 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "(617 : ℕ) ^ 6 > 0", "tactic": "rfl", "reward": 0}
+{"round": 6, "statement": "(617 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "(617 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "(617 : ℕ) ^ 6 > 0", "tactic": "positivity", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x < 616 → x + 621 < 1237", "tactic": "norm_num", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x < 616 → x + 621 < 1237", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x < 616 → x + 621 < 1237", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x < 616 → x + 621 < 1237", "tactic": "tauto", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, x ≥ 612 → x + 618 > 1229", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℝ, x ≥ 612 → x + 618 > 1229", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℝ, x ≥ 612 → x + 618 > 1229", "tactic": "tauto", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, x ≥ 612 → x + 618 > 1229", "tactic": "positivity", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, (x + 603)^2 = x^2 + 2*603*x + 603^2", "tactic": "rfl", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, (x + 603)^2 = x^2 + 2*603*x + 603^2", "tactic": "omega", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, (x + 603)^2 = x^2 + 2*603*x + 603^2", "tactic": "ring", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, (x + 603)^2 = x^2 + 2*603*x + 603^2", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x = 614 ∧ x ≤ 1234 → x = 614", "tactic": "ring", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x = 614 ∧ x ≤ 1234 → x = 614", "tactic": "norm_num", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x = 614 ∧ x ≤ 1234 → x = 614", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x = 614 ∧ x ≤ 1234 → x = 614", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x = 615 → x + 616 = 1231", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x = 615 → x + 616 = 1231", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x = 615 → x + 616 = 1231", "tactic": "aesop", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x = 615 → x + 616 = 1231", "tactic": "positivity", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x + 624 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x + 624 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x + 624 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x + 624 ≥ x", "tactic": "positivity", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, (x + 618) * (x + 619) = x*x + (618+619)*x + 618*619", "tactic": "omega", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, (x + 618) * (x + 619) = x*x + (618+619)*x + 618*619", "tactic": "ring", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, (x + 618) * (x + 619) = x*x + (618+619)*x + 618*619", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, (x + 618) * (x + 619) = x*x + (618+619)*x + 618*619", "tactic": "positivity", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 604 → x + 604 ≤ 1208", "tactic": "rfl", "reward": 0}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 604 → x + 604 ≤ 1208", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 604 → x + 604 ≤ 1208", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x ≤ 604 → x + 604 ≤ 1208", "tactic": "positivity", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, (x + 613)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, (x + 613)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 6, "statement": "∀ x : ℝ, (x + 613)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℝ, (x + 613)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x * 608 + x * 605 = x * (608+605)", "tactic": "simp", "reward": 0}
+{"round": 6, "statement": "∀ x : ℕ, x * 608 + x * 605 = x * (608+605)", "tactic": "omega", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x * 608 + x * 605 = x * (608+605)", "tactic": "ring", "reward": 1}
+{"round": 6, "statement": "∀ x : ℕ, x * 608 + x * 605 = x * (608+605)", "tactic": "nlinarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x - 602 + 602 = x", "tactic": "simp", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x - 602 + 602 = x", "tactic": "norm_num", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x - 602 + 602 = x", "tactic": "linarith", "reward": 1}
+{"round": 6, "statement": "∀ x : ℤ, x - 602 + 602 = x", "tactic": "nlinarith", "reward": 1}

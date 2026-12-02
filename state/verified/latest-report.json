@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "round": 5,
+  "round": 6,
   "level": 4,
   "resumed": true,
   "health_checks_passed": 4,
@@ -32,13 +32,13 @@
     "total": 8
   },
   "validation_candidate": {
-    "top1": 6,
+    "top1": 8,
     "top3": 8,
     "oracle": 8,
     "total": 8
   },
-  "promoted": false,
-  "weights_changed": false,
+  "promoted": true,
+  "weights_changed": true,
   "test_previous": {
     "top1": 8,
     "top3": 8,
@@ -53,7 +53,7 @@
   },
   "test_fixed_order": {
     "top1": 0,
-    "top3": 6,
+    "top3": 5,
     "oracle": 8,
     "total": 8
   },
