@@ -430,3 +430,75 @@
 {"round": 6, "statement": "∀ x : ℤ, x - 602 + 602 = x", "tactic": "norm_num", "reward": 1}
 {"round": 6, "statement": "∀ x : ℤ, x - 602 + 602 = x", "tactic": "linarith", "reward": 1}
 {"round": 6, "statement": "∀ x : ℤ, x - 602 + 602 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x = 705 ∧ x ≤ 1431 → x = 705", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x = 705 ∧ x ≤ 1431 → x = 705", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x = 705 ∧ x ≤ 1431 → x = 705", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x = 705 ∧ x ≤ 1431 → x = 705", "tactic": "tauto", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x = 711 → x + 710 = 1421", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x = 711 → x + 710 = 1421", "tactic": "ring", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, x = 711 → x + 710 = 1421", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x = 711 → x + 710 = 1421", "tactic": "tauto", "reward": 0}
+{"round": 7, "statement": "∀ x : ℕ, x + 724 ≥ x", "tactic": "rfl", "reward": 0}
+{"round": 7, "statement": "∀ x : ℕ, x + 724 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x + 724 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x + 724 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, (x + 716) * (x + 716) = x*x + (716+716)*x + 716*716", "tactic": "omega", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, (x + 716) * (x + 716) = x*x + (716+716)*x + 716*716", "tactic": "ring", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, (x + 716) * (x + 716) = x*x + (716+716)*x + 716*716", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, (x + 716) * (x + 716) = x*x + (716+716)*x + 716*716", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 723 → x + 705 ≤ 1428", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 723 → x + 705 ≤ 1428", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 723 → x + 705 ≤ 1428", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 723 → x + 705 ≤ 1428", "tactic": "positivity", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, (x + 706)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, (x + 706)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, (x + 706)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℝ, (x + 706)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x * 712 + x * 703 = x * (712+703)", "tactic": "simp", "reward": 0}
+{"round": 7, "statement": "∀ x : ℕ, x * 712 + x * 703 = x * (712+703)", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x * 712 + x * 703 = x * (712+703)", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x * 712 + x * 703 = x * (712+703)", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x - 726 + 726 = x", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x - 726 + 726 = x", "tactic": "ring", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x - 726 + 726 = x", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x - 726 + 726 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "(721 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 7, "statement": "(721 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "(721 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 7, "statement": "(721 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x < 708 → x + 711 < 1419", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x < 708 → x + 711 < 1419", "tactic": "ring", "reward": 0}
+{"round": 7, "statement": "∀ x : ℕ, x < 708 → x + 711 < 1419", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x < 708 → x + 711 < 1419", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℝ, x ≥ 713 → x + 721 > 1433", "tactic": "rfl", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, x ≥ 713 → x + 721 > 1433", "tactic": "omega", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, x ≥ 713 → x + 721 > 1433", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℝ, x ≥ 713 → x + 721 > 1433", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, (x + 702)^2 = x^2 + 2*702*x + 702^2", "tactic": "simp", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, (x + 702)^2 = x^2 + 2*702*x + 702^2", "tactic": "omega", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, (x + 702)^2 = x^2 + 2*702*x + 702^2", "tactic": "ring", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, (x + 702)^2 = x^2 + 2*702*x + 702^2", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x = 717 ∧ x ≤ 1423 → x = 717", "tactic": "simp", "reward": 0}
+{"round": 7, "statement": "∀ x : ℕ, x = 717 ∧ x ≤ 1423 → x = 717", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x = 717 ∧ x ≤ 1423 → x = 717", "tactic": "ring", "reward": 0}
+{"round": 7, "statement": "∀ x : ℕ, x = 717 ∧ x ≤ 1423 → x = 717", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x = 714 → x + 709 = 1423", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x = 714 → x + 709 = 1423", "tactic": "norm_num", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, x = 714 → x + 709 = 1423", "tactic": "linarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x = 714 → x + 709 = 1423", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x + 719 ≥ x", "tactic": "rfl", "reward": 0}
+{"round": 7, "statement": "∀ x : ℕ, x + 719 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x + 719 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℕ, x + 719 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, (x + 722) * (x + 718) = x*x + (722+718)*x + 722*718", "tactic": "rfl", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, (x + 722) * (x + 718) = x*x + (722+718)*x + 722*718", "tactic": "omega", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, (x + 722) * (x + 718) = x*x + (722+718)*x + 722*718", "tactic": "ring", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, (x + 722) * (x + 718) = x*x + (722+718)*x + 722*718", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 703 → x + 712 ≤ 1415", "tactic": "simp", "reward": 0}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 703 → x + 712 ≤ 1415", "tactic": "omega", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 703 → x + 712 ≤ 1415", "tactic": "nlinarith", "reward": 1}
+{"round": 7, "statement": "∀ x : ℤ, x ≤ 703 → x + 712 ≤ 1415", "tactic": "positivity", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, (x + 707)^2 ≥ 0", "tactic": "rfl", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, (x + 707)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, (x + 707)^2 ≥ 0", "tactic": "norm_num", "reward": 0}
+{"round": 7, "statement": "∀ x : ℝ, (x + 707)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
