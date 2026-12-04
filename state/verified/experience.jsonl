@@ -502,3 +502,75 @@
 {"round": 7, "statement": "∀ x : ℝ, (x + 707)^2 ≥ 0", "tactic": "omega", "reward": 0}
 {"round": 7, "statement": "∀ x : ℝ, (x + 707)^2 ≥ 0", "tactic": "norm_num", "reward": 0}
 {"round": 7, "statement": "∀ x : ℝ, (x + 707)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 810 → x + 807 > 1616", "tactic": "norm_num", "reward": 0}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 810 → x + 807 > 1616", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 810 → x + 807 > 1616", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 810 → x + 807 > 1616", "tactic": "positivity", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818)^2 = x^2 + 2*818*x + 818^2", "tactic": "simp", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818)^2 = x^2 + 2*818*x + 818^2", "tactic": "ring", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818)^2 = x^2 + 2*818*x + 818^2", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818)^2 = x^2 + 2*818*x + 818^2", "tactic": "positivity", "reward": 0}
+{"round": 8, "statement": "∀ x : ℕ, x = 819 ∧ x ≤ 1639 → x = 819", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x = 819 ∧ x ≤ 1639 → x = 819", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x = 819 ∧ x ≤ 1639 → x = 819", "tactic": "tauto", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x = 819 ∧ x ≤ 1639 → x = 819", "tactic": "positivity", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, x = 815 → x + 802 = 1617", "tactic": "rfl", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, x = 815 → x + 802 = 1617", "tactic": "omega", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x = 815 → x + 802 = 1617", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x = 815 → x + 802 = 1617", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x + 813 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x + 813 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x + 813 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x + 813 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 822) * (x + 816) = x*x + (822+816)*x + 822*816", "tactic": "simp", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 822) * (x + 816) = x*x + (822+816)*x + 822*816", "tactic": "ring", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 822) * (x + 816) = x*x + (822+816)*x + 822*816", "tactic": "norm_num", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 822) * (x + 816) = x*x + (822+816)*x + 822*816", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x ≤ 824 → x + 822 ≤ 1646", "tactic": "omega", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x ≤ 824 → x + 822 ≤ 1646", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x ≤ 824 → x + 822 ≤ 1646", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x ≤ 824 → x + 822 ≤ 1646", "tactic": "positivity", "reward": 0}
+{"round": 8, "statement": "∀ x : ℝ, (x + 825)^2 ≥ 0", "tactic": "rfl", "reward": 0}
+{"round": 8, "statement": "∀ x : ℝ, (x + 825)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 8, "statement": "∀ x : ℝ, (x + 825)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 8, "statement": "∀ x : ℝ, (x + 825)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x * 821 + x * 809 = x * (821+809)", "tactic": "simp", "reward": 0}
+{"round": 8, "statement": "∀ x : ℕ, x * 821 + x * 809 = x * (821+809)", "tactic": "omega", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x * 821 + x * 809 = x * (821+809)", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x * 821 + x * 809 = x * (821+809)", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x - 802 + 802 = x", "tactic": "ring", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x - 802 + 802 = x", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x - 802 + 802 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x - 802 + 802 = x", "tactic": "positivity", "reward": 0}
+{"round": 8, "statement": "(826 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 8, "statement": "(826 : ℕ) ^ 6 > 0", "tactic": "ring", "reward": 0}
+{"round": 8, "statement": "(826 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "(826 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x < 820 → x + 811 < 1631", "tactic": "rfl", "reward": 0}
+{"round": 8, "statement": "∀ x : ℕ, x < 820 → x + 811 < 1631", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x < 820 → x + 811 < 1631", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x < 820 → x + 811 < 1631", "tactic": "aesop", "reward": 0}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 808 → x + 804 > 1611", "tactic": "omega", "reward": 0}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 808 → x + 804 > 1611", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 808 → x + 804 > 1611", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℝ, x ≥ 808 → x + 804 > 1611", "tactic": "tauto", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 812)^2 = x^2 + 2*812*x + 812^2", "tactic": "rfl", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 812)^2 = x^2 + 2*812*x + 812^2", "tactic": "omega", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 812)^2 = x^2 + 2*812*x + 812^2", "tactic": "ring", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 812)^2 = x^2 + 2*812*x + 812^2", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x = 811 ∧ x ≤ 1616 → x = 811", "tactic": "ring", "reward": 0}
+{"round": 8, "statement": "∀ x : ℕ, x = 811 ∧ x ≤ 1616 → x = 811", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x = 811 ∧ x ≤ 1616 → x = 811", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x = 811 ∧ x ≤ 1616 → x = 811", "tactic": "tauto", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x = 817 → x + 824 = 1641", "tactic": "simp", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, x = 817 → x + 824 = 1641", "tactic": "ring", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, x = 817 → x + 824 = 1641", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, x = 817 → x + 824 = 1641", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x + 823 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x + 823 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℕ, x + 823 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 8, "statement": "∀ x : ℕ, x + 823 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818) * (x + 803) = x*x + (818+803)*x + 818*803", "tactic": "omega", "reward": 0}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818) * (x + 803) = x*x + (818+803)*x + 818*803", "tactic": "ring", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818) * (x + 803) = x*x + (818+803)*x + 818*803", "tactic": "linarith", "reward": 1}
+{"round": 8, "statement": "∀ x : ℤ, (x + 818) * (x + 803) = x*x + (818+803)*x + 818*803", "tactic": "nlinarith", "reward": 1}

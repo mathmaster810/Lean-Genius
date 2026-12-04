@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "round": 7,
+  "round": 8,
   "level": 4,
   "model": {
     "w": [
@@ -614,6 +614,6 @@
       ]
     ]
   },
-  "verified_rewards": 560,
+  "verified_rewards": 640,
   "accepted_updates": 6
 }
