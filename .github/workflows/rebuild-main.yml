@@ -1,0 +1,83 @@
+name: Reconstruct published main theorems
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'prover/main_theorems/**'
+      - '.github/workflows/rebuild-main.yml'
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  reconstruct:
+    strategy:
+      fail-fast: false
+      matrix:
+        domain: [rh, ns]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Prepare RH proof dependencies
+        if: matrix.domain == 'rh'
+        run: |
+          # Release space occupied by unused SDKs on this disposable hosted runner.
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/share/boost /opt/hostedtoolcache/CodeQL
+          git init rh
+          git -C rh fetch --depth 1 https://github.com/leanprover-community/riemann-hypothesis 38dc5337b9244e83d252781133df8c4871f7d0f4
+          git -C rh checkout FETCH_HEAD
+          cd rh
+          lake exe cache get || { python3 scripts/ci-cache-get.py --baseline origin/main || test "$?" = 4; }
+          lake build +New.Reduction.OneSidedBound
+      - name: Re-elaborate RH with reconstructed half-plane proof
+        if: matrix.domain == 'rh'
+        run: |
+          python3 prover/main_theorems/rebuild_rh.py rh
+          cd rh
+          ulimit -s unlimited
+          lake env lean --tstack=400000 GeniusRH.lean | tee audit.log
+          cd ..
+          PYTHONPATH=training python3 - <<'PY'
+          from pathlib import Path
+          from verified_cycle import classify
+          log = Path('rh/audit.log').read_text()
+          for name in ('New.geniusHalfPlane','geniusRiemannHypothesis'):
+              assert classify(log,name) is True, (name,log[-1000:])
+          PY
+      - name: Fetch pinned Navier-Stokes challenge and dependency proof terms
+        if: matrix.domain == 'ns'
+        run: |
+          git init bundle
+          GIT_LFS_SKIP_SMUDGE=1 git -C bundle fetch --depth 1 https://github.com/mary-octavia/navier-stokes-proof 3b01518b6e33ab99b36a582219aa5c605be5268a
+          GIT_LFS_SKIP_SMUDGE=1 git -C bundle checkout FETCH_HEAD
+          cd bundle/navier-stokes-standalone
+          for name in challenge solution; do
+            curl -fLsS --retry 3 "https://media.githubusercontent.com/media/mary-octavia/navier-stokes-proof/3b01518b6e33ab99b36a582219aa5c605be5268a/navier-stokes-standalone/certificates/$name.ndjson.gz" -o "$RUNNER_TEMP/$name.gz"
+          done
+          cd "$RUNNER_TEMP"
+          echo 'f6d930e6d4e70b28375cd090f1e411608f9877dd6ded2532a097f9b4c7467c1d  challenge.gz' | sha256sum -c -
+          echo 'e95f870ccbe587d7587fe66cd896e3a7ad171d6b7b673bf533662af4fb04b671  solution.gz' | sha256sum -c -
+          for name in challenge solution; do gzip -dc "$name.gz" > "$name.ndjson"; done
+      - name: Reconstruct and replay both Navier-Stokes targets
+        if: matrix.domain == 'ns'
+        run: |
+          cp prover/main_theorems/RebuildNS.lean bundle/navier-stokes-standalone/checker/Main.lean
+          cd bundle/navier-stokes-standalone/checker
+          lake build check_certificate
+          .lake/build/bin/check_certificate "$RUNNER_TEMP/challenge.ndjson" "$RUNNER_TEMP/solution.ndjson" | tee audit.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: main-proof-${{ matrix.domain }}
+          path: |
+            rh/GeniusRH.lean
+            rh/audit.log
+            bundle/navier-stokes-standalone/checker/audit.log
+          if-no-files-found: ignore
