@@ -61,13 +61,13 @@
       "id": "mathd_algebra_101",
       "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_101.lean",
       "difficulty": 1,
-      "last_round": 7,
-      "tries": 3,
+      "last_round": 9,
+      "tries": 4,
       "solved": false,
       "tactic_rewards": {
-        "omega": 0,
+        "positivity": 0,
+        "norm_num": 0,
         "nlinarith": 0,
-        "linarith": 0,
         "tauto": 0
       }
     },
@@ -75,14 +75,14 @@
       "id": "mathd_algebra_11",
       "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_11.lean",
       "difficulty": 2,
-      "last_round": 7,
-      "tries": 3,
+      "last_round": 9,
+      "tries": 4,
       "solved": false,
       "tactic_rewards": {
         "ring": 0,
         "positivity": 0,
-        "omega": 0,
-        "tauto": 0
+        "simp": 0,
+        "norm_num": 0
       }
     }
   },

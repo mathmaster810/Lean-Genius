@@ -574,3 +574,75 @@
 {"round": 8, "statement": "∀ x : ℤ, (x + 818) * (x + 803) = x*x + (818+803)*x + 818*803", "tactic": "ring", "reward": 1}
 {"round": 8, "statement": "∀ x : ℤ, (x + 818) * (x + 803) = x*x + (818+803)*x + 818*803", "tactic": "linarith", "reward": 1}
 {"round": 8, "statement": "∀ x : ℤ, (x + 818) * (x + 803) = x*x + (818+803)*x + 818*803", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "(908 : ℕ) ^ 6 > 0", "tactic": "rfl", "reward": 0}
+{"round": 9, "statement": "(908 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 9, "statement": "(908 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "(908 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x < 924 → x + 922 < 1846", "tactic": "norm_num", "reward": 0}
+{"round": 9, "statement": "∀ x : ℕ, x < 924 → x + 922 < 1846", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x < 924 → x + 922 < 1846", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x < 924 → x + 922 < 1846", "tactic": "positivity", "reward": 0}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 904 → x + 914 > 1817", "tactic": "norm_num", "reward": 0}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 904 → x + 914 > 1817", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 904 → x + 914 > 1817", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 904 → x + 914 > 1817", "tactic": "aesop", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913)^2 = x^2 + 2*913*x + 913^2", "tactic": "ring", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913)^2 = x^2 + 2*913*x + 913^2", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913)^2 = x^2 + 2*913*x + 913^2", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913)^2 = x^2 + 2*913*x + 913^2", "tactic": "aesop", "reward": 0}
+{"round": 9, "statement": "∀ x : ℕ, x = 920 ∧ x ≤ 1836 → x = 920", "tactic": "rfl", "reward": 0}
+{"round": 9, "statement": "∀ x : ℕ, x = 920 ∧ x ≤ 1836 → x = 920", "tactic": "simp", "reward": 0}
+{"round": 9, "statement": "∀ x : ℕ, x = 920 ∧ x ≤ 1836 → x = 920", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x = 920 ∧ x ≤ 1836 → x = 920", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x = 922 → x + 905 = 1827", "tactic": "norm_num", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x = 922 → x + 905 = 1827", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x = 922 → x + 905 = 1827", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x = 922 → x + 905 = 1827", "tactic": "aesop", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x + 911 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x + 911 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x + 911 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x + 911 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913) * (x + 919) = x*x + (913+919)*x + 913*919", "tactic": "ring", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913) * (x + 919) = x*x + (913+919)*x + 913*919", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913) * (x + 919) = x*x + (913+919)*x + 913*919", "tactic": "tauto", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, (x + 913) * (x + 919) = x*x + (913+919)*x + 913*919", "tactic": "positivity", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x ≤ 916 → x + 918 ≤ 1834", "tactic": "rfl", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x ≤ 916 → x + 918 ≤ 1834", "tactic": "simp", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x ≤ 916 → x + 918 ≤ 1834", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x ≤ 916 → x + 918 ≤ 1834", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℝ, (x + 921)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 9, "statement": "∀ x : ℝ, (x + 921)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 9, "statement": "∀ x : ℝ, (x + 921)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℝ, (x + 921)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x * 906 + x * 902 = x * (906+902)", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x * 906 + x * 902 = x * (906+902)", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x * 906 + x * 902 = x * (906+902)", "tactic": "aesop", "reward": 0}
+{"round": 9, "statement": "∀ x : ℕ, x * 906 + x * 902 = x * (906+902)", "tactic": "positivity", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x - 909 + 909 = x", "tactic": "rfl", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x - 909 + 909 = x", "tactic": "omega", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x - 909 + 909 = x", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x - 909 + 909 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "(918 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 9, "statement": "(918 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 9, "statement": "(918 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "(918 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x < 907 → x + 925 < 1832", "tactic": "ring", "reward": 0}
+{"round": 9, "statement": "∀ x : ℕ, x < 907 → x + 925 < 1832", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x < 907 → x + 925 < 1832", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x < 907 → x + 925 < 1832", "tactic": "aesop", "reward": 0}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 903 → x + 924 > 1826", "tactic": "rfl", "reward": 0}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 903 → x + 924 > 1826", "tactic": "ring", "reward": 0}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 903 → x + 924 > 1826", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℝ, x ≥ 903 → x + 924 > 1826", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 910)^2 = x^2 + 2*910*x + 910^2", "tactic": "ring", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 910)^2 = x^2 + 2*910*x + 910^2", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, (x + 910)^2 = x^2 + 2*910*x + 910^2", "tactic": "aesop", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, (x + 910)^2 = x^2 + 2*910*x + 910^2", "tactic": "positivity", "reward": 0}
+{"round": 9, "statement": "∀ x : ℕ, x = 925 ∧ x ≤ 1845 → x = 925", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x = 925 ∧ x ≤ 1845 → x = 925", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x = 925 ∧ x ≤ 1845 → x = 925", "tactic": "tauto", "reward": 1}
+{"round": 9, "statement": "∀ x : ℕ, x = 925 ∧ x ≤ 1845 → x = 925", "tactic": "positivity", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x = 902 → x + 921 = 1823", "tactic": "simp", "reward": 0}
+{"round": 9, "statement": "∀ x : ℤ, x = 902 → x + 921 = 1823", "tactic": "linarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x = 902 → x + 921 = 1823", "tactic": "nlinarith", "reward": 1}
+{"round": 9, "statement": "∀ x : ℤ, x = 902 → x + 921 = 1823", "tactic": "positivity", "reward": 0}

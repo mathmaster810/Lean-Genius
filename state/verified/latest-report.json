@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "round": 8,
+  "round": 9,
   "level": 4,
   "resumed": true,
   "health_checks_passed": 4,
@@ -23,7 +23,7 @@
   },
   "train_problems": 18,
   "train_attempts": 72,
-  "verified_train_successes": 46,
+  "verified_train_successes": 44,
   "train_problems_solved": 18,
   "validation_before": {
     "top1": 8,
@@ -32,13 +32,13 @@
     "total": 8
   },
   "validation_candidate": {
-    "top1": 7,
+    "top1": 8,
     "top3": 8,
     "oracle": 8,
     "total": 8
   },
-  "promoted": false,
-  "weights_changed": false,
+  "promoted": true,
+  "weights_changed": true,
   "test_previous": {
     "top1": 8,
     "top3": 8,
@@ -53,7 +53,7 @@
   },
   "test_fixed_order": {
     "top1": 0,
-    "top3": 6,
+    "top3": 4,
     "oracle": 8,
     "total": 8
   },
