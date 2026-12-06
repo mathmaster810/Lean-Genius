@@ -646,3 +646,75 @@
 {"round": 9, "statement": "∀ x : ℤ, x = 902 → x + 921 = 1823", "tactic": "linarith", "reward": 1}
 {"round": 9, "statement": "∀ x : ℤ, x = 902 → x + 921 = 1823", "tactic": "nlinarith", "reward": 1}
 {"round": 9, "statement": "∀ x : ℤ, x = 902 → x + 921 = 1823", "tactic": "positivity", "reward": 0}
+{"round": 10, "statement": "∀ x : ℕ, x * 1006 + x * 1011 = x * (1006+1011)", "tactic": "omega", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x * 1006 + x * 1011 = x * (1006+1011)", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x * 1006 + x * 1011 = x * (1006+1011)", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x * 1006 + x * 1011 = x * (1006+1011)", "tactic": "tauto", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, x - 1016 + 1016 = x", "tactic": "rfl", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, x - 1016 + 1016 = x", "tactic": "norm_num", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x - 1016 + 1016 = x", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x - 1016 + 1016 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "(1025 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 10, "statement": "(1025 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 10, "statement": "(1025 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "(1025 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x < 1007 → x + 1006 < 2013", "tactic": "rfl", "reward": 0}
+{"round": 10, "statement": "∀ x : ℕ, x < 1007 → x + 1006 < 2013", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x < 1007 → x + 1006 < 2013", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x < 1007 → x + 1006 < 2013", "tactic": "positivity", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1014 → x + 1025 > 2038", "tactic": "rfl", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1014 → x + 1025 > 2038", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1014 → x + 1025 > 2038", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1014 → x + 1025 > 2038", "tactic": "positivity", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1013)^2 = x^2 + 2*1013*x + 1013^2", "tactic": "norm_num", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1013)^2 = x^2 + 2*1013*x + 1013^2", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1013)^2 = x^2 + 2*1013*x + 1013^2", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1013)^2 = x^2 + 2*1013*x + 1013^2", "tactic": "tauto", "reward": 0}
+{"round": 10, "statement": "∀ x : ℕ, x = 1015 ∧ x ≤ 2036 → x = 1015", "tactic": "omega", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x = 1015 ∧ x ≤ 2036 → x = 1015", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x = 1015 ∧ x ≤ 2036 → x = 1015", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x = 1015 ∧ x ≤ 2036 → x = 1015", "tactic": "tauto", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x = 1018 → x + 1015 = 2033", "tactic": "rfl", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, x = 1018 → x + 1015 = 2033", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x = 1018 → x + 1015 = 2033", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x = 1018 → x + 1015 = 2033", "tactic": "tauto", "reward": 0}
+{"round": 10, "statement": "∀ x : ℕ, x + 1005 ≥ x", "tactic": "rfl", "reward": 0}
+{"round": 10, "statement": "∀ x : ℕ, x + 1005 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x + 1005 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x + 1005 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1019) * (x + 1014) = x*x + (1019+1014)*x + 1019*1014", "tactic": "ring", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1019) * (x + 1014) = x*x + (1019+1014)*x + 1019*1014", "tactic": "norm_num", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1019) * (x + 1014) = x*x + (1019+1014)*x + 1019*1014", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1019) * (x + 1014) = x*x + (1019+1014)*x + 1019*1014", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x ≤ 1003 → x + 1009 ≤ 2012", "tactic": "rfl", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, x ≤ 1003 → x + 1009 ≤ 2012", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x ≤ 1003 → x + 1009 ≤ 2012", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x ≤ 1003 → x + 1009 ≤ 2012", "tactic": "positivity", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, (x + 1021)^2 ≥ 0", "tactic": "norm_num", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, (x + 1021)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, (x + 1021)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℝ, (x + 1021)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x * 1009 + x * 1023 = x * (1009+1023)", "tactic": "norm_num", "reward": 0}
+{"round": 10, "statement": "∀ x : ℕ, x * 1009 + x * 1023 = x * (1009+1023)", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x * 1009 + x * 1023 = x * (1009+1023)", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x * 1009 + x * 1023 = x * (1009+1023)", "tactic": "tauto", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, x - 1026 + 1026 = x", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x - 1026 + 1026 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, x - 1026 + 1026 = x", "tactic": "tauto", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, x - 1026 + 1026 = x", "tactic": "positivity", "reward": 0}
+{"round": 10, "statement": "(1002 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 10, "statement": "(1002 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "(1002 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "(1002 : ℕ) ^ 6 > 0", "tactic": "aesop", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x < 1017 → x + 1003 < 2020", "tactic": "ring", "reward": 0}
+{"round": 10, "statement": "∀ x : ℕ, x < 1017 → x + 1003 < 2020", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x < 1017 → x + 1003 < 2020", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℕ, x < 1017 → x + 1003 < 2020", "tactic": "tauto", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1023 → x + 1012 > 2034", "tactic": "ring", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1023 → x + 1012 > 2034", "tactic": "norm_num", "reward": 0}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1023 → x + 1012 > 2034", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℝ, x ≥ 1023 → x + 1012 > 2034", "tactic": "nlinarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1002)^2 = x^2 + 2*1002*x + 1002^2", "tactic": "omega", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1002)^2 = x^2 + 2*1002*x + 1002^2", "tactic": "norm_num", "reward": 0}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1002)^2 = x^2 + 2*1002*x + 1002^2", "tactic": "linarith", "reward": 1}
+{"round": 10, "statement": "∀ x : ℤ, (x + 1002)^2 = x^2 + 2*1002*x + 1002^2", "tactic": "nlinarith", "reward": 1}
