@@ -19,14 +19,14 @@
       "id": "mathd_algebra_10",
       "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_10.lean",
       "difficulty": 0,
-      "last_round": 10,
-      "tries": 5,
+      "last_round": 12,
+      "tries": 6,
       "solved": false,
       "tactic_rewards": {
         "nlinarith": 0,
+        "positivity": 0,
         "linarith": 0,
-        "omega": 0,
-        "ring": 0
+        "simp": 0
       }
     },
     "db6c101ca44a0b317d76b6bf9a002aaf7e973849e453cce4d3650dc4e681d721": {
@@ -47,14 +47,14 @@
       "id": "mathd_algebra_110",
       "path": "https://github.com/yangky11/miniF2F-lean4/blob/5746b7d6c47855ce1294bed87329618ff7f1bc31/MiniF2F/Valid/mathd_algebra_110.lean",
       "difficulty": 1,
-      "last_round": 10,
-      "tries": 5,
+      "last_round": 12,
+      "tries": 6,
       "solved": false,
       "tactic_rewards": {
         "nlinarith": 0,
         "linarith": 0,
-        "tauto": 0,
-        "omega": 0
+        "omega": 0,
+        "tauto": 0
       }
     },
     "3d92877d22bbdd38dad5756486e40da5e6e4b2392b30b2c1da4504ec2b92b438": {
