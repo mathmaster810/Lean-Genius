@@ -862,3 +862,75 @@
 {"round": 12, "statement": "∀ x : ℤ, x - 1219 + 1219 = x", "tactic": "omega", "reward": 1}
 {"round": 12, "statement": "∀ x : ℤ, x - 1219 + 1219 = x", "tactic": "linarith", "reward": 1}
 {"round": 12, "statement": "∀ x : ℤ, x - 1219 + 1219 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x = 1318 ∧ x ≤ 2631 → x = 1318", "tactic": "omega", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x = 1318 ∧ x ≤ 2631 → x = 1318", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x = 1318 ∧ x ≤ 2631 → x = 1318", "tactic": "tauto", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x = 1318 ∧ x ≤ 2631 → x = 1318", "tactic": "aesop", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x = 1315 → x + 1302 = 2617", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x = 1315 → x + 1302 = 2617", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x = 1315 → x + 1302 = 2617", "tactic": "tauto", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, x = 1315 → x + 1302 = 2617", "tactic": "aesop", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x + 1310 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x + 1310 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x + 1310 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x + 1310 ≥ x", "tactic": "positivity", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1323) * (x + 1325) = x*x + (1323+1325)*x + 1323*1325", "tactic": "rfl", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1323) * (x + 1325) = x*x + (1323+1325)*x + 1323*1325", "tactic": "ring", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1323) * (x + 1325) = x*x + (1323+1325)*x + 1323*1325", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1323) * (x + 1325) = x*x + (1323+1325)*x + 1323*1325", "tactic": "tauto", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1316 → x + 1326 ≤ 2642", "tactic": "ring", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1316 → x + 1326 ≤ 2642", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1316 → x + 1326 ≤ 2642", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1316 → x + 1326 ≤ 2642", "tactic": "tauto", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1322)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1322)^2 ≥ 0", "tactic": "ring", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1322)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1322)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x * 1302 + x * 1323 = x * (1302+1323)", "tactic": "rfl", "reward": 0}
+{"round": 13, "statement": "∀ x : ℕ, x * 1302 + x * 1323 = x * (1302+1323)", "tactic": "omega", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x * 1302 + x * 1323 = x * (1302+1323)", "tactic": "ring", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x * 1302 + x * 1323 = x * (1302+1323)", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x - 1313 + 1313 = x", "tactic": "norm_num", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x - 1313 + 1313 = x", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x - 1313 + 1313 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x - 1313 + 1313 = x", "tactic": "tauto", "reward": 0}
+{"round": 13, "statement": "(1309 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 13, "statement": "(1309 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 13, "statement": "(1309 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 13, "statement": "(1309 : ℕ) ^ 6 > 0", "tactic": "positivity", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x < 1312 → x + 1312 < 2624", "tactic": "simp", "reward": 0}
+{"round": 13, "statement": "∀ x : ℕ, x < 1312 → x + 1312 < 2624", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x < 1312 → x + 1312 < 2624", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x < 1312 → x + 1312 < 2624", "tactic": "positivity", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, x ≥ 1305 → x + 1309 > 2613", "tactic": "omega", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, x ≥ 1305 → x + 1309 > 2613", "tactic": "norm_num", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, x ≥ 1305 → x + 1309 > 2613", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℝ, x ≥ 1305 → x + 1309 > 2613", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1322)^2 = x^2 + 2*1322*x + 1322^2", "tactic": "rfl", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1322)^2 = x^2 + 2*1322*x + 1322^2", "tactic": "ring", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1322)^2 = x^2 + 2*1322*x + 1322^2", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1322)^2 = x^2 + 2*1322*x + 1322^2", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x = 1317 ∧ x ≤ 2625 → x = 1317", "tactic": "rfl", "reward": 0}
+{"round": 13, "statement": "∀ x : ℕ, x = 1317 ∧ x ≤ 2625 → x = 1317", "tactic": "omega", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x = 1317 ∧ x ≤ 2625 → x = 1317", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x = 1317 ∧ x ≤ 2625 → x = 1317", "tactic": "tauto", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x = 1324 → x + 1314 = 2638", "tactic": "rfl", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, x = 1324 → x + 1314 = 2638", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x = 1324 → x + 1314 = 2638", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x = 1324 → x + 1314 = 2638", "tactic": "tauto", "reward": 0}
+{"round": 13, "statement": "∀ x : ℕ, x + 1314 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x + 1314 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 13, "statement": "∀ x : ℕ, x + 1314 ≥ x", "tactic": "ring", "reward": 0}
+{"round": 13, "statement": "∀ x : ℕ, x + 1314 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1303) * (x + 1320) = x*x + (1303+1320)*x + 1303*1320", "tactic": "rfl", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1303) * (x + 1320) = x*x + (1303+1320)*x + 1303*1320", "tactic": "ring", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1303) * (x + 1320) = x*x + (1303+1320)*x + 1303*1320", "tactic": "norm_num", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, (x + 1303) * (x + 1320) = x*x + (1303+1320)*x + 1303*1320", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1319 → x + 1310 ≤ 2629", "tactic": "rfl", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1319 → x + 1310 ≤ 2629", "tactic": "ring", "reward": 0}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1319 → x + 1310 ≤ 2629", "tactic": "linarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℤ, x ≤ 1319 → x + 1310 ≤ 2629", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1321)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1321)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1321)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 13, "statement": "∀ x : ℝ, (x + 1321)^2 ≥ 0", "tactic": "positivity", "reward": 1}
