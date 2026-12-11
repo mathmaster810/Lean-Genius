@@ -1006,3 +1006,75 @@
 {"round": 14, "statement": "∀ x : ℤ, (x + 1425) * (x + 1426) = x*x + (1425+1426)*x + 1425*1426", "tactic": "ring", "reward": 1}
 {"round": 14, "statement": "∀ x : ℤ, (x + 1425) * (x + 1426) = x*x + (1425+1426)*x + 1425*1426", "tactic": "nlinarith", "reward": 1}
 {"round": 14, "statement": "∀ x : ℤ, (x + 1425) * (x + 1426) = x*x + (1425+1426)*x + 1425*1426", "tactic": "positivity", "reward": 0}
+{"round": 15, "statement": "(1512 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 15, "statement": "(1512 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "(1512 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 15, "statement": "(1512 : ℕ) ^ 6 > 0", "tactic": "aesop", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x < 1514 → x + 1526 < 3040", "tactic": "omega", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x < 1514 → x + 1526 < 3040", "tactic": "norm_num", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x < 1514 → x + 1526 < 3040", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x < 1514 → x + 1526 < 3040", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1508 → x + 1517 > 3024", "tactic": "omega", "reward": 0}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1508 → x + 1517 > 3024", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1508 → x + 1517 > 3024", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1508 → x + 1517 > 3024", "tactic": "tauto", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1513)^2 = x^2 + 2*1513*x + 1513^2", "tactic": "ring", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1513)^2 = x^2 + 2*1513*x + 1513^2", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1513)^2 = x^2 + 2*1513*x + 1513^2", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1513)^2 = x^2 + 2*1513*x + 1513^2", "tactic": "tauto", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x = 1511 ∧ x ≤ 3015 → x = 1511", "tactic": "rfl", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x = 1511 ∧ x ≤ 3015 → x = 1511", "tactic": "omega", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x = 1511 ∧ x ≤ 3015 → x = 1511", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x = 1511 ∧ x ≤ 3015 → x = 1511", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x = 1517 → x + 1511 = 3028", "tactic": "norm_num", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, x = 1517 → x + 1511 = 3028", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x = 1517 → x + 1511 = 3028", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x = 1517 → x + 1511 = 3028", "tactic": "positivity", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x + 1506 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x + 1506 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x + 1506 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x + 1506 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1507) * (x + 1523) = x*x + (1507+1523)*x + 1507*1523", "tactic": "simp", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1507) * (x + 1523) = x*x + (1507+1523)*x + 1507*1523", "tactic": "ring", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1507) * (x + 1523) = x*x + (1507+1523)*x + 1507*1523", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1507) * (x + 1523) = x*x + (1507+1523)*x + 1507*1523", "tactic": "aesop", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, x ≤ 1515 → x + 1525 ≤ 3040", "tactic": "simp", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, x ≤ 1515 → x + 1525 ≤ 3040", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x ≤ 1515 → x + 1525 ≤ 3040", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x ≤ 1515 → x + 1525 ≤ 3040", "tactic": "aesop", "reward": 0}
+{"round": 15, "statement": "∀ x : ℝ, (x + 1504)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 15, "statement": "∀ x : ℝ, (x + 1504)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℝ, (x + 1504)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 15, "statement": "∀ x : ℝ, (x + 1504)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x * 1518 + x * 1520 = x * (1518+1520)", "tactic": "rfl", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x * 1518 + x * 1520 = x * (1518+1520)", "tactic": "omega", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x * 1518 + x * 1520 = x * (1518+1520)", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x * 1518 + x * 1520 = x * (1518+1520)", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x - 1513 + 1513 = x", "tactic": "ring", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x - 1513 + 1513 = x", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x - 1513 + 1513 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x - 1513 + 1513 = x", "tactic": "tauto", "reward": 0}
+{"round": 15, "statement": "(1520 : ℕ) ^ 6 > 0", "tactic": "rfl", "reward": 0}
+{"round": 15, "statement": "(1520 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 15, "statement": "(1520 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "(1520 : ℕ) ^ 6 > 0", "tactic": "aesop", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x < 1519 → x + 1522 < 3041", "tactic": "ring", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x < 1519 → x + 1522 < 3041", "tactic": "norm_num", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x < 1519 → x + 1522 < 3041", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x < 1519 → x + 1522 < 3041", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1525 → x + 1521 > 3045", "tactic": "ring", "reward": 0}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1525 → x + 1521 > 3045", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1525 → x + 1521 > 3045", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℝ, x ≥ 1525 → x + 1521 > 3045", "tactic": "positivity", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1505)^2 = x^2 + 2*1505*x + 1505^2", "tactic": "omega", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1505)^2 = x^2 + 2*1505*x + 1505^2", "tactic": "ring", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1505)^2 = x^2 + 2*1505*x + 1505^2", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, (x + 1505)^2 = x^2 + 2*1505*x + 1505^2", "tactic": "tauto", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x = 1524 ∧ x ≤ 3042 → x = 1524", "tactic": "rfl", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x = 1524 ∧ x ≤ 3042 → x = 1524", "tactic": "omega", "reward": 1}
+{"round": 15, "statement": "∀ x : ℕ, x = 1524 ∧ x ≤ 3042 → x = 1524", "tactic": "ring", "reward": 0}
+{"round": 15, "statement": "∀ x : ℕ, x = 1524 ∧ x ≤ 3042 → x = 1524", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x = 1502 → x + 1509 = 3011", "tactic": "ring", "reward": 0}
+{"round": 15, "statement": "∀ x : ℤ, x = 1502 → x + 1509 = 3011", "tactic": "linarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x = 1502 → x + 1509 = 3011", "tactic": "nlinarith", "reward": 1}
+{"round": 15, "statement": "∀ x : ℤ, x = 1502 → x + 1509 = 3011", "tactic": "tauto", "reward": 0}
