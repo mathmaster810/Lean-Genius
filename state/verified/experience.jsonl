@@ -1222,3 +1222,75 @@
 {"round": 17, "statement": "∀ x : ℕ, x < 1703 → x + 1717 < 3420", "tactic": "linarith", "reward": 1}
 {"round": 17, "statement": "∀ x : ℕ, x < 1703 → x + 1717 < 3420", "tactic": "nlinarith", "reward": 1}
 {"round": 17, "statement": "∀ x : ℕ, x < 1703 → x + 1717 < 3420", "tactic": "positivity", "reward": 0}
+{"round": 18, "statement": "∀ x : ℕ, x + 1806 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x + 1806 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x + 1806 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x + 1806 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1804) * (x + 1807) = x*x + (1804+1807)*x + 1804*1807", "tactic": "ring", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1804) * (x + 1807) = x*x + (1804+1807)*x + 1804*1807", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1804) * (x + 1807) = x*x + (1804+1807)*x + 1804*1807", "tactic": "tauto", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1804) * (x + 1807) = x*x + (1804+1807)*x + 1804*1807", "tactic": "positivity", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1823 → x + 1815 ≤ 3638", "tactic": "ring", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1823 → x + 1815 ≤ 3638", "tactic": "norm_num", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1823 → x + 1815 ≤ 3638", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1823 → x + 1815 ≤ 3638", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1802)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1802)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1802)^2 ≥ 0", "tactic": "aesop", "reward": 0}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1802)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x * 1821 + x * 1817 = x * (1821+1817)", "tactic": "rfl", "reward": 0}
+{"round": 18, "statement": "∀ x : ℕ, x * 1821 + x * 1817 = x * (1821+1817)", "tactic": "ring", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x * 1821 + x * 1817 = x * (1821+1817)", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x * 1821 + x * 1817 = x * (1821+1817)", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x - 1810 + 1810 = x", "tactic": "rfl", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x - 1810 + 1810 = x", "tactic": "norm_num", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x - 1810 + 1810 = x", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x - 1810 + 1810 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "(1805 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 18, "statement": "(1805 : ℕ) ^ 6 > 0", "tactic": "ring", "reward": 0}
+{"round": 18, "statement": "(1805 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 18, "statement": "(1805 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x < 1818 → x + 1812 < 3630", "tactic": "simp", "reward": 0}
+{"round": 18, "statement": "∀ x : ℕ, x < 1818 → x + 1812 < 3630", "tactic": "norm_num", "reward": 0}
+{"round": 18, "statement": "∀ x : ℕ, x < 1818 → x + 1812 < 3630", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x < 1818 → x + 1812 < 3630", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℝ, x ≥ 1816 → x + 1802 > 3617", "tactic": "ring", "reward": 0}
+{"round": 18, "statement": "∀ x : ℝ, x ≥ 1816 → x + 1802 > 3617", "tactic": "norm_num", "reward": 0}
+{"round": 18, "statement": "∀ x : ℝ, x ≥ 1816 → x + 1802 > 3617", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℝ, x ≥ 1816 → x + 1802 > 3617", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1809)^2 = x^2 + 2*1809*x + 1809^2", "tactic": "ring", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1809)^2 = x^2 + 2*1809*x + 1809^2", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1809)^2 = x^2 + 2*1809*x + 1809^2", "tactic": "aesop", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1809)^2 = x^2 + 2*1809*x + 1809^2", "tactic": "positivity", "reward": 0}
+{"round": 18, "statement": "∀ x : ℕ, x = 1811 ∧ x ≤ 3634 → x = 1811", "tactic": "simp", "reward": 0}
+{"round": 18, "statement": "∀ x : ℕ, x = 1811 ∧ x ≤ 3634 → x = 1811", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x = 1811 ∧ x ≤ 3634 → x = 1811", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x = 1811 ∧ x ≤ 3634 → x = 1811", "tactic": "aesop", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x = 1824 → x + 1824 = 3648", "tactic": "simp", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x = 1824 → x + 1824 = 3648", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x = 1824 → x + 1824 = 3648", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x = 1824 → x + 1824 = 3648", "tactic": "aesop", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x + 1825 ≥ x", "tactic": "ring", "reward": 0}
+{"round": 18, "statement": "∀ x : ℕ, x + 1825 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x + 1825 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x + 1825 ≥ x", "tactic": "positivity", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1803) * (x + 1808) = x*x + (1803+1808)*x + 1803*1808", "tactic": "rfl", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1803) * (x + 1808) = x*x + (1803+1808)*x + 1803*1808", "tactic": "ring", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1803) * (x + 1808) = x*x + (1803+1808)*x + 1803*1808", "tactic": "norm_num", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, (x + 1803) * (x + 1808) = x*x + (1803+1808)*x + 1803*1808", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1815 → x + 1811 ≤ 3626", "tactic": "rfl", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1815 → x + 1811 ≤ 3626", "tactic": "ring", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1815 → x + 1811 ≤ 3626", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x ≤ 1815 → x + 1811 ≤ 3626", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1812)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1812)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1812)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℝ, (x + 1812)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x * 1814 + x * 1820 = x * (1814+1820)", "tactic": "omega", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x * 1814 + x * 1820 = x * (1814+1820)", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x * 1814 + x * 1820 = x * (1814+1820)", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℕ, x * 1814 + x * 1820 = x * (1814+1820)", "tactic": "aesop", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x - 1820 + 1820 = x", "tactic": "linarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x - 1820 + 1820 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 18, "statement": "∀ x : ℤ, x - 1820 + 1820 = x", "tactic": "tauto", "reward": 0}
+{"round": 18, "statement": "∀ x : ℤ, x - 1820 + 1820 = x", "tactic": "aesop", "reward": 1}
