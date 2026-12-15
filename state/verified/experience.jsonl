@@ -1294,3 +1294,75 @@
 {"round": 18, "statement": "∀ x : ℤ, x - 1820 + 1820 = x", "tactic": "nlinarith", "reward": 1}
 {"round": 18, "statement": "∀ x : ℤ, x - 1820 + 1820 = x", "tactic": "tauto", "reward": 0}
 {"round": 18, "statement": "∀ x : ℤ, x - 1820 + 1820 = x", "tactic": "aesop", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x = 1904 ∧ x ≤ 3822 → x = 1904", "tactic": "omega", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x = 1904 ∧ x ≤ 3822 → x = 1904", "tactic": "ring", "reward": 0}
+{"round": 19, "statement": "∀ x : ℕ, x = 1904 ∧ x ≤ 3822 → x = 1904", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x = 1904 ∧ x ≤ 3822 → x = 1904", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x = 1907 → x + 1925 = 3832", "tactic": "ring", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, x = 1907 → x + 1925 = 3832", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x = 1907 → x + 1925 = 3832", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x = 1907 → x + 1925 = 3832", "tactic": "aesop", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x + 1912 ≥ x", "tactic": "rfl", "reward": 0}
+{"round": 19, "statement": "∀ x : ℕ, x + 1912 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x + 1912 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x + 1912 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1913) * (x + 1911) = x*x + (1913+1911)*x + 1913*1911", "tactic": "simp", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1913) * (x + 1911) = x*x + (1913+1911)*x + 1913*1911", "tactic": "ring", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1913) * (x + 1911) = x*x + (1913+1911)*x + 1913*1911", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1913) * (x + 1911) = x*x + (1913+1911)*x + 1913*1911", "tactic": "aesop", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1908 → x + 1914 ≤ 3822", "tactic": "rfl", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1908 → x + 1914 ≤ 3822", "tactic": "simp", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1908 → x + 1914 ≤ 3822", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1908 → x + 1914 ≤ 3822", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1909)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1909)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1909)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1909)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x * 1917 + x * 1912 = x * (1917+1912)", "tactic": "simp", "reward": 0}
+{"round": 19, "statement": "∀ x : ℕ, x * 1917 + x * 1912 = x * (1917+1912)", "tactic": "omega", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x * 1917 + x * 1912 = x * (1917+1912)", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x * 1917 + x * 1912 = x * (1917+1912)", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x - 1914 + 1914 = x", "tactic": "simp", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x - 1914 + 1914 = x", "tactic": "ring", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x - 1914 + 1914 = x", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x - 1914 + 1914 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "(1926 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 19, "statement": "(1926 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 19, "statement": "(1926 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "(1926 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 19, "statement": "∀ x : ℕ, x < 1906 → x + 1904 < 3810", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x < 1906 → x + 1904 < 3810", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x < 1906 → x + 1904 < 3810", "tactic": "aesop", "reward": 0}
+{"round": 19, "statement": "∀ x : ℕ, x < 1906 → x + 1904 < 3810", "tactic": "positivity", "reward": 0}
+{"round": 19, "statement": "∀ x : ℝ, x ≥ 1903 → x + 1915 > 3817", "tactic": "simp", "reward": 0}
+{"round": 19, "statement": "∀ x : ℝ, x ≥ 1903 → x + 1915 > 3817", "tactic": "ring", "reward": 0}
+{"round": 19, "statement": "∀ x : ℝ, x ≥ 1903 → x + 1915 > 3817", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℝ, x ≥ 1903 → x + 1915 > 3817", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1909)^2 = x^2 + 2*1909*x + 1909^2", "tactic": "rfl", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1909)^2 = x^2 + 2*1909*x + 1909^2", "tactic": "ring", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1909)^2 = x^2 + 2*1909*x + 1909^2", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1909)^2 = x^2 + 2*1909*x + 1909^2", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x = 1919 ∧ x ≤ 3835 → x = 1919", "tactic": "simp", "reward": 0}
+{"round": 19, "statement": "∀ x : ℕ, x = 1919 ∧ x ≤ 3835 → x = 1919", "tactic": "omega", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x = 1919 ∧ x ≤ 3835 → x = 1919", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x = 1919 ∧ x ≤ 3835 → x = 1919", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x = 1910 → x + 1923 = 3833", "tactic": "simp", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, x = 1910 → x + 1923 = 3833", "tactic": "omega", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x = 1910 → x + 1923 = 3833", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x = 1910 → x + 1923 = 3833", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x + 1902 ≥ x", "tactic": "rfl", "reward": 0}
+{"round": 19, "statement": "∀ x : ℕ, x + 1902 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x + 1902 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℕ, x + 1902 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1911) * (x + 1924) = x*x + (1911+1924)*x + 1911*1924", "tactic": "omega", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1911) * (x + 1924) = x*x + (1911+1924)*x + 1911*1924", "tactic": "ring", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1911) * (x + 1924) = x*x + (1911+1924)*x + 1911*1924", "tactic": "norm_num", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, (x + 1911) * (x + 1924) = x*x + (1911+1924)*x + 1911*1924", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1915 → x + 1910 ≤ 3825", "tactic": "ring", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1915 → x + 1910 ≤ 3825", "tactic": "norm_num", "reward": 0}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1915 → x + 1910 ≤ 3825", "tactic": "linarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℤ, x ≤ 1915 → x + 1910 ≤ 3825", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1916)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1916)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1916)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 19, "statement": "∀ x : ℝ, (x + 1916)^2 ≥ 0", "tactic": "positivity", "reward": 1}
