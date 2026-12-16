@@ -1366,3 +1366,75 @@
 {"round": 19, "statement": "∀ x : ℝ, (x + 1916)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
 {"round": 19, "statement": "∀ x : ℝ, (x + 1916)^2 ≥ 0", "tactic": "tauto", "reward": 0}
 {"round": 19, "statement": "∀ x : ℝ, (x + 1916)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2003 → x + 2022 > 4024", "tactic": "rfl", "reward": 0}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2003 → x + 2022 > 4024", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2003 → x + 2022 > 4024", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2003 → x + 2022 > 4024", "tactic": "positivity", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2005)^2 = x^2 + 2*2005*x + 2005^2", "tactic": "omega", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2005)^2 = x^2 + 2*2005*x + 2005^2", "tactic": "ring", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2005)^2 = x^2 + 2*2005*x + 2005^2", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2005)^2 = x^2 + 2*2005*x + 2005^2", "tactic": "aesop", "reward": 0}
+{"round": 20, "statement": "∀ x : ℕ, x = 2024 ∧ x ≤ 4035 → x = 2024", "tactic": "omega", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x = 2024 ∧ x ≤ 4035 → x = 2024", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x = 2024 ∧ x ≤ 4035 → x = 2024", "tactic": "tauto", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x = 2024 ∧ x ≤ 4035 → x = 2024", "tactic": "positivity", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, x = 2002 → x + 2014 = 4016", "tactic": "omega", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x = 2002 → x + 2014 = 4016", "tactic": "norm_num", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, x = 2002 → x + 2014 = 4016", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x = 2002 → x + 2014 = 4016", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2006 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2006 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2006 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2006 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2021) * (x + 2025) = x*x + (2021+2025)*x + 2021*2025", "tactic": "omega", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2021) * (x + 2025) = x*x + (2021+2025)*x + 2021*2025", "tactic": "ring", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2021) * (x + 2025) = x*x + (2021+2025)*x + 2021*2025", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2021) * (x + 2025) = x*x + (2021+2025)*x + 2021*2025", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x ≤ 2010 → x + 2016 ≤ 4026", "tactic": "rfl", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, x ≤ 2010 → x + 2016 ≤ 4026", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x ≤ 2010 → x + 2016 ≤ 4026", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x ≤ 2010 → x + 2016 ≤ 4026", "tactic": "aesop", "reward": 0}
+{"round": 20, "statement": "∀ x : ℝ, (x + 2023)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 20, "statement": "∀ x : ℝ, (x + 2023)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℝ, (x + 2023)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 20, "statement": "∀ x : ℝ, (x + 2023)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x * 2016 + x * 2009 = x * (2016+2009)", "tactic": "rfl", "reward": 0}
+{"round": 20, "statement": "∀ x : ℕ, x * 2016 + x * 2009 = x * (2016+2009)", "tactic": "simp", "reward": 0}
+{"round": 20, "statement": "∀ x : ℕ, x * 2016 + x * 2009 = x * (2016+2009)", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x * 2016 + x * 2009 = x * (2016+2009)", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x - 2007 + 2007 = x", "tactic": "simp", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x - 2007 + 2007 = x", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x - 2007 + 2007 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x - 2007 + 2007 = x", "tactic": "aesop", "reward": 1}
+{"round": 20, "statement": "(2013 : ℕ) ^ 6 > 0", "tactic": "ring", "reward": 0}
+{"round": 20, "statement": "(2013 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 20, "statement": "(2013 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "(2013 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 20, "statement": "∀ x : ℕ, x < 2019 → x + 2012 < 4031", "tactic": "ring", "reward": 0}
+{"round": 20, "statement": "∀ x : ℕ, x < 2019 → x + 2012 < 4031", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x < 2019 → x + 2012 < 4031", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x < 2019 → x + 2012 < 4031", "tactic": "positivity", "reward": 0}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2009 → x + 2026 > 4034", "tactic": "omega", "reward": 0}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2009 → x + 2026 > 4034", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2009 → x + 2026 > 4034", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℝ, x ≥ 2009 → x + 2026 > 4034", "tactic": "tauto", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2003)^2 = x^2 + 2*2003*x + 2003^2", "tactic": "rfl", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2003)^2 = x^2 + 2*2003*x + 2003^2", "tactic": "ring", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2003)^2 = x^2 + 2*2003*x + 2003^2", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2003)^2 = x^2 + 2*2003*x + 2003^2", "tactic": "tauto", "reward": 0}
+{"round": 20, "statement": "∀ x : ℕ, x = 2014 ∧ x ≤ 4018 → x = 2014", "tactic": "rfl", "reward": 0}
+{"round": 20, "statement": "∀ x : ℕ, x = 2014 ∧ x ≤ 4018 → x = 2014", "tactic": "omega", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x = 2014 ∧ x ≤ 4018 → x = 2014", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x = 2014 ∧ x ≤ 4018 → x = 2014", "tactic": "aesop", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x = 2012 → x + 2019 = 4031", "tactic": "simp", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, x = 2012 → x + 2019 = 4031", "tactic": "omega", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x = 2012 → x + 2019 = 4031", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, x = 2012 → x + 2019 = 4031", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2005 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2005 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2005 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℕ, x + 2005 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2020) * (x + 2010) = x*x + (2020+2010)*x + 2020*2010", "tactic": "omega", "reward": 0}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2020) * (x + 2010) = x*x + (2020+2010)*x + 2020*2010", "tactic": "ring", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2020) * (x + 2010) = x*x + (2020+2010)*x + 2020*2010", "tactic": "nlinarith", "reward": 1}
+{"round": 20, "statement": "∀ x : ℤ, (x + 2020) * (x + 2010) = x*x + (2020+2010)*x + 2020*2010", "tactic": "tauto", "reward": 0}
