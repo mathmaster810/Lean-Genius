@@ -1438,3 +1438,75 @@
 {"round": 20, "statement": "∀ x : ℤ, (x + 2020) * (x + 2010) = x*x + (2020+2010)*x + 2020*2010", "tactic": "ring", "reward": 1}
 {"round": 20, "statement": "∀ x : ℤ, (x + 2020) * (x + 2010) = x*x + (2020+2010)*x + 2020*2010", "tactic": "nlinarith", "reward": 1}
 {"round": 20, "statement": "∀ x : ℤ, (x + 2020) * (x + 2010) = x*x + (2020+2010)*x + 2020*2010", "tactic": "tauto", "reward": 0}
+{"round": 21, "statement": "(2114 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 21, "statement": "(2114 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 21, "statement": "(2114 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 21, "statement": "(2114 : ℕ) ^ 6 > 0", "tactic": "positivity", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x < 2102 → x + 2122 < 4224", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x < 2102 → x + 2122 < 4224", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x < 2102 → x + 2122 < 4224", "tactic": "tauto", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x < 2102 → x + 2122 < 4224", "tactic": "positivity", "reward": 0}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2123 → x + 2115 > 4237", "tactic": "ring", "reward": 0}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2123 → x + 2115 > 4237", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2123 → x + 2115 > 4237", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2123 → x + 2115 > 4237", "tactic": "aesop", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2126)^2 = x^2 + 2*2126*x + 2126^2", "tactic": "rfl", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2126)^2 = x^2 + 2*2126*x + 2126^2", "tactic": "ring", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2126)^2 = x^2 + 2*2126*x + 2126^2", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2126)^2 = x^2 + 2*2126*x + 2126^2", "tactic": "aesop", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x = 2107 ∧ x ≤ 4219 → x = 2107", "tactic": "rfl", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x = 2107 ∧ x ≤ 4219 → x = 2107", "tactic": "omega", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x = 2107 ∧ x ≤ 4219 → x = 2107", "tactic": "ring", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x = 2107 ∧ x ≤ 4219 → x = 2107", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x = 2125 → x + 2120 = 4245", "tactic": "norm_num", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, x = 2125 → x + 2120 = 4245", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x = 2125 → x + 2120 = 4245", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x = 2125 → x + 2120 = 4245", "tactic": "tauto", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x + 2111 ≥ x", "tactic": "ring", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x + 2111 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x + 2111 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x + 2111 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2109) * (x + 2121) = x*x + (2109+2121)*x + 2109*2121", "tactic": "ring", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2109) * (x + 2121) = x*x + (2109+2121)*x + 2109*2121", "tactic": "norm_num", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2109) * (x + 2121) = x*x + (2109+2121)*x + 2109*2121", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2109) * (x + 2121) = x*x + (2109+2121)*x + 2109*2121", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x ≤ 2103 → x + 2111 ≤ 4214", "tactic": "norm_num", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, x ≤ 2103 → x + 2111 ≤ 4214", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x ≤ 2103 → x + 2111 ≤ 4214", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x ≤ 2103 → x + 2111 ≤ 4214", "tactic": "tauto", "reward": 0}
+{"round": 21, "statement": "∀ x : ℝ, (x + 2106)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 21, "statement": "∀ x : ℝ, (x + 2106)^2 ≥ 0", "tactic": "norm_num", "reward": 0}
+{"round": 21, "statement": "∀ x : ℝ, (x + 2106)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℝ, (x + 2106)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x * 2118 + x * 2107 = x * (2118+2107)", "tactic": "rfl", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x * 2118 + x * 2107 = x * (2118+2107)", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x * 2118 + x * 2107 = x * (2118+2107)", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x * 2118 + x * 2107 = x * (2118+2107)", "tactic": "aesop", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, x - 2110 + 2110 = x", "tactic": "norm_num", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x - 2110 + 2110 = x", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x - 2110 + 2110 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x - 2110 + 2110 = x", "tactic": "aesop", "reward": 1}
+{"round": 21, "statement": "(2112 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 21, "statement": "(2112 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 21, "statement": "(2112 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "(2112 : ℕ) ^ 6 > 0", "tactic": "positivity", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x < 2119 → x + 2123 < 4242", "tactic": "ring", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x < 2119 → x + 2123 < 4242", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x < 2119 → x + 2123 < 4242", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x < 2119 → x + 2123 < 4242", "tactic": "positivity", "reward": 0}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2116 → x + 2102 > 4217", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2116 → x + 2102 > 4217", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2116 → x + 2102 > 4217", "tactic": "tauto", "reward": 0}
+{"round": 21, "statement": "∀ x : ℝ, x ≥ 2116 → x + 2102 > 4217", "tactic": "positivity", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2116)^2 = x^2 + 2*2116*x + 2116^2", "tactic": "simp", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2116)^2 = x^2 + 2*2116*x + 2116^2", "tactic": "ring", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2116)^2 = x^2 + 2*2116*x + 2116^2", "tactic": "norm_num", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, (x + 2116)^2 = x^2 + 2*2116*x + 2116^2", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x = 2124 ∧ x ≤ 4241 → x = 2124", "tactic": "omega", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x = 2124 ∧ x ≤ 4241 → x = 2124", "tactic": "ring", "reward": 0}
+{"round": 21, "statement": "∀ x : ℕ, x = 2124 ∧ x ≤ 4241 → x = 2124", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℕ, x = 2124 ∧ x ≤ 4241 → x = 2124", "tactic": "positivity", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, x = 2113 → x + 2125 = 4238", "tactic": "ring", "reward": 0}
+{"round": 21, "statement": "∀ x : ℤ, x = 2113 → x + 2125 = 4238", "tactic": "linarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x = 2113 → x + 2125 = 4238", "tactic": "nlinarith", "reward": 1}
+{"round": 21, "statement": "∀ x : ℤ, x = 2113 → x + 2125 = 4238", "tactic": "aesop", "reward": 1}
