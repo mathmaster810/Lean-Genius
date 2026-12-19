@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "round": 22,
+  "round": 23,
   "level": 4,
   "resumed": true,
   "health_checks_passed": 4,
@@ -12,9 +12,9 @@
     "target_difficulty": 0,
     "scanned_files": 6,
     "eligible": 6,
-    "typechecked": 1,
-    "selected": 1,
-    "attempts": 4,
+    "typechecked": 2,
+    "selected": 2,
+    "attempts": 8,
     "verified_successes": 0,
     "solved": 0,
     "next_target_difficulty": 0,
@@ -53,7 +53,7 @@
   },
   "test_fixed_order": {
     "top1": 0,
-    "top3": 5,
+    "top3": 6,
     "oracle": 8,
     "total": 8
   },
