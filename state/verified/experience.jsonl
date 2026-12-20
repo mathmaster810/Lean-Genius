@@ -1654,3 +1654,75 @@
 {"round": 23, "statement": "∀ x : ℕ, x < 2325 → x + 2313 < 4638", "tactic": "nlinarith", "reward": 1}
 {"round": 23, "statement": "∀ x : ℕ, x < 2325 → x + 2313 < 4638", "tactic": "tauto", "reward": 0}
 {"round": 23, "statement": "∀ x : ℕ, x < 2325 → x + 2313 < 4638", "tactic": "aesop", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x + 2421 ≥ x", "tactic": "rfl", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x + 2421 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x + 2421 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x + 2421 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2403) * (x + 2409) = x*x + (2403+2409)*x + 2403*2409", "tactic": "omega", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2403) * (x + 2409) = x*x + (2403+2409)*x + 2403*2409", "tactic": "ring", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2403) * (x + 2409) = x*x + (2403+2409)*x + 2403*2409", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2403) * (x + 2409) = x*x + (2403+2409)*x + 2403*2409", "tactic": "positivity", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2425 → x + 2425 ≤ 4850", "tactic": "ring", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2425 → x + 2425 ≤ 4850", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2425 → x + 2425 ≤ 4850", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2425 → x + 2425 ≤ 4850", "tactic": "aesop", "reward": 0}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2412)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2412)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2412)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2412)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x * 2406 + x * 2402 = x * (2406+2402)", "tactic": "omega", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x * 2406 + x * 2402 = x * (2406+2402)", "tactic": "norm_num", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x * 2406 + x * 2402 = x * (2406+2402)", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x * 2406 + x * 2402 = x * (2406+2402)", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2426 + 2426 = x", "tactic": "simp", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2426 + 2426 = x", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2426 + 2426 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2426 + 2426 = x", "tactic": "positivity", "reward": 0}
+{"round": 24, "statement": "(2418 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 24, "statement": "(2418 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 24, "statement": "(2418 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "(2418 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x < 2423 → x + 2415 < 4838", "tactic": "simp", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x < 2423 → x + 2415 < 4838", "tactic": "omega", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x < 2423 → x + 2415 < 4838", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x < 2423 → x + 2415 < 4838", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℝ, x ≥ 2424 → x + 2404 > 4827", "tactic": "rfl", "reward": 0}
+{"round": 24, "statement": "∀ x : ℝ, x ≥ 2424 → x + 2404 > 4827", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℝ, x ≥ 2424 → x + 2404 > 4827", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℝ, x ≥ 2424 → x + 2404 > 4827", "tactic": "tauto", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2413)^2 = x^2 + 2*2413*x + 2413^2", "tactic": "ring", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2413)^2 = x^2 + 2*2413*x + 2413^2", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2413)^2 = x^2 + 2*2413*x + 2413^2", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2413)^2 = x^2 + 2*2413*x + 2413^2", "tactic": "positivity", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x = 2420 ∧ x ≤ 4843 → x = 2420", "tactic": "simp", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x = 2420 ∧ x ≤ 4843 → x = 2420", "tactic": "omega", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x = 2420 ∧ x ≤ 4843 → x = 2420", "tactic": "norm_num", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x = 2420 ∧ x ≤ 4843 → x = 2420", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x = 2405 → x + 2417 = 4822", "tactic": "rfl", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, x = 2405 → x + 2417 = 4822", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x = 2405 → x + 2417 = 4822", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x = 2405 → x + 2417 = 4822", "tactic": "tauto", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x + 2402 ≥ x", "tactic": "ring", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x + 2402 ≥ x", "tactic": "norm_num", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x + 2402 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x + 2402 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2407) * (x + 2406) = x*x + (2407+2406)*x + 2407*2406", "tactic": "omega", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2407) * (x + 2406) = x*x + (2407+2406)*x + 2407*2406", "tactic": "ring", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2407) * (x + 2406) = x*x + (2407+2406)*x + 2407*2406", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, (x + 2407) * (x + 2406) = x*x + (2407+2406)*x + 2407*2406", "tactic": "aesop", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2409 → x + 2422 ≤ 4831", "tactic": "norm_num", "reward": 0}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2409 → x + 2422 ≤ 4831", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2409 → x + 2422 ≤ 4831", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x ≤ 2409 → x + 2422 ≤ 4831", "tactic": "positivity", "reward": 0}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2422)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2422)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2422)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℝ, (x + 2422)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x * 2410 + x * 2424 = x * (2410+2424)", "tactic": "simp", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x * 2410 + x * 2424 = x * (2410+2424)", "tactic": "norm_num", "reward": 0}
+{"round": 24, "statement": "∀ x : ℕ, x * 2410 + x * 2424 = x * (2410+2424)", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℕ, x * 2410 + x * 2424 = x * (2410+2424)", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2404 + 2404 = x", "tactic": "norm_num", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2404 + 2404 = x", "tactic": "linarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2404 + 2404 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 24, "statement": "∀ x : ℤ, x - 2404 + 2404 = x", "tactic": "aesop", "reward": 1}
