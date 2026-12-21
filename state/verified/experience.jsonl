@@ -1726,3 +1726,75 @@
 {"round": 24, "statement": "∀ x : ℤ, x - 2404 + 2404 = x", "tactic": "linarith", "reward": 1}
 {"round": 24, "statement": "∀ x : ℤ, x - 2404 + 2404 = x", "tactic": "nlinarith", "reward": 1}
 {"round": 24, "statement": "∀ x : ℤ, x - 2404 + 2404 = x", "tactic": "aesop", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x = 2514 ∧ x ≤ 5037 → x = 2514", "tactic": "rfl", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x = 2514 ∧ x ≤ 5037 → x = 2514", "tactic": "omega", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x = 2514 ∧ x ≤ 5037 → x = 2514", "tactic": "ring", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x = 2514 ∧ x ≤ 5037 → x = 2514", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2526 → x + 2507 = 5033", "tactic": "omega", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2526 → x + 2507 = 5033", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2526 → x + 2507 = 5033", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2526 → x + 2507 = 5033", "tactic": "aesop", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x + 2507 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x + 2507 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x + 2507 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x + 2507 ≥ x", "tactic": "positivity", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2519) * (x + 2526) = x*x + (2519+2526)*x + 2519*2526", "tactic": "ring", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2519) * (x + 2526) = x*x + (2519+2526)*x + 2519*2526", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2519) * (x + 2526) = x*x + (2519+2526)*x + 2519*2526", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2519) * (x + 2526) = x*x + (2519+2526)*x + 2519*2526", "tactic": "tauto", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2504 → x + 2508 ≤ 5012", "tactic": "simp", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2504 → x + 2508 ≤ 5012", "tactic": "omega", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2504 → x + 2508 ≤ 5012", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2504 → x + 2508 ≤ 5012", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2503)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2503)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2503)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2503)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x * 2523 + x * 2510 = x * (2523+2510)", "tactic": "rfl", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x * 2523 + x * 2510 = x * (2523+2510)", "tactic": "omega", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x * 2523 + x * 2510 = x * (2523+2510)", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x * 2523 + x * 2510 = x * (2523+2510)", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x - 2509 + 2509 = x", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x - 2509 + 2509 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x - 2509 + 2509 = x", "tactic": "aesop", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x - 2509 + 2509 = x", "tactic": "positivity", "reward": 0}
+{"round": 25, "statement": "(2524 : ℕ) ^ 6 > 0", "tactic": "simp", "reward": 1}
+{"round": 25, "statement": "(2524 : ℕ) ^ 6 > 0", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "(2524 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "(2524 : ℕ) ^ 6 > 0", "tactic": "positivity", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x < 2513 → x + 2516 < 5029", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x < 2513 → x + 2516 < 5029", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x < 2513 → x + 2516 < 5029", "tactic": "tauto", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x < 2513 → x + 2516 < 5029", "tactic": "positivity", "reward": 0}
+{"round": 25, "statement": "∀ x : ℝ, x ≥ 2516 → x + 2513 > 5028", "tactic": "ring", "reward": 0}
+{"round": 25, "statement": "∀ x : ℝ, x ≥ 2516 → x + 2513 > 5028", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℝ, x ≥ 2516 → x + 2513 > 5028", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℝ, x ≥ 2516 → x + 2513 > 5028", "tactic": "aesop", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2512)^2 = x^2 + 2*2512*x + 2512^2", "tactic": "simp", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2512)^2 = x^2 + 2*2512*x + 2512^2", "tactic": "ring", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2512)^2 = x^2 + 2*2512*x + 2512^2", "tactic": "norm_num", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2512)^2 = x^2 + 2*2512*x + 2512^2", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x = 2506 ∧ x ≤ 5011 → x = 2506", "tactic": "simp", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x = 2506 ∧ x ≤ 5011 → x = 2506", "tactic": "omega", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x = 2506 ∧ x ≤ 5011 → x = 2506", "tactic": "ring", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x = 2506 ∧ x ≤ 5011 → x = 2506", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2515 → x + 2519 = 5034", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2515 → x + 2519 = 5034", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2515 → x + 2519 = 5034", "tactic": "aesop", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x = 2515 → x + 2519 = 5034", "tactic": "positivity", "reward": 0}
+{"round": 25, "statement": "∀ x : ℕ, x + 2520 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x + 2520 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x + 2520 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 25, "statement": "∀ x : ℕ, x + 2520 ≥ x", "tactic": "positivity", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2510) * (x + 2511) = x*x + (2510+2511)*x + 2510*2511", "tactic": "rfl", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2510) * (x + 2511) = x*x + (2510+2511)*x + 2510*2511", "tactic": "ring", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2510) * (x + 2511) = x*x + (2510+2511)*x + 2510*2511", "tactic": "norm_num", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, (x + 2510) * (x + 2511) = x*x + (2510+2511)*x + 2510*2511", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2525 → x + 2509 ≤ 5034", "tactic": "linarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2525 → x + 2509 ≤ 5034", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2525 → x + 2509 ≤ 5034", "tactic": "tauto", "reward": 0}
+{"round": 25, "statement": "∀ x : ℤ, x ≤ 2525 → x + 2509 ≤ 5034", "tactic": "aesop", "reward": 0}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2522)^2 ≥ 0", "tactic": "omega", "reward": 0}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2522)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2522)^2 ≥ 0", "tactic": "aesop", "reward": 0}
+{"round": 25, "statement": "∀ x : ℝ, (x + 2522)^2 ≥ 0", "tactic": "positivity", "reward": 1}
