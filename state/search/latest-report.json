@@ -1,5 +1,5 @@
 {
-  "round": 28,
+  "round": 29,
   "baseline_solved": 7,
   "search_replayed": 8,
   "combined_solved": 8,
@@ -10,17 +10,17 @@
       "baseline": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.034
+        "seconds": 3.292
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.995,
+        "seconds": 4.487,
         "trace": [
           "tauto"
         ],
         "replay": true,
-        "replay_seconds": 3.026,
+        "replay_seconds": 3.306,
         "proof_file": "test_logic_search_replay.lean",
         "accepted": true
       }
@@ -30,17 +30,17 @@
       "baseline": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.011
+        "seconds": 3.355
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 4.1,
+        "seconds": 4.637,
         "trace": [
           "tauto"
         ],
         "replay": true,
-        "replay_seconds": 2.982,
+        "replay_seconds": 3.427,
         "proof_file": "test_sets_search_replay.lean",
         "accepted": true
       }
@@ -50,17 +50,17 @@
       "baseline": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.027
+        "seconds": 3.354
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 4.092,
+        "seconds": 4.538,
         "trace": [
-          "aesop"
+          "norm_num"
         ],
         "replay": true,
-        "replay_seconds": 2.992,
+        "replay_seconds": 3.334,
         "proof_file": "test_group_search_replay.lean",
         "accepted": true
       }
@@ -70,17 +70,17 @@
       "baseline": {
         "verified": true,
         "status": "verified",
-        "seconds": 2.97
+        "seconds": 3.211
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.986,
+        "seconds": 4.374,
         "trace": [
-          "norm_num"
+          "aesop"
         ],
         "replay": true,
-        "replay_seconds": 2.959,
+        "replay_seconds": 3.185,
         "proof_file": "test_lists_search_replay.lean",
         "accepted": true
       }
@@ -90,12 +90,12 @@
       "baseline": {
         "verified": false,
         "status": "failed",
-        "seconds": 3.111
+        "seconds": 3.331
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 13.033,
+        "seconds": 14.603,
         "trace": [
           "symm",
           "symm",
@@ -104,7 +104,7 @@
           "exact?"
         ],
         "replay": true,
-        "replay_seconds": 11.124,
+        "replay_seconds": 12.466,
         "proof_file": "test_numbertheory_search_replay.lean",
         "accepted": true
       }
@@ -114,17 +114,17 @@
       "baseline": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.233
+        "seconds": 3.521
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 4.241,
+        "seconds": 4.755,
         "trace": [
           "positivity"
         ],
         "replay": true,
-        "replay_seconds": 3.133,
+        "replay_seconds": 3.324,
         "proof_file": "test_analysis_search_replay.lean",
         "accepted": true
       }
@@ -134,17 +134,17 @@
       "baseline": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.174
+        "seconds": 3.454
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 4.22,
+        "seconds": 4.57,
         "trace": [
           "aesop"
         ],
         "replay": true,
-        "replay_seconds": 3.125,
+        "replay_seconds": 3.318,
         "proof_file": "test_algebra_search_replay.lean",
         "accepted": true
       }
@@ -154,18 +154,18 @@
       "baseline": {
         "verified": true,
         "status": "verified",
-        "seconds": 3.036
+        "seconds": 3.156
       },
       "search": {
         "verified": true,
         "status": "verified",
-        "seconds": 4.104,
+        "seconds": 4.293,
         "trace": [
           "aesop",
           "tauto"
         ],
         "replay": true,
-        "replay_seconds": 3.023,
+        "replay_seconds": 3.162,
         "proof_file": "test_witness_search_replay.lean",
         "accepted": true
       }
@@ -178,7 +178,7 @@
       "search": {
         "verified": false,
         "status": "failed",
-        "seconds": 23.571,
+        "seconds": 26.942,
         "trace": [
           "ring",
           "aesop",
