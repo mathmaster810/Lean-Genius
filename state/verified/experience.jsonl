@@ -1870,3 +1870,75 @@
 {"round": 26, "statement": "∀ x : ℤ, (x + 2613) * (x + 2605) = x*x + (2613+2605)*x + 2613*2605", "tactic": "norm_num", "reward": 0}
 {"round": 26, "statement": "∀ x : ℤ, (x + 2613) * (x + 2605) = x*x + (2613+2605)*x + 2613*2605", "tactic": "linarith", "reward": 1}
 {"round": 26, "statement": "∀ x : ℤ, (x + 2613) * (x + 2605) = x*x + (2613+2605)*x + 2613*2605", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "(2707 : ℕ) ^ 6 > 0", "tactic": "ring", "reward": 0}
+{"round": 27, "statement": "(2707 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 27, "statement": "(2707 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "(2707 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x < 2713 → x + 2721 < 5434", "tactic": "ring", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x < 2713 → x + 2721 < 5434", "tactic": "norm_num", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x < 2713 → x + 2721 < 5434", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x < 2713 → x + 2721 < 5434", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2704 → x + 2707 > 5410", "tactic": "omega", "reward": 0}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2704 → x + 2707 > 5410", "tactic": "norm_num", "reward": 0}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2704 → x + 2707 > 5410", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2704 → x + 2707 > 5410", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2723)^2 = x^2 + 2*2723*x + 2723^2", "tactic": "omega", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2723)^2 = x^2 + 2*2723*x + 2723^2", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2723)^2 = x^2 + 2*2723*x + 2723^2", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2723)^2 = x^2 + 2*2723*x + 2723^2", "tactic": "positivity", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x = 2711 ∧ x ≤ 5431 → x = 2711", "tactic": "omega", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x = 2711 ∧ x ≤ 5431 → x = 2711", "tactic": "norm_num", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x = 2711 ∧ x ≤ 5431 → x = 2711", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x = 2711 ∧ x ≤ 5431 → x = 2711", "tactic": "positivity", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, x = 2702 → x + 2717 = 5419", "tactic": "ring", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, x = 2702 → x + 2717 = 5419", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x = 2702 → x + 2717 = 5419", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x = 2702 → x + 2717 = 5419", "tactic": "positivity", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x + 2720 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x + 2720 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x + 2720 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x + 2720 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2706) * (x + 2703) = x*x + (2706+2703)*x + 2706*2703", "tactic": "rfl", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2706) * (x + 2703) = x*x + (2706+2703)*x + 2706*2703", "tactic": "omega", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2706) * (x + 2703) = x*x + (2706+2703)*x + 2706*2703", "tactic": "ring", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2706) * (x + 2703) = x*x + (2706+2703)*x + 2706*2703", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x ≤ 2703 → x + 2702 ≤ 5405", "tactic": "rfl", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, x ≤ 2703 → x + 2702 ≤ 5405", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x ≤ 2703 → x + 2702 ≤ 5405", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x ≤ 2703 → x + 2702 ≤ 5405", "tactic": "positivity", "reward": 0}
+{"round": 27, "statement": "∀ x : ℝ, (x + 2717)^2 ≥ 0", "tactic": "rfl", "reward": 0}
+{"round": 27, "statement": "∀ x : ℝ, (x + 2717)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 27, "statement": "∀ x : ℝ, (x + 2717)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℝ, (x + 2717)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x * 2710 + x * 2711 = x * (2710+2711)", "tactic": "ring", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x * 2710 + x * 2711 = x * (2710+2711)", "tactic": "norm_num", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x * 2710 + x * 2711 = x * (2710+2711)", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x * 2710 + x * 2711 = x * (2710+2711)", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x - 2719 + 2719 = x", "tactic": "rfl", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, x - 2719 + 2719 = x", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x - 2719 + 2719 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x - 2719 + 2719 = x", "tactic": "tauto", "reward": 0}
+{"round": 27, "statement": "(2715 : ℕ) ^ 6 > 0", "tactic": "rfl", "reward": 0}
+{"round": 27, "statement": "(2715 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 27, "statement": "(2715 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "(2715 : ℕ) ^ 6 > 0", "tactic": "tauto", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x < 2712 → x + 2713 < 5425", "tactic": "omega", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x < 2712 → x + 2713 < 5425", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x < 2712 → x + 2713 < 5425", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x < 2712 → x + 2713 < 5425", "tactic": "tauto", "reward": 0}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2725 → x + 2725 > 5449", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2725 → x + 2725 > 5449", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2725 → x + 2725 > 5449", "tactic": "tauto", "reward": 0}
+{"round": 27, "statement": "∀ x : ℝ, x ≥ 2725 → x + 2725 > 5449", "tactic": "aesop", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2715)^2 = x^2 + 2*2715*x + 2715^2", "tactic": "ring", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2715)^2 = x^2 + 2*2715*x + 2715^2", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2715)^2 = x^2 + 2*2715*x + 2715^2", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, (x + 2715)^2 = x^2 + 2*2715*x + 2715^2", "tactic": "aesop", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x = 2714 ∧ x ≤ 5418 → x = 2714", "tactic": "omega", "reward": 1}
+{"round": 27, "statement": "∀ x : ℕ, x = 2714 ∧ x ≤ 5418 → x = 2714", "tactic": "ring", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x = 2714 ∧ x ≤ 5418 → x = 2714", "tactic": "norm_num", "reward": 0}
+{"round": 27, "statement": "∀ x : ℕ, x = 2714 ∧ x ≤ 5418 → x = 2714", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x = 2708 → x + 2708 = 5416", "tactic": "norm_num", "reward": 0}
+{"round": 27, "statement": "∀ x : ℤ, x = 2708 → x + 2708 = 5416", "tactic": "linarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x = 2708 → x + 2708 = 5416", "tactic": "nlinarith", "reward": 1}
+{"round": 27, "statement": "∀ x : ℤ, x = 2708 → x + 2708 = 5416", "tactic": "tauto", "reward": 0}
