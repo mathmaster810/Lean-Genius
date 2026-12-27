@@ -2158,3 +2158,75 @@
 {"round": 30, "statement": "∀ x : ℤ, x - 3016 + 3016 = x", "tactic": "linarith", "reward": 1}
 {"round": 30, "statement": "∀ x : ℤ, x - 3016 + 3016 = x", "tactic": "nlinarith", "reward": 1}
 {"round": 30, "statement": "∀ x : ℤ, x - 3016 + 3016 = x", "tactic": "aesop", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x = 3119 ∧ x ≤ 6231 → x = 3119", "tactic": "simp", "reward": 0}
+{"round": 31, "statement": "∀ x : ℕ, x = 3119 ∧ x ≤ 6231 → x = 3119", "tactic": "omega", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x = 3119 ∧ x ≤ 6231 → x = 3119", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x = 3119 ∧ x ≤ 6231 → x = 3119", "tactic": "aesop", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x = 3104 → x + 3108 = 6212", "tactic": "rfl", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, x = 3104 → x + 3108 = 6212", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x = 3104 → x + 3108 = 6212", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x = 3104 → x + 3108 = 6212", "tactic": "aesop", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x + 3108 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x + 3108 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x + 3108 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 31, "statement": "∀ x : ℕ, x + 3108 ≥ x", "tactic": "aesop", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3123) * (x + 3122) = x*x + (3123+3122)*x + 3123*3122", "tactic": "omega", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3123) * (x + 3122) = x*x + (3123+3122)*x + 3123*3122", "tactic": "ring", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3123) * (x + 3122) = x*x + (3123+3122)*x + 3123*3122", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3123) * (x + 3122) = x*x + (3123+3122)*x + 3123*3122", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3110 → x + 3120 ≤ 6230", "tactic": "ring", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3110 → x + 3120 ≤ 6230", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3110 → x + 3120 ≤ 6230", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3110 → x + 3120 ≤ 6230", "tactic": "tauto", "reward": 0}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3107)^2 ≥ 0", "tactic": "rfl", "reward": 0}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3107)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3107)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3107)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x * 3111 + x * 3113 = x * (3111+3113)", "tactic": "omega", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x * 3111 + x * 3113 = x * (3111+3113)", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x * 3111 + x * 3113 = x * (3111+3113)", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x * 3111 + x * 3113 = x * (3111+3113)", "tactic": "aesop", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, x - 3118 + 3118 = x", "tactic": "omega", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x - 3118 + 3118 = x", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x - 3118 + 3118 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x - 3118 + 3118 = x", "tactic": "positivity", "reward": 0}
+{"round": 31, "statement": "(3113 : ℕ) ^ 6 > 0", "tactic": "norm_num", "reward": 1}
+{"round": 31, "statement": "(3113 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "(3113 : ℕ) ^ 6 > 0", "tactic": "aesop", "reward": 1}
+{"round": 31, "statement": "(3113 : ℕ) ^ 6 > 0", "tactic": "positivity", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x < 3112 → x + 3111 < 6223", "tactic": "simp", "reward": 0}
+{"round": 31, "statement": "∀ x : ℕ, x < 3112 → x + 3111 < 6223", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x < 3112 → x + 3111 < 6223", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x < 3112 → x + 3111 < 6223", "tactic": "tauto", "reward": 0}
+{"round": 31, "statement": "∀ x : ℝ, x ≥ 3109 → x + 3116 > 6224", "tactic": "simp", "reward": 0}
+{"round": 31, "statement": "∀ x : ℝ, x ≥ 3109 → x + 3116 > 6224", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℝ, x ≥ 3109 → x + 3116 > 6224", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℝ, x ≥ 3109 → x + 3116 > 6224", "tactic": "tauto", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3126)^2 = x^2 + 2*3126*x + 3126^2", "tactic": "ring", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3126)^2 = x^2 + 2*3126*x + 3126^2", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3126)^2 = x^2 + 2*3126*x + 3126^2", "tactic": "aesop", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3126)^2 = x^2 + 2*3126*x + 3126^2", "tactic": "positivity", "reward": 0}
+{"round": 31, "statement": "∀ x : ℕ, x = 3126 ∧ x ≤ 6245 → x = 3126", "tactic": "omega", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x = 3126 ∧ x ≤ 6245 → x = 3126", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x = 3126 ∧ x ≤ 6245 → x = 3126", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x = 3126 ∧ x ≤ 6245 → x = 3126", "tactic": "aesop", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x = 3105 → x + 3121 = 6226", "tactic": "rfl", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, x = 3105 → x + 3121 = 6226", "tactic": "omega", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x = 3105 → x + 3121 = 6226", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x = 3105 → x + 3121 = 6226", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x + 3125 ≥ x", "tactic": "simp", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x + 3125 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x + 3125 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℕ, x + 3125 ≥ x", "tactic": "tauto", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3120) * (x + 3109) = x*x + (3120+3109)*x + 3120*3109", "tactic": "rfl", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3120) * (x + 3109) = x*x + (3120+3109)*x + 3120*3109", "tactic": "omega", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3120) * (x + 3109) = x*x + (3120+3109)*x + 3120*3109", "tactic": "ring", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, (x + 3120) * (x + 3109) = x*x + (3120+3109)*x + 3120*3109", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3106 → x + 3103 ≤ 6209", "tactic": "simp", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3106 → x + 3103 ≤ 6209", "tactic": "norm_num", "reward": 0}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3106 → x + 3103 ≤ 6209", "tactic": "linarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℤ, x ≤ 3106 → x + 3103 ≤ 6209", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3117)^2 ≥ 0", "tactic": "rfl", "reward": 0}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3117)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3117)^2 ≥ 0", "tactic": "aesop", "reward": 0}
+{"round": 31, "statement": "∀ x : ℝ, (x + 3117)^2 ≥ 0", "tactic": "positivity", "reward": 1}
