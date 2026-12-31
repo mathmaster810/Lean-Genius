@@ -2446,3 +2446,75 @@
 {"round": 34, "statement": "∀ x : ℤ, (x + 3413)^2 = x^2 + 2*3413*x + 3413^2", "tactic": "nlinarith", "reward": 1}
 {"round": 34, "statement": "∀ x : ℤ, (x + 3413)^2 = x^2 + 2*3413*x + 3413^2", "tactic": "aesop", "reward": 0}
 {"round": 34, "statement": "∀ x : ℤ, (x + 3413)^2 = x^2 + 2*3413*x + 3413^2", "tactic": "positivity", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3513 → x + 3524 ≤ 7037", "tactic": "rfl", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3513 → x + 3524 ≤ 7037", "tactic": "norm_num", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3513 → x + 3524 ≤ 7037", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3513 → x + 3524 ≤ 7037", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3507)^2 ≥ 0", "tactic": "simp", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3507)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3507)^2 ≥ 0", "tactic": "aesop", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3507)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x * 3514 + x * 3521 = x * (3514+3521)", "tactic": "norm_num", "reward": 0}
+{"round": 35, "statement": "∀ x : ℕ, x * 3514 + x * 3521 = x * (3514+3521)", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x * 3514 + x * 3521 = x * (3514+3521)", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x * 3514 + x * 3521 = x * (3514+3521)", "tactic": "tauto", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, x - 3523 + 3523 = x", "tactic": "rfl", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, x - 3523 + 3523 = x", "tactic": "simp", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x - 3523 + 3523 = x", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x - 3523 + 3523 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "(3512 : ℕ) ^ 6 > 0", "tactic": "rfl", "reward": 0}
+{"round": 35, "statement": "(3512 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "(3512 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "(3512 : ℕ) ^ 6 > 0", "tactic": "aesop", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x < 3526 → x + 3516 < 7042", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x < 3526 → x + 3516 < 7042", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x < 3526 → x + 3516 < 7042", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x < 3526 → x + 3516 < 7042", "tactic": "tauto", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, x ≥ 3510 → x + 3506 > 7015", "tactic": "simp", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, x ≥ 3510 → x + 3506 > 7015", "tactic": "norm_num", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, x ≥ 3510 → x + 3506 > 7015", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℝ, x ≥ 3510 → x + 3506 > 7015", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3523)^2 = x^2 + 2*3523*x + 3523^2", "tactic": "ring", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3523)^2 = x^2 + 2*3523*x + 3523^2", "tactic": "norm_num", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3523)^2 = x^2 + 2*3523*x + 3523^2", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3523)^2 = x^2 + 2*3523*x + 3523^2", "tactic": "aesop", "reward": 0}
+{"round": 35, "statement": "∀ x : ℕ, x = 3517 ∧ x ≤ 7032 → x = 3517", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x = 3517 ∧ x ≤ 7032 → x = 3517", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x = 3517 ∧ x ≤ 7032 → x = 3517", "tactic": "tauto", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x = 3517 ∧ x ≤ 7032 → x = 3517", "tactic": "aesop", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x = 3506 → x + 3514 = 7020", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x = 3506 → x + 3514 = 7020", "tactic": "norm_num", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, x = 3506 → x + 3514 = 7020", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x = 3506 → x + 3514 = 7020", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x + 3509 ≥ x", "tactic": "rfl", "reward": 0}
+{"round": 35, "statement": "∀ x : ℕ, x + 3509 ≥ x", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x + 3509 ≥ x", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x + 3509 ≥ x", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3516) * (x + 3511) = x*x + (3516+3511)*x + 3516*3511", "tactic": "ring", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3516) * (x + 3511) = x*x + (3516+3511)*x + 3516*3511", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3516) * (x + 3511) = x*x + (3516+3511)*x + 3516*3511", "tactic": "aesop", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, (x + 3516) * (x + 3511) = x*x + (3516+3511)*x + 3516*3511", "tactic": "positivity", "reward": 0}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3505 → x + 3504 ≤ 7009", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3505 → x + 3504 ≤ 7009", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3505 → x + 3504 ≤ 7009", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x ≤ 3505 → x + 3504 ≤ 7009", "tactic": "aesop", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3524)^2 ≥ 0", "tactic": "linarith", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3524)^2 ≥ 0", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3524)^2 ≥ 0", "tactic": "tauto", "reward": 0}
+{"round": 35, "statement": "∀ x : ℝ, (x + 3524)^2 ≥ 0", "tactic": "positivity", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x * 3518 + x * 3512 = x * (3518+3512)", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x * 3518 + x * 3512 = x * (3518+3512)", "tactic": "ring", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x * 3518 + x * 3512 = x * (3518+3512)", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x * 3518 + x * 3512 = x * (3518+3512)", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x - 3519 + 3519 = x", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x - 3519 + 3519 = x", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x - 3519 + 3519 = x", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℤ, x - 3519 + 3519 = x", "tactic": "tauto", "reward": 0}
+{"round": 35, "statement": "(3508 : ℕ) ^ 6 > 0", "tactic": "omega", "reward": 1}
+{"round": 35, "statement": "(3508 : ℕ) ^ 6 > 0", "tactic": "ring", "reward": 0}
+{"round": 35, "statement": "(3508 : ℕ) ^ 6 > 0", "tactic": "nlinarith", "reward": 1}
+{"round": 35, "statement": "(3508 : ℕ) ^ 6 > 0", "tactic": "aesop", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x < 3502 → x + 3507 < 7009", "tactic": "ring", "reward": 0}
+{"round": 35, "statement": "∀ x : ℕ, x < 3502 → x + 3507 < 7009", "tactic": "norm_num", "reward": 0}
+{"round": 35, "statement": "∀ x : ℕ, x < 3502 → x + 3507 < 7009", "tactic": "linarith", "reward": 1}
+{"round": 35, "statement": "∀ x : ℕ, x < 3502 → x + 3507 < 7009", "tactic": "nlinarith", "reward": 1}
