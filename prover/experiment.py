@@ -11,6 +11,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"training"))
 from verified_cycle import ACTIONS, init, order, classify
 from problem_pool import load_pool, digest
 from product_certificate import synthesize
+from ideal_certificate import synthesize as ideal_certificate
 from integer_witness import synthesize as integer_witness
 
 EXTRA=("assumption","constructor","intro","left","right","symm","simp_all","ring_nf",
@@ -72,7 +73,7 @@ def baseline(s,model,project,out,tag):
     return run(project,out,tag,source(s,script))[0]
 
 def enhanced(s,model,policy,engine,project,out,tag):
-    for family, builder in (("integer_witness", integer_witness), ("product", synthesize)):
+    for family, builder in (("integer_witness", integer_witness), ("product", synthesize), ("ideal", ideal_certificate)):
         certificate = builder(s)
         if not certificate:
             continue
